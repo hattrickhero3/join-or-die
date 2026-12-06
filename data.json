@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 6, 15:02 UTC",
+ "updated": "Updated Dec 6, 15:31 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,74 +114,56 @@
  },
  "stories": [
   {
-   "t": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+   "t": "Fort Hood shooter Nidal Hasan executed by firing squad",
    "age": "1h",
    "s": [
     "New York Post",
-    "Reuters",
-    "AP",
     "Washington Post",
     "Breitbart",
     "Wall Street Journal",
-    "The Guardian",
     "Axios",
     "The Hill",
-    "Washington Times",
     "Daily Wire"
    ],
    "u": {
     "New York Post": "https://nypost.com/2026/12/06/us-news/army-filmed-fort-hood-shooter-nidal-hasans-firing-squad-execution-from-multiple-angles/",
-    "Reuters": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZXpLN2MybzllU3B0ejRramQ1VVBfRUJpWC0yZEtXc1phQWxTYUdqdVZ0eHg1WDd3NnJJMzN4MDlQaVludWVPb2t1ODdfRU9YV3haQk5IV2VaRDdINUd5Vms1TlVGN0RHNzQ0V0U4YnJOMHM4aDIwTE4zanBQc0tnbDV2SDJpMGNWd21XZDk5SHpSVk5sWmtiQjNYWEs3QW5USEZTRTV1WQ?oc=5",
     "Washington Post": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
     "Breitbart": "https://www.breitbart.com/crime/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army-firing-squad/",
     "Wall Street Journal": "https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_worldnews",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/05/us-fort-hood-shooter-execution",
     "Axios": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
     "The Hill": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/5/nidal-hasan-executed-firing-squad-fort-hood/",
     "Daily Wire": "https://www.dailywire.com/news/army-firing-squad-executes-muslim-fort-hood-terrorist"
-   }
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/forthood_080613ap01_w.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "US Senate Democratic leader Chuck Schumer to retire in 2028, he tells NYT",
+   "t": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
    "age": "1h",
    "s": [
     "New York Times",
-    "Reuters",
     "BBC",
     "AP",
     "The Guardian",
     "NPR",
-    "Axios"
+    "Axios",
+    "Breitbart"
    ],
    "u": {
     "New York Times": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
     "BBC": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
     "AP": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
     "The Guardian": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
     "NPR": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-    "Axios": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
-   }
-  },
-  {
-   "t": "Mike Waltz vows to be a fighter for Trump as the next press secretary",
-   "age": "11h",
-   "s": [
-    "AP",
-    "Breitbart",
-    "The Hill"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ1FtdFBrQ0FnVHMycVBoaEtJTWlLdU5rR2YzcXd4UjBHTS1sTW5GVzBXdmh0MDBsQ1pMN1ZYSm9CY1pEQVZnNnBvUjhjemlCOHZGY3pabmItZjE3dGJ6Vlc4QVh2MFBVU1BFaVBScFZ4WFRySTdKN2tlNl83NjI0cU5CamhQX29SMWJMYXFLbFBlRXZYSVhGMWY3TXpOaU4xTlIzdlI2bVR6Mms?oc=5",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/04/trump-names-u-n-ambassador-mike-waltz-white-house-press-secretary/",
-    "The Hill": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
-   }
+    "Axios": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d908/live/4c44dbf0-f168-11f1-b77b-cf755c7e0b43.jpg",
+   "imgBy": "BBC"
   },
   {
    "t": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-   "age": "14h",
+   "age": "15h",
    "s": [
     "NPR",
     "Washington Post",
@@ -191,21 +173,25 @@
     "NPR": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
     "Washington Post": "https://www.washingtonpost.com/nation/2026/12/05/trump-announces-john-wayne-national-forest-response-airport-name-change/",
     "Daily Wire": "https://www.dailywire.com/news/trump-gives-john-wayne-a-mountain-and-forest-after-airport-fight"
-   }
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg",
+   "imgBy": "NPR"
   },
   {
-   "t": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-   "age": "15h",
+   "t": "Trump names Waltz as new White House press secretary",
+   "age": "1d",
    "s": [
-    "AP",
-    "Washington Times",
-    "Washington Post"
+    "Daily Wire",
+    "Axios",
+    "The Hill"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/5/man-shot-ice-san-antonio-critical-stable-condition-civil-rights-group/",
-    "Washington Post": "https://www.washingtonpost.com/immigration/2026/12/04/man-critical-condition-after-shooting-by-ice-officer-san-antonio/"
-   }
+    "Daily Wire": "https://www.dailywire.com/news/trump-makes-surprise-pick-for-new-white-house-press-secretary",
+    "Axios": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary",
+    "The Hill": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2025/09/68cb19f47267b9.77312897-e1796445548581.jpeg?w=900",
+   "imgBy": "The Hill"
   },
   {
    "t": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
@@ -219,7 +205,9 @@
     "Axios": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
     "Wall Street Journal": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
     "Daily Wire": "https://www.dailywire.com/news/trump-confirms-u-s-pilot-rescued-after-f-16-goes-down-near-strait-of-hormuz"
-   }
+   },
+   "img": "https://images.axios.com/J9gMT86X5GFVibXTdIgiXX3jYHA=/0x89:6048x3491/1366x768/2026/12/04/1796426436925.jpeg",
+   "imgBy": "Axios"
   },
   {
    "t": "Israeli strike kills Hamas\u2019 military chief in Gaza",
@@ -231,11 +219,13 @@
    "u": {
     "NPR": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
     "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5"
-   }
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG",
+   "imgBy": "NPR"
   },
   {
    "t": "Fire breaks out in Chinese traffic tunnel, killing 26",
-   "age": "5h",
+   "age": "6h",
    "s": [
     "NPR",
     "AP"
@@ -243,35 +233,13 @@
    "u": {
     "NPR": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26",
     "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdWp1X3dZR2otQ0xNcXJMQnRIeUtKMFg1bEVRZElPOVhzR3poclF3c21YNWI3VWRUNU16OW4ybVlCeWJCNzU0di1pSlFDa25Wa1A5UW5fY2RBV19zZGh0UG81dWRCWmZDMmxQSE5GcS1GNHAyOUV4azlRR2I4ekoxbU13N1c0UHF0MFN3Ug?oc=5"
-   }
-  },
-  {
-   "t": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with \"Respect\"",
-   "age": "7h",
-   "s": [
-    "AP",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelFJZ01OUUFhZy16RGE2bmpvWGgzTkI1M2RhREUtdUFoMXQ4bHB4bDlranFhdmxDMDFDMkNVY0R0eWYybUNSdEZ4RThKaUx3aElTa2xMUWNPN1lqT0RXWHFCRVRlNmRuR3k2V0VNVEVzZFlXZHAwWkVTczNiUU80bVpNYllsdDRwM01rVk1IVFZoM2U1Z3U1U0dONkZpSDFYTTRMdFRUNA?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/5/jennifer-hudson-wows-vatican-christmas-concert-songs-popularized/"
-   }
-  },
-  {
-   "t": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says",
-   "age": "9h",
-   "s": [
-    "Washington Times",
-    "Reuters"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/6/admiral-chinas-test-space-weapon-surprising-brazen-warning/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOa3dZQ3lIbTlGd2YyTTd4NFFXMUU0djUtMEp3WDdLcF9GeVRaM1Zja1pzTmV2VlVIVEFTbmd5YkltM3BqM2VSU0s4Ri1CcE10c0ZKUEYwSjd0eDBMT2Nod0NnTzVqbmJBeW8ySzB4ZVpzdFZvUTByTk9oU0VuOWNiRE5DbnMtSVEtTVp6YVBlUnl3ckN2QWJDOGt2UUg4SFBCVHBEeWw3NWJIdk1ETDV6ZU9Zc2JDanpTYkQ2VXJfb3BGRTBDbGNabw?oc=5"
-   }
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg",
+   "imgBy": "NPR"
   },
   {
    "t": "US military investigating if friendly fire downed F-16 near Iran",
-   "age": "13h",
+   "age": "14h",
    "s": [
     "The Hill",
     "Wall Street Journal"
@@ -279,42 +247,20 @@
    "u": {
     "The Hill": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
     "Wall Street Journal": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews"
-   }
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/65e1126dc49e17.76615245.jpeg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "New Yorkers march across Brooklyn Bridge to honor Chinese chef killed on subway",
-   "age": "16h",
+   "t": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
+   "age": "15h",
    "s": [
     "AP",
-    "Washington Times"
+    "Washington Post"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzR2Q09Qdmk4RFhDdjlaZGsxTlR3U0p5YU5za2cwa2JZQWczN0VZbUFpNUNTSTI3QjhPa1YtekgwX3hzeFpnQTlaWDNBUlRCLXlPX2xKSllmT2hfQlpPZDZtT09rdFdPSWVSMENFVDN3VHFGMUdkZ2VONGpEQ1ZIYWM2dXI0ckxuX1ljVUJaS1ZXZnJzcllFUQ?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/5/march-across-brooklyn-bridge-honors-chinese-chef-killed-subway/"
-   }
-  },
-  {
-   "t": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online",
-   "age": "17h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/5/ai-models-anthropic-openai-found-weaknesses-ways-data-protected/",
-    "AP": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5"
-   }
-  },
-  {
-   "t": "Luigi Mangione says he\u2019s \u2018not a hero,\u2019 apologizes for killing UnitedHealthcare CEO",
-   "age": "18h",
-   "s": [
-    "AP",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ0FrRFFxOWlieE9sSFA2VTZxQUk1OGlRR1ZmeU5OQUM4SENNNHRHS3dGc1F3Y1pmUk9YX05hMmoyTkNwWlBYa1VTdEdYMlgxY0dmQVdsdmZ3VkVsOUZaaFM2aEJ0bXNiRGJId2RTTjNiRFJFQ3hWNUpGaFU5bXl5NVNNNERQd0dMQVp3Z1g2MG9qZTlBaXplWEZBTUo5b0VQR3NUTjRPdTUzNm1OYVdmTXJ6OA?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/5/luigi-mangione-says-hes-not-hero-apologizes-killing-healthcare-ceo/"
+    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/immigration/2026/12/04/man-critical-condition-after-shooting-by-ice-officer-san-antonio/"
    }
   },
   {
@@ -331,7 +277,7 @@
   },
   {
    "t": "Huang set to appear before House Intelligence Committee",
-   "age": "21h",
+   "age": "22h",
    "s": [
     "The Hill",
     "Washington Post"
@@ -339,19 +285,9 @@
    "u": {
     "The Hill": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
     "Washington Post": "https://www.washingtonpost.com/nation/2026/12/05/jensen-huang-will-testify-house-intelligence-committee-thursday/"
-   }
-  },
-  {
-   "t": "Trump picks his third White House press secretary this term",
-   "age": "1d",
-   "s": [
-    "Daily Wire",
-    "Axios"
-   ],
-   "u": {
-    "Daily Wire": "https://www.dailywire.com/news/trump-makes-surprise-pick-for-new-white-house-press-secretary",
-    "Axios": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
-   }
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huang_jensen_congress_nvidia_12032026_AP26337677240545-2.jpg?w=900",
+   "imgBy": "The Hill"
   }
  ]
 }
