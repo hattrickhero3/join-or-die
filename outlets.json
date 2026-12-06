@@ -1,0 +1,180 @@
+{
+ "HuffPost": {
+  "ratings": [
+   -2,
+   -2,
+   -2
+  ],
+  "feed": "https://www.huffpost.com/section/front-page/feed"
+ },
+ "Mother Jones": {
+  "ratings": [
+   -2,
+   -2,
+   -2
+  ],
+  "feed": "https://www.motherjones.com/feed/"
+ },
+ "Jacobin": {
+  "ratings": [
+   -3,
+   -3,
+   -3
+  ],
+  "feed": "https://jacobin.com/feed"
+ },
+ "The Guardian": {
+  "ratings": [
+   -2,
+   -2,
+   -1
+  ],
+  "feed": "https://www.theguardian.com/us-news/rss"
+ },
+ "CNN": {
+  "ratings": [
+   -1,
+   -1,
+   -1
+  ],
+  "feed": "http://rss.cnn.com/rss/cnn_topstories.rss"
+ },
+ "New York Times": {
+  "ratings": [
+   -1,
+   -1,
+   -1
+  ],
+  "feed": "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+ },
+ "Washington Post": {
+  "ratings": [
+   -1,
+   -1,
+   -1
+  ],
+  "feed": "https://feeds.washingtonpost.com/rss/national"
+ },
+ "NPR": {
+  "ratings": [
+   -1,
+   0,
+   -1
+  ],
+  "feed": "https://feeds.npr.org/1001/rss.xml"
+ },
+ "Axios": {
+  "ratings": [
+   0,
+   -1,
+   0
+  ],
+  "feed": "https://api.axios.com/feed/"
+ },
+ "BBC": {
+  "ratings": [
+   0,
+   0,
+   0
+  ],
+  "feed": "https://feeds.bbci.co.uk/news/rss.xml"
+ },
+ "Reuters": {
+  "ratings": [
+   0,
+   0,
+   0
+  ],
+  "feed": "https://news.google.com/rss/search?q=when:1d+site:reuters.com&hl=en-US&gl=US&ceid=US:en",
+  "strip_suffix": true
+ },
+ "AP": {
+  "ratings": [
+   0,
+   0,
+   0
+  ],
+  "feed": "https://news.google.com/rss/search?q=when:1d+site:apnews.com&hl=en-US&gl=US&ceid=US:en",
+  "strip_suffix": true
+ },
+ "The Hill": {
+  "ratings": [
+   0,
+   0,
+   0
+  ],
+  "feed": "https://thehill.com/feed/"
+ },
+ "Wall Street Journal": {
+  "ratings": [
+   0,
+   0,
+   1
+  ],
+  "feed": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews"
+ },
+ "New York Post": {
+  "ratings": [
+   1,
+   2,
+   1
+  ],
+  "feed": "https://nypost.com/feed/"
+ },
+ "Washington Times": {
+  "ratings": [
+   2,
+   1,
+   2
+  ],
+  "feed": "https://www.washingtontimes.com/rss/headlines/news/"
+ },
+ "Fox News": {
+  "ratings": [
+   2,
+   2,
+   2
+  ],
+  "feed": "https://moxie.foxnews.com/google-publisher/latest.xml"
+ },
+ "Washington Examiner": {
+  "ratings": [
+   2,
+   2,
+   2
+  ],
+  "feed": "https://www.washingtonexaminer.com/feed"
+ },
+ "National Review": {
+  "ratings": [
+   2,
+   2,
+   2
+  ],
+  "feed": "https://www.nationalreview.com/feed/"
+ },
+ "Daily Wire": {
+  "ratings": [
+   3,
+   2,
+   2
+  ],
+  "feed": "https://www.dailywire.com/feeds/rss.xml"
+ },
+ "The Federalist": {
+  "ratings": [
+   3,
+   3,
+   2
+  ],
+  "feed": "https://thefederalist.com/feed/"
+ },
+ "Breitbart": {
+  "ratings": [
+   3,
+   3,
+   3
+  ],
+  "feed": "https://feeds.feedburner.com/breitbart"
+ }
+}
