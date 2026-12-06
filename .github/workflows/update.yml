@@ -26,3 +26,4 @@ jobs:
             git commit -m "Update stories"
             git push
           fi
+#refresh
