@@ -55,6 +55,7 @@ summary::-webkit-details-marker{display:none}
 .dot{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:10px}
 .empty{color:var(--mute);padding:32px 0;text-align:center}
 a.chip{color:inherit;text-decoration:none}a.chip:hover{text-decoration:underline}
+.fig{margin:0 0 12px}.pic{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px;filter:grayscale(1) contrast(1.05);background:var(--fill)}details[open] .pic{filter:none}.cap{display:block;color:var(--mute);font-size:11px;margin-top:4px}
 :root{--noise:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .card.blind{position:relative;isolation:isolate;background:var(--fill);border:0;border-radius:12px;padding:0 16px;margin:10px 0}
 .card.blind::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;opacity:calc(var(--grain)*1.6);background-image:var(--noise)}
@@ -123,6 +124,7 @@ function pc(x){return Math.round(x*100)+"%"}
 function card(st){
   var a=analyze(st);
   var h='<details class="card'+(a.blind?' blind':'')+'"><summary>';
+  if(st.img)h+='<figure class="fig"><img class="pic" src="'+esc(st.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"><span class="cap">Image: '+esc(st.imgBy)+'</span></figure>';
   if(a.blind)h+='<span class="flag">Blindspot for the '+a.blind+'</span><br>';
   h+='<p class="t">'+esc(st.t)+'</p>';
   h+='<div class="bar" role="img" aria-label="Left '+pc(a.p.l)+', center '+pc(a.p.c)+', right '+pc(a.p.r)+'">';
