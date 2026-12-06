@@ -103,7 +103,7 @@ function avg(a){return a.reduce(function(x,y){return x+y},0)/a.length}
 function lvl(o){return (Math.round(avg(DATA.outlets[o])))||0}      /* -3..3, mean of up to 3 agency ratings */
 function side(o){var v=lvl(o);return v<0?"l":v>0?"r":"c"}
 /* ---- BLINDSPOT RULE (tune here) ---- */
-var MIN_SOURCES=5, LOW=0.20, HIGH=0.50;
+var MIN_SOURCES=4, LOW=0.25, HIGH=0.50;
 function analyze(st){
   var g={l:[],c:[],r:[]};
   st.s.forEach(function(o){if(DATA.outlets[o])g[side(o)].push(o)});
@@ -143,7 +143,11 @@ function render(){
   else if(tab==="blind"){
     var b=DATA.stories.filter(function(s){return analyze(s).blind});
     h='<p class="note">Stories where one side covers it far less than the other. Rule: at least '+MIN_SOURCES+' sources, one side under '+pc(LOW)+', the other at '+pc(HIGH)+' or more.</p>';
-    h+=b.length?b.map(card).join(""):'<p class="empty">No blindspots in the current stories.</p>';
+    if(b.length){h+=b.map(card).join("")}
+    else{
+      var near=DATA.stories.filter(function(s){return analyze(s).n>=3}).sort(function(x,y){var p=analyze(x).p,q=analyze(y).p;return Math.abs(q.l-q.r)-Math.abs(p.l-p.r)}).slice(0,4);
+      h+='<p class="empty">No strict blindspots right now.</p>'+(near.length?'<p class="note">The most one-sided stories instead:</p>'+near.map(card).join(""):'');
+    }
   } else {
     var names=Object.keys(DATA.outlets).sort(function(a,b){return avg(DATA.outlets[a])-avg(DATA.outlets[b])});
     h='<p class="note">Each rating is the average of up to three agency scores, rounded to the nearest level. These are starter ratings. Edit them in the data file to match your judgment.</p><div class="list">';
