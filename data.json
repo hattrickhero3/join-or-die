@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 6, 15:31 UTC",
+ "updated": "Updated Dec 7, 00:57 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,118 +114,228 @@
  },
  "stories": [
   {
-   "t": "Fort Hood shooter Nidal Hasan executed by firing squad",
-   "age": "1h",
+   "t": "US Senate Democratic leader Chuck Schumer to retire in 2028",
+   "age": "4h",
    "s": [
-    "New York Post",
-    "Washington Post",
-    "Breitbart",
-    "Wall Street Journal",
-    "Axios",
-    "The Hill",
-    "Daily Wire"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/06/us-news/army-filmed-fort-hood-shooter-nidal-hasans-firing-squad-execution-from-multiple-angles/",
-    "Washington Post": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
-    "Breitbart": "https://www.breitbart.com/crime/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army-firing-squad/",
-    "Wall Street Journal": "https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_worldnews",
-    "Axios": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad",
-    "The Hill": "https://thehill.com/homenews/administration/6260650-nidal-hasan-executed-fort-hood/",
-    "Daily Wire": "https://www.dailywire.com/news/army-firing-squad-executes-muslim-fort-hood-terrorist"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/forthood_080613ap01_w.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "age": "1h",
-   "s": [
-    "New York Times",
-    "BBC",
+    "Reuters",
     "AP",
+    "BBC",
+    "Mother Jones",
     "The Guardian",
     "NPR",
-    "Axios",
+    "The Hill",
     "Breitbart"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html",
-    "BBC": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
     "AP": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVFhvaXhBd3BJTURkUlZ5cE4zOE1IbmVBWmFINzNsV2JMb1V2UGFQbk9CNms1YVVPY2hzWF85M2MteTF4TEhnX2ZqOHg3V0g4ZnQ4eWNMY3UzcTN6Z3NGU2gwZkNoaGVfUC1WUW84VWJ2YmtuQ0Fpajd4NFN5N3o5Vl9kUEZDU2t3eUE?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/",
     "The Guardian": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
     "NPR": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-    "Axios": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
+    "The Hill": "https://thehill.com/homenews/senate/6261878-chuck-schumer-announces-retirement/",
     "Breitbart": "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d908/live/4c44dbf0-f168-11f1-b77b-cf755c7e0b43.jpg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
    "imgBy": "BBC"
   },
   {
-   "t": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-   "age": "15h",
+   "t": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+   "age": "11h",
    "s": [
-    "NPR",
+    "Reuters",
+    "Daily Wire",
     "Washington Post",
+    "Breitbart",
+    "Wall Street Journal",
+    "Axios"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+    "Daily Wire": "https://www.dailywire.com/news/army-firing-squad-executes-muslim-fort-hood-terrorist",
+    "Washington Post": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
+    "Breitbart": "https://www.breitbart.com/crime/2026/12/05/fort-hood-shooter-nidal-hasan-executed-army-firing-squad/",
+    "Wall Street Journal": "https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_worldnews",
+    "Axios": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad"
+   },
+   "img": "https://images.wsj.net/im-23975848",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Israeli military kills chief of Hamas' armed wing in Gaza strike",
+   "age": "1h",
+   "s": [
+    "Reuters",
+    "NPR",
+    "AP",
+    "BBC"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+    "NPR": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
+   "age": "1h",
+   "s": [
+    "The Hill",
+    "Wall Street Journal",
+    "Reuters",
     "Daily Wire"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/05/trump-announces-john-wayne-national-forest-response-airport-name-change/",
-    "Daily Wire": "https://www.dailywire.com/news/trump-gives-john-wayne-a-mountain-and-forest-after-airport-fight"
+    "The Hill": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/",
+    "Wall Street Journal": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
+    "Reuters": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
+    "Daily Wire": "https://www.dailywire.com/news/u-s-military-says-f-16-near-strait-of-hormuz-was-downed-by-another-american-aircraft"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3400x1727+0+0/resize/3400x1727!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F60%2F9d%2F36c9e8db44af8ae4dc9e9f61841a%2Fgettyimages-1033401748.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Trump names Waltz as new White House press secretary",
-   "age": "1d",
-   "s": [
-    "Daily Wire",
-    "Axios",
-    "The Hill"
-   ],
-   "u": {
-    "Daily Wire": "https://www.dailywire.com/news/trump-makes-surprise-pick-for-new-white-house-press-secretary",
-    "Axios": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary",
-    "The Hill": "https://thehill.com/homenews/administration/6261025-trump-names-waltz-press-secretary/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2025/09/68cb19f47267b9.77312897-e1796445548581.jpeg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/65e1126dc49e17.76615245-e1796597267931.jpeg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "U.S. F-16 goes down near Hormuz, pilot rescued by drone boat",
-   "age": "1d",
-   "s": [
-    "Axios",
-    "Wall Street Journal",
-    "Daily Wire"
-   ],
-   "u": {
-    "Axios": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv",
-    "Wall Street Journal": "https://www.wsj.com/world/middle-east/f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-e500ba05?mod=rss_worldnews",
-    "Daily Wire": "https://www.dailywire.com/news/trump-confirms-u-s-pilot-rescued-after-f-16-goes-down-near-strait-of-hormuz"
-   },
-   "img": "https://images.axios.com/J9gMT86X5GFVibXTdIgiXX3jYHA=/0x89:6048x3491/1366x768/2026/12/04/1796426436925.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "Israeli strike kills Hamas\u2019 military chief in Gaza",
+   "t": "US military kills 2 in latest strike on suspected drug boat in Caribbean",
    "age": "1h",
    "s": [
-    "NPR",
+    "The Hill",
+    "The Guardian"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26324633818223-e1795197144768.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Eisenkot says he's ready to form Israeli government",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "BBC"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+    "BBC": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "F-16 crashed in the Mideast after \u2018incorrect targeting\u2019 by another US aircraft, military says",
+   "age": "3h",
+   "s": [
+    "AP",
+    "Washington Examiner"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdW13dmkwQ0xGWl81SlRTMXZxZmVnTGhoTy1mTXJsWWwyaUI0alZUMmFGR1kyMU50OFpoenhibTJSWElKTE9TMHV1bUdFcElGWUEzQTlsaEhqNlZEYm9NLW1kUlltUGFkSjRNWVVXZjRGNGxMYURXbnFPS1cxVF9CTDJURVJXRF9VeEdjd0c1RWVlLW8?oc=5",
+    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4824546/f-16-downed-incorrect-targeting-us-aircraft/"
+   },
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/03/AP26051850757912.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "U.S. to Buy Delaney Hall Detention Center in Newark, Records Show",
+   "age": "3h",
+   "s": [
+    "New York Times",
+    "Mother Jones"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/06/nyregion/newark-nj-delaney-hall-detention-center-sale.html",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/dhs-agrees-to-buy-controversial-geo-group-immigrant-detention-center-delaney-hall/"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/06/multimedia/06met-delaney-kvlp/06met-delaney-kvlp-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Israel\u2019s Eisenkot says he has formed a new government for parliament approval",
+   "age": "4h",
+   "s": [
+    "Washington Examiner",
     "AP"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNU09hcl9Ga3JMVDQ0RmFnMU9kdzJNNlBXdnJWWmhsMHdvUzRmVEVHZTh4UVF5VHE2bVNXZXVXSjNqcV9iNnAxSHpSUi1sU25BbHhzdmxFYUtOcmhkTU4xRkwwaS1kYTVZeV9EdVJYaE5lenJud1pHaTdaODRlQWVWOWFtZm55Qy1ROUplTS14SDdtdXBVR1QtOFZjLXlRWXZac1Fua01zdw?oc=5"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4824532/israel-gadi-eisenkot-new-government-knesset/",
+    "AP": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6720x4480+0+0/resize/6720x4480!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2b%2F2e%2Fd92930f34e16bc136ee849a9e837%2Fimg-1180.JPG",
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26336494802162.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "A skyscraper in Saudi Arabia\u2019s capital is hit by Iran-backed Houthis as regional tensions rise",
+   "age": "4h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
+    "NPR": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
    "imgBy": "NPR"
   },
   {
-   "t": "Fire breaks out in Chinese traffic tunnel, killing 26",
+   "t": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with 'Respect'",
+   "age": "5h",
+   "s": [
+    "Breitbart",
+    "AP"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/06/watch-jennifer-hudson-wows-pope-leo-xiv-with-aretha-franklin-hits-at-vatican-christmas-concert/",
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelFJZ01OUUFhZy16RGE2bmpvWGgzTkI1M2RhREUtdUFoMXQ4bHB4bDlranFhdmxDMDFDMkNVY0R0eWYybUNSdEZ4RThKaUx3aElTa2xMUWNPN1lqT0RXWHFCRVRlNmRuR3k2V0VNVEVzZFlXZHAwWkVTczNiUU80bVpNYllsdDRwM01rVk1IVFZoM2U1Z3U1U0dONkZpSDFYTTRMdFRUNA?oc=5"
+   }
+  },
+  {
+   "t": "Van Hollen: Schumer\u2019s retirement is \u2018right decision\u2019",
    "age": "6h",
+   "s": [
+    "Breitbart",
+    "The Hill"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/clips/2026/12/06/van-hollen-schumer-retirement-is-the-right-decision-for-the-caucus/",
+    "The Hill": "https://thehill.com/homenews/senate/6262083-van-hollen-praises-schumer-retirement/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vanhollenchris_schumerchuck_120126gn06_w.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Trump picks his third White House press secretary this term",
+   "age": "14h",
+   "s": [
+    "Daily Wire",
+    "Axios"
+   ],
+   "u": {
+    "Daily Wire": "https://www.dailywire.com/news/trump-makes-surprise-pick-for-new-white-house-press-secretary",
+    "Axios": "https://www.axios.com/2026/12/05/trump-mike-waltz-white-house-press-secretary"
+   },
+   "img": "https://images.axios.com/q2XT1pOXMvYaBflX4eMX4_3xOgc=/0x0:6000x3375/1366x768/2026/12/05/1796445536953.jpg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "A surfer was killed in a suspected shark attack in southeastern Australia",
+   "age": "15h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbThkWmh4WHBmNUNpMTNJSlU1ZXAza1I4QWcxQUViQUFPUmlPaWNJTWVlZGJpRkRkS0tnS1VCbU5SRnJ1TjM4Ui1tV3FBUnV5ZW92dmJ4eldkZGtSNWUzRHY0aHRhc05LRmZJVGpveWZaSEhwazZTa2JVakF4bGpMNHJ2bFJIeWZGbVB6WWhwaWZhQWs?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVGUzX201SEtHcE11NWFKclRWZGthQUpLYjlNN0NNYVl4SkFjQkJMWV9nbXZxdmNpa3V0VVRPRURJWFA5MU5aRzJtMjhUM3BjZ3k3dGxnYmhLLTR5NENZUHVfdnBWVkoxS3M2U3ZWbXRwdmV1cnpWNnBTZUpReklwXzNmWjE1QnlsSTlKLXBMRjEySGk4NjlNa045SW5DWFRNVHlVaEMzWE1FQW83?oc=5"
+   }
+  },
+  {
+   "t": "Fire breaks out in Chinese traffic tunnel, killing 26",
+   "age": "15h",
    "s": [
     "NPR",
     "AP"
@@ -236,58 +346,6 @@
    },
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fe8%2Fb447aa4548c781eb79e51c77af74%2Fap26339326546461.jpg",
    "imgBy": "NPR"
-  },
-  {
-   "t": "US military investigating if friendly fire downed F-16 near Iran",
-   "age": "14h",
-   "s": [
-    "The Hill",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/",
-    "Wall Street Journal": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/65e1126dc49e17.76615245.jpeg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Man shot by ICE in San Antonio in critical but stable condition, Hispanic civil rights group says",
-   "age": "15h",
-   "s": [
-    "AP",
-    "Washington Post"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeUx0ZUtMZnQ1Q1ZlZkE1ZGZnckJwSXVaMUtra3Voclc3RUs0d0xtbTI5S2J6RkdKWHJDMVpDdDBWUVhvMjFSZjRjUUdJbmMyLXFubTVUdW0xbEZzaUJVdE5jLU5hdy01Y0QwVUk2SVQ2enZFODJCQ2tiakNFci1MUE00Z2dlTDJrdmpvOQ?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/immigration/2026/12/04/man-critical-condition-after-shooting-by-ice-officer-san-antonio/"
-   }
-  },
-  {
-   "t": "Over 600,000 Russian troops killed in Ukraine since Moscow invaded, UK spy agency chief says",
-   "age": "20h",
-   "s": [
-    "AP",
-    "Breitbart"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWFlNMTZDUlVhU0RwS0NoVFhRaWt0VW12dXhfVk91ZHd4eE5xN2xkUFBiMU8tdFdzME4xRVkwMFp1M1E1bzM5aTBzOTJ4UHNUUW90bHM3YU52dDZ0Ympma2Rvc1l3Qk1LWjZLQUQ3UDI0MXU2b2FMa1g5M3VrTGYtOEx4TElzWUlfeFV1ak5kTGIyV0dQd280T2xROHVTUHo0MUk4MA?oc=5",
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/05/over-600000-russian-troops-killed-in-ukraine-uk-spy-chief-claims/"
-   }
-  },
-  {
-   "t": "Huang set to appear before House Intelligence Committee",
-   "age": "22h",
-   "s": [
-    "The Hill",
-    "Washington Post"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/05/jensen-huang-will-testify-house-intelligence-committee-thursday/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/huang_jensen_congress_nvidia_12032026_AP26337677240545-2.jpg?w=900",
-   "imgBy": "The Hill"
   }
  ]
 }
