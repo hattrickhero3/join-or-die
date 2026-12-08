@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 7, 13:05 UTC",
+ "updated": "Updated Dec 8, 01:00 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,164 +114,248 @@
  },
  "stories": [
   {
-   "t": "Chuck Schumer won't seek reelection in 2028",
+   "t": "Chuck Schumer to retire in 2028 after bid to oust him as Senate Democratic leader",
    "age": "1h",
    "s": [
-    "NPR",
-    "Axios",
+    "National Review",
     "Mother Jones",
+    "The Guardian"
+   ],
+   "u": {
+    "National Review": "https://www.nationalreview.com/article/the-metamorphosis-of-chuck-schumer",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader"
+   },
+   "img": "https://i.guim.co.uk/img/media/fdab25df47041be0d17a659f0ebc8656a1c74ab6/84_0_4560_3648/master/4560.jpg?width=140&quality=85&auto=format&fit=max&s=57fbcae9e2c3c00938a48b74495d58b5",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "\u2018The Odyssey\u2019 dominates Golden Globes nominations, 'Digger' rebounds and 'Beef' leads in TV",
+   "age": "3h",
+   "s": [
+    "AP",
+    "New York Times",
     "Breitbart"
    ],
    "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQOU0yYXg4YzVzQ0RTQVVRTFdtRzcyMDlhSHpDeXhDbjkzMnFTNEFjUk5aSFB5VWJ3TUl5aFliOHdpUGhfMzhaMllxTl9TZUJsVjFjbU5PZTNteTEtMnBOeTUzY0tjR2NTaDlxN04xYXZybUxyenBJVDFDbUgxRV8ycW9zeTlIMUY3ODhvYVp3NXRqamZKaVg4Tw?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominations-odyssey-matt-damon.html",
+    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/07/christopher-nolans-the-odyssey-leads-golden-globes-nominations-with-9-nods/"
+   }
+  },
+  {
+   "t": "Knicks Owner Gave Trump an NBA Championship Ring",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "The Guardian"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/07/nyregion/trump-knicks-championship-ring-dolan.html",
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/07/donald-trump-new-york-knicks-championship-ring-james-dolan"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/07/multimedia/07met-dolan-trump-qjkz/07met-dolan-trump-qjkz-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Thomas Begay, one of the last Navajo Code Talkers, leaves a legacy of courage",
+   "age": "1h",
+   "s": [
+    "AP",
+    "Washington Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzVXNDVzQWRoXzBlRVJELXp0NUE4cWp4WjktaUdVYzhKcndlMFF1Y0kwX1ROY213TVZ4ZndoR0czVF9XRnZQeDNWUk0wSVJXamNDYVU5VUxpd0FrUGxyczdTMzRDem9GNkRucjJDdm9WY1VBT3dGbHd5SDgyUjZTMU4zWmU4MXcweG1ZSUE2MkktYWpDR0xQUW81cFQ?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/obituaries/2026/12/07/one-last-navajo-code-talkers-has-died-thomas-begay-was-101/"
+   }
+  },
+  {
+   "t": "New York City teens charged with murder on subway, China protests killing",
+   "age": "1h",
+   "s": [
+    "Reuters",
+    "The Guardian"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWVIeGkwSmJPSHZ3U0pmbXZTcGRwdUNXYXVWTkdCNkxMRXhTZWdhNG50S3lBOVNDNzktVktQRWdYRmFVUkRDR0c1N2xEOFZvaDdzNXFGZVdFcFRRd1BXZzBwZVphUndJeDlhUGE0MHJTTGZWOUxpbjN0bU1lbmNWQTZwVU14VGZfQ05BM3ptUWgzUnRURHF1eFZiTFNmVUx6NC1tWWR1MHQtaFJlU21POUtpbHg?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas"
+   },
+   "img": "https://i.guim.co.uk/img/media/0b7a278d6fd8a88a7d08f38c118fed0615ffd72c/1010_0_5842_4672/master/5842.jpg?width=140&quality=85&auto=format&fit=max&s=897ae3b6d58d924b79fbae2a7d084089",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Trump administration plans to use $300m TikTok settlement to fund DC arch",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "Breitbart"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/07/trump-administration-tiktok-settlement-dc-arch",
+    "Breitbart": "https://www.breitbart.com/tech/2026/12/07/trump-administration-plans-to-fund-triumphal-arch-with-tiktok-settlement-money/"
+   },
+   "img": "https://i.guim.co.uk/img/media/fd4e003dd5d076d288128700539483a9510813c9/441_0_4421_3536/master/4421.jpg?width=140&quality=85&auto=format&fit=max&s=3ce227d0a652dd466d38a99aac0e3c19",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Eagles\u2019 Jalen Hurts making \u2018positive progress\u2019 in recovery from blood clots",
+   "age": "1h",
+   "s": [
+    "Fox News",
+    "The Guardian"
+   ],
+   "u": {
+    "Fox News": "https://www.foxnews.com/outkick-sports/jalen-hurts-blood-clots-decreased-eagles-quarterback-shows-recovery-progress-agent-reveals",
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/07/jalen-hurts-blood-clots-recovery-philadelphia-eagles"
+   },
+   "img": "https://i.guim.co.uk/img/media/0d6c9c28d97cae6b01281fe77fc415463008dfe7/844_0_6581_5265/master/6581.jpg?width=140&quality=85&auto=format&fit=max&s=2768be696dfd98e74c72249e84d5f61b",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "A 17 year old is indicted on murder charges in the Chinese chef's NYC subway beating death",
+   "age": "1h",
+   "s": [
+    "AP",
+    "Washington Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
+   }
+  },
+  {
+   "t": "Navy says 14 sailors died by suicide, 124 attempted suicide across nine strike groups",
+   "age": "2h",
+   "s": [
+    "Washington Examiner",
+    "The Hill"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4825592/fourteen-sailors-suicide-navy-carrier-strike-groups-iran-31-attempts-in-one-carrier-group-alone/",
+    "The Hill": "https://thehill.com/policy/defense/6264429-navy-suicide-deaths-cao/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/3__9512.jpeg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Supreme Court weighs whether parents can challenge Washington law intended to help transgender youth",
+   "age": "4h",
+   "s": [
+    "AP",
+    "The Guardian"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcDRyZnlUZTlnT2pjNWxqTTNLR2lUQ1NNYzlnU0lsZHZNQnFVaE96SWhuS3JwN2lncUVNVFFxTlBmLThQaGNDdDhua0lMNmNtMWNHUW16UkFjVG9aYndsVFdybWdWbXBvVUVKTmNqRGRHRkJ2SUQtX1ZJY08wNXBOTUgwR0dOOTcxMkprYVRldWNEOXB3c1dQSmt6QllEak03b0JMZUg0aXpOYU9LaTVBTjZzR1FYTzZfSVE?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington"
+   },
+   "img": "https://i.guim.co.uk/img/media/ea420cc87787ba3b7a965eb0343ca90e97b2bfb6/568_0_4585_3668/master/4585.jpg?width=140&quality=85&auto=format&fit=max&s=d27b7955b06e065c088498f32f859d2b",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Tesla and SpaceX call off potentially biggest merger ever after failing to agree on a price",
+   "age": "5h",
+   "s": [
+    "AP",
+    "Daily Wire"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYTdyV29hZkd4dllIMVR5bEJ0XzNrNjFDNUVUTWJ4U21fb0txbk1DSF9qMW83ZnFKREtaZzZDd0dYSThUR1BpdWxURlRjb0huY1l2TDlia3M2ZjNJMXJxWjYzWndoMDlSLV9IaG1QVDdEOEFSaFI3OE14em9VdGd5T1dmQTByMjY5dVRmWGloUVNJLXYtb0Fn?oc=5",
+    "Daily Wire": "https://www.dailywire.com/news/spacex-and-tesla-call-off-the-largest-merger-ever"
+   },
+   "img": "https://dw-wp-production.imgix.net/2026/12/Gemini_Generated_Image_h79qkyh79qkyh79q-scaled.jpeg",
+   "imgBy": "Daily Wire"
+  },
+  {
+   "t": "Banksy unveils understated tribute to actor Michael Caine",
+   "age": "5h",
+   "s": [
+    "Reuters",
+    "BBC"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXRVNE1nV0Z5bkxYVUJGUUREaDM2dWg1M0QybkJzcThDSm1tVWJZc0V3blBlUzhQbFhaNTljZVRjVVRIWVN4YnFEOVR0N2lNWGx2SFFUOUQtcTVxd2FEMHFndkJFd1Y4MjZ6dmhZTWdTUHF1NFQwLU5oWFlZSmpzY2FUZjY4ZjBaR2x0V3pReFlBYXliVG9xVFQ5bFJsUU9Qa2JaakZRUzhNOFc3dVpJNQ?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/cqy7r1j3xxrro?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb14/live/b99f1020-f254-11f1-ab47-41c52e61b6df.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Convicted murderer swaps places with daughter to escape Belgian prison",
+   "age": "6h",
+   "s": [
+    "AP",
+    "BBC"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjZJUElYb012TEs5OV9oaHpKUkxmeGFUT3ZzenlUVVNfMlF2ZGVROFJOUGFOd0Mxb29ENVltYWNoUC1ieUJHMlBIdGk2NHRpRVdWdHBlUFN0U0FPWjVPTEFHZ25SY3pMaTZtRFVRcGNjSWRZbjRlYzBsVmMwVml6VzdkMW5RVUZnYXkwYngxNWJDRmNHUmJ1bw?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2528/live/f7916510-f25c-11f1-a094-5fdc692f3e33.png",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Golden Globes snubs and surprises from Tom Cruise to \u2018You Can See Everything\u2019",
+   "age": "6h",
+   "s": [
+    "New York Times",
+    "AP"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html",
+    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM2xpaVRTcHZoMXVHUjJGdEVOUWh2aUozMXJuN3VILTdCejJVLU0tNm5PdUk0Vzh0MS1vOE5FSDBaVmg0dngyQ1cxcWk1QUQ3QkYzQjJod0ZpcGhPX3QzSG4xT1Z4U1BXYzZOX19ka0FRT2poa1RHYVd1T2J5dWRRQVUwQmhZeWczNXQ0bmZ3b0UwOWV1ZlEtVWtR?oc=5"
+   }
+  },
+  {
+   "t": "See the full list of nominees for the 2027 Golden Globes",
+   "age": "7h",
+   "s": [
+    "New York Times",
+    "AP"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/07/movies/golden-globes-nominees-2027-list.html",
+    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRG5jejc0UzRITGp3dWw0RTYwZlNKajd0dnd4aTB4YVAyakNsUk0zc09JMmJMRnFRcmcxXzhtOWc1cTBud1RJN2VqWHE1TURsRkRZeTB3ZEFDdFlkaDRlSmwyTjNKaUZzY290TzBOVkxvbE5YRFE3NmgzQ0Rhb2padjNyTTAzQ01SZ2tSQ0pRdDdRQjlvYl9JRXlJQjk0TWli?oc=5"
+   }
+  },
+  {
+   "t": "Tesla, SpaceX won't merge after failing to agree to terms",
+   "age": "9h",
+   "s": [
+    "Washington Post",
+    "Axios"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/",
+    "Axios": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger"
+   },
+   "img": "https://images.axios.com/hCHtzcQRZbyQulA5RewI_cQxmMg=/0x0:7377x4150/1366x768/2026/12/07/1796645283657.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "Chuck Schumer won't seek reelection in 2028",
+   "age": "12h",
+   "s": [
+    "NPR",
+    "Axios"
+   ],
+   "u": {
     "NPR": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz",
-    "Axios": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028",
-    "Mother Jones": "https://www.motherjones.com/politics/2026/12/chuck-schumer-will-retire-senate-in-2028/",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/06/chuck-schumer-will-not-stand-for-reelection-in-2028/"
+    "Axios": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
    },
    "img": "https://images.axios.com/l8_mjkdFbiqpVHX1j8Z4IK12qOE=/0x0:6668x3751/1366x768/2026/12/06/1796553382510.jpeg",
    "imgBy": "Axios"
   },
   {
-   "t": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "age": "1h",
-   "s": [
-    "BBC",
-    "New York Times",
-    "Reuters"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-    "New York Times": "https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTW1FcjQ2X05zd2t2bWJFTnBmNzRtYkFUcWVQeDEtaW5yNElTQlhZNjFjV29RR01pSFlTNEJ5VUVCRkotVk82aWlqOFN5a1FEeWhaNURibDhINEVITF9ZRnJvYVM2TEZLSDVzcDlMRlhHc1F0T1otNVhncDZpNGJ6QzhwdEctcTdEdFRUS256emhuQQ?oc=5"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a51/live/e18a2cb0-f23a-11f1-9612-abaec9679cc0.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-   "age": "10h",
-   "s": [
-    "Reuters",
-    "Wall Street Journal",
-    "Daily Wire"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-    "Wall Street Journal": "https://www.wsj.com/politics/national-security/u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-f2223c94?mod=rss_worldnews",
-    "Daily Wire": "https://www.dailywire.com/news/u-s-military-says-f-16-near-strait-of-hormuz-was-downed-by-another-american-aircraft"
-   },
-   "img": "https://images.wsj.net/im-37745699",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "U.S. military executes Fort Hood shooter by firing squad",
-   "age": "1d",
-   "s": [
-    "Daily Wire",
-    "Washington Post",
-    "Axios"
-   ],
-   "u": {
-    "Daily Wire": "https://www.dailywire.com/news/army-firing-squad-executes-muslim-fort-hood-terrorist",
-    "Washington Post": "https://www.washingtonpost.com/national-security/2026/12/05/fort-hood-shooter-nidal-hasan-set-be-executed-by-firing-squad/",
-    "Axios": "https://www.axios.com/2026/12/05/fort-hood-nidal-hasan-execution-firing-squad"
-   },
-   "img": "https://images.axios.com/FZ5lmK4x1pqw_Gk518ZvG6TUw6s=/0x0:1920x1080/1366x768/2026/12/05/1796498950891.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "One of last WW2 Navajo Code Talkers dies",
-   "age": "1h",
-   "s": [
-    "BBC",
-    "NPR"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-    "NPR": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4846/live/16c41320-f220-11f1-805c-8fbfca3a3de6.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "South Korean battery maker LGES partially resumes production after cyberattack",
-   "age": "4h",
-   "s": [
-    "Reuters",
-    "AP"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcENJSXdCZ2p6SnRlN3JvQ01oaURFMUdPdC1XMmVVTEJnVENOa1lXWTRTSHFBbFNYUlFqaTVpck9zQ3lCYnI1bkNmcjZnSEdaNW43R01saEF0T0lBV2FVS1JLWlpXVmxmem5PenJIWW1jUWF0WEJyTkxXWmloQ1ZhenBPNjRUZ1BrLThIMVN1UmhkVWVlMnNNX3pEOVNmemRYVEdpTXE5VmZmU3ZnUmRUOURsdFE0QzFOVDAzSFY1cmI3SVljSFBIdA?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSUhXZWNPckVKTnU3TzJ0UGtzOUVHQkRWa2llTXc1R2hZbFFrUTBNNmhPa2xESk9zUDYtSDB1RXF5N2RWU192STlwSmZDS25UbW9VclFxcTUxMEdCMjdpT21vSUtvcDU0U2x0cVBxQVBCbzhRY3BZcV9CeEpwUmNuRXNBRUY5blV0MkhjdmQ5bHY1b1l1Rko1TA?oc=5"
-   }
-  },
-  {
-   "t": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
-   "age": "10h",
-   "s": [
-    "Breitbart",
-    "The Hill"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/06/u-s-military-disables-tanker-attempting-violate-iran-blockade-35-billion-oil-exports-prevented/",
-    "The Hill": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/AP26167495359337-e1782996511212.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "US military kills 2 in latest strike on suspected drug boat in Caribbean",
-   "age": "13h",
-   "s": [
-    "The Hill",
-    "The Guardian"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26324633818223-e1795197144768.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "A skyscraper in Saudi Arabia\u2019s capital is hit by Iran-backed Houthis as regional tensions rise",
-   "age": "16h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeGxJWUF1S3NDSmlvTUUyNV9CclY5T2NOTFl4RlB0eldEXzA2bmM5bW4xckdGYlBzbkpqMl80NE9ha0h5VFRxeHE1RUJIUmhIazVEeGJMcVg0MGQwVFVVOUJmR2dSXzdyTFlsbHJtR0RNUDhTSnZtbFB4OVJxMWQtOE5icU1BV1ZHb3dHVGxadVEtR0tCUkE4WHpZeHNmbEVfZjVyNFRTaw?oc=5",
-    "NPR": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2500x1666+0+0/resize/2500x1666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F97%2F55%2F0e1f00e24e7d958922104540c7bb%2Fap26340598133361.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Jennifer Hudson wows Vatican at Christmas concert and Pope Leo gets into the act with 'Respect'",
-   "age": "17h",
+   "t": "Malaysia resumes search for MH370 airliner missing for 12 years",
+   "age": "14h",
    "s": [
     "Breitbart",
     "AP"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/06/watch-jennifer-hudson-wows-pope-leo-xiv-with-aretha-franklin-hits-at-vatican-christmas-concert/",
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOelFJZ01OUUFhZy16RGE2bmpvWGgzTkI1M2RhREUtdUFoMXQ4bHB4bDlranFhdmxDMDFDMkNVY0R0eWYybUNSdEZ4RThKaUx3aElTa2xMUWNPN1lqT0RXWHFCRVRlNmRuR3k2V0VNVEVzZFlXZHAwWkVTczNiUU80bVpNYllsdDRwM01rVk1IVFZoM2U1Z3U1U0dONkZpSDFYTTRMdFRUNA?oc=5"
+    "Breitbart": "https://www.breitbart.com/asia/2026/12/07/search-for-missing-mh370-plane-resumes-malaysia-govt-confirms/",
+    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOT2Rma1FOZHJSVm5iejFoaGZPc2Y0Y3FrXzFPWmtMak1tdkF6ek1TZDdxNm5leHZ6VDk1c1RVa0tNS2QxV2tZSms2Tmk5SXlKXzlic0phcjFENXR1V29YWHRNTG9nQVNBYkJEU1kzSFpXd3BVNl9QbU5vU3VKa3BWMzIzaTVvNDRwN0MzNlUtV2RtRG1xWFlqcXc2QQ?oc=5"
    }
-  },
-  {
-   "t": "Van Hollen: Schumer\u2019s retirement is \u2018right decision\u2019",
-   "age": "18h",
-   "s": [
-    "Breitbart",
-    "The Hill"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/clips/2026/12/06/van-hollen-schumer-retirement-is-the-right-decision-for-the-caucus/",
-    "The Hill": "https://thehill.com/homenews/senate/6262083-van-hollen-praises-schumer-retirement/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/vanhollenchris_schumerchuck_120126gn06_w.jpg?w=900",
-   "imgBy": "The Hill"
   }
  ]
 }
