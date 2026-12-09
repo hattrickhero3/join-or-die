@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 9, 01:09 UTC",
+ "updated": "Updated Dec 9, 13:25 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,250 +114,136 @@
  },
  "stories": [
   {
-   "t": "Trump's sharp-tongued defender Steven Cheung to leave White House",
+   "t": "Supreme Court mulls Trump administration\u2019s deportations to \u2018third countries\u2019",
    "age": "1h",
    "s": [
-    "Washington Examiner",
-    "New York Times",
-    "Reuters",
-    "Breitbart",
-    "The Guardian",
-    "Axios",
     "The Hill",
-    "Daily Wire"
+    "Reuters",
+    "Washington Post",
+    "Washington Examiner",
+    "New York Times"
    ],
    "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4827266/three-replacements-steven-cheung-white-house/",
-    "New York Times": "https://www.nytimes.com/2026/12/08/us/politics/steven-cheung-trump-communications-director-leaving.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWG9WRlhmOFpzb0RxWFFjQkt0VVd0YjJmakVkZHdSVDJVckZpbjBiMzdXWGtEbmd6VThPQ0RrVks5NTFyT0tFUTNuandKdFMxbW1EUnpVcDhWd2JIRFcxRXlwMDJ5dkpCUUhEckZlUWVQek1mTW9INTZsWjBlRmxJajVyQVR0ZG5KSllhUldkUW5ZczNmNmppR29HRFVBNk0?oc=5",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/08/steven-cheung-stepping-down-as-white-house-communications-director-an-honor-to-be-able-to-serve-trump/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration",
-    "Axios": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
-    "The Hill": "https://thehill.com/homenews/administration/6266756-steven-cheung-trump-white-house-communications-director/",
-    "Daily Wire": "https://www.dailywire.com/news/trumps-legendary-comms-director-to-leave-white-house"
+    "The Hill": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/",
+    "Reuters": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/supreme-court/4827247/trump-third-country-deportations-supreme-court-test/",
+    "New York Times": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/05/cheungsteven_050526gn01_w.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/scotus_093026gn08_w.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Comic book icon Frank Miller, creator of \u2018Sin City\u2019 and \u2018300', dies at 69",
-   "age": "2h",
+   "t": "Far-right party takes power in a German state for the first time since World War II",
+   "age": "16h",
    "s": [
-    "New York Times",
     "AP",
-    "Breitbart",
-    "BBC"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html",
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnduN0tpNVEyTC1Yck9KX2dteHJWbFJiWEU2SXNCeHBoOUVaSU1FV2pmbmw2X2RoODZ3NnA3OWZvNmp6TEVxeHpfYlVwMHRucC1fUkx2NHV4Sjl1eTZWazQzZ0g4SkEwTk9rN3YtaFk2UllXYk02YlF3OG9FT191ZGtxcmdiRzZtcmtaeHFhQTZiREZheVNETmItYWJaUQ?oc=5",
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/08/frank-miller-comic-book-legend-behind-batman-sin-city-and-300-dies-at-69/",
-    "BBC": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b84e/live/eb52aa90-f32c-11f1-a094-5fdc692f3e33.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Alexandria Ocasio-Cortez says she will run for U.S. Senate",
-   "age": "1h",
-   "s": [
-    "The Guardian",
-    "NPR",
-    "Mother Jones"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-    "NPR": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate",
-    "Mother Jones": "https://www.motherjones.com/politics/2026/12/alexandria-ocasio-cortez-announces-senate-run-in-2028/"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7515x5010+0+0/resize/7515x5010!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F4e%2F751f52ee430b807e5dd75c50ce0d%2Fgettyimages-2304032991.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Senate vote will test support for Trump\u2019s nuclear deal with Saudi Arabia",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "The Guardian",
-    "AP"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/08/us-news/senate-shoots-down-trumps-proposed-saudi-arabia-nuclear-deal/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia",
-    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNm96YnZqbVR2dTA2STZGYUJhZGxXMk4zU0FOeTExcHBsZ1hWUk9NUlZFNXFnbWlYOGsyQnhJdjVGSmFqaU5MRnJWcjRyNThTSlhFTTFOdjJGUVMtZjV6ajNNYjh5RDJvYnlZT1NhdWJXQlAxZ1JnNUtFb3J0RXVUZlRqVVNNdDJRVWlENWZVOG40SEI1NmZXd0tTQkc?oc=5"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcrop-42450687.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "AOC says she'll run for Senate in New York in 2028",
-   "age": "1h",
-   "s": [
-    "New York Times",
-    "The Guardian",
-    "Axios"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-president-decision-2028.html",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/08/aoc-senate-democrats-president",
-    "Axios": "https://www.axios.com/2026/12/08/aoc-senate-2028-president"
-   },
-   "img": "https://images.axios.com/OPnFvJR1fsLieTVrFLgWl7HPvdQ=/0x333:3367x2227/1366x768/2026/12/08/1796735481246.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "Ocasio-Cortez to run for US Senate, reshaping Democrats' 2028 presidential field",
-   "age": "3h",
-   "s": [
-    "Reuters",
-    "AP",
-    "The Guardian"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLTBycWQxcmw4cmdRZXdqM2pNSUlGbzcxVE0wSnFBSE5ZOWRFRFQ3Qi1RbkRHei04VXF3NnROSExEMUxVTk15VWtoY1A3ZVMxX1RVM19zNkppMWptbXAwb0U4Umh0U3JPWlVQcFhYUHJTaHZWOVFBdVNKMGN3cWVmUE9FVHZRVnZjNUpKcnZXR2E5UFU3eFE?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/08/aoc-run-new-york-senate"
-   },
-   "img": "https://i.guim.co.uk/img/media/9015ba6b5e7d81cea28be4af49485f0bd6001226/694_157_4743_3795/master/4743.jpg?width=140&quality=85&auto=format&fit=max&s=9fb8a733830a1f8921a4fb4516d919b9",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "For the first time since Nazi Germany, the far right will run a German state",
-   "age": "8h",
-   "s": [
     "Axios",
-    "Wall Street Journal",
-    "NPR"
+    "Wall Street Journal"
    ],
    "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
     "Axios": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
-    "Wall Street Journal": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews",
-    "NPR": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+    "Wall Street Journal": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews"
    },
    "img": "https://images.axios.com/FlkTEN7_rvQ3YxqtOHd5TRHl4Ng=/0x0:4953x2786/1366x768/2026/12/08/1796742872409.jpeg",
    "imgBy": "Axios"
   },
   {
-   "t": "ChatGPT helped Canada school shooter avoid detection as she plotted mass killing, lawsuit says",
-   "age": "1h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTjBxU1hNNXNUZ0RRMDQtZm5XV0daOUtUaGEzcFpvVVZVbU43bU05dE9pd3NGWDhhQW9IN1hYWEdqWWctYy1FcFpjSk5ramk5d2JuTHA1bU13SGQ4TVg0NG1PQTdGOTVaWHdYcV83NVBzYVBxa1FNZlh4dEprd1JRN082SDNzMTNqT0N0TWt5SUhrdmpkNVBGN1RrME9ydmlSX1FjdlBzRQ?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6613x4409+0+0/resize/6613x4409!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbb%2Faa%2Fda2b41c54ca38f1c8beea05b8264%2Fgettyimages-2261008686.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Trump says he\u2019s declaring Fort Hood shooting \u2018Act of Terrorism\u2019",
-   "age": "1h",
-   "s": [
-    "The Hill",
-    "Washington Examiner"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/newsletters/defense-national-security/6267594-trump-declares-fort-hood-terrorism/",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4827107/trump-fort-hood-shooting-terrorism-death-count/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26339800369465-e1796776403663.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "US alleges Chinese CEO worked with Megaspeed to divert Nvidia technology to China",
+   "t": "Australia hits TikTok with first fine over social media ban",
    "age": "1h",
    "s": [
     "Reuters",
-    "AP"
+    "BBC"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTzhqakNycFR5ZUptM08yMXhSS001andsNzZfeDJ4ZmhFcllVQ0ljUlJFTzNqdU5kVk9HelZ1enVPdHVfLXc3UU9MdW9GY1ZqX3diTngzd2kxZmRMR2RicTU1ajltMmlBLUx2VVByWXZDV0JWUUxwS2pVdUs4WkFRYUdTVURjQWIyZHZETW12SFNSbHRNaUVrVEswak9JMTVUV0lvalNXMV9xZXpvRFlwcmlZSlpnQmFVSThjX3hFdw?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOanN1LWF4TzltU0tsRW1LaG5OcHNrOXN2dVlMcG8ta2JRS3NjalVSTk1Bc0xFS09sTVRPSVAyYUc5X2xxZkxaTGlfZzY5VndRZzlSYWVsOU1XeVVBRnhfUDFkekRtclVmSlJLTzN0YVZKaS1XeDFnWHBKZnUzS3JGTHNSRmxCM0V2Yzh3UDZVSkdfR2VyeE5UR3Vya1NhN1JJNFRRSmk2MExXWDg?oc=5"
+    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2F5eWJpUFZwdzZBaDFlRGZvUjl6OWxJSWdkazJMRmt2czdBeVByOVlSMVVNZFh3RGQ1VTdLQmM1ZE5FOGUzejMzdGg4NGxTa1poaDF3SWNnRS05c0JZdFRpNUJKakthMVRfem5LVXBoNDFhSkhqRkdIaWdZb19RWUJDd3JSYW15VUNsMGhGZnRyc3pxTHg1WEgtd3RuRkVwU2xUTnM2UjJraTNpcE5nZEZFS0I?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Man charged with spying on UK Foreign Office staff for Iran",
+   "age": "1h",
+   "s": [
+    "BBC",
+    "Reuters"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5ab/live/8e64b620-f3ae-11f1-99a1-253766e7ad8b.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
+   "age": "2h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5",
+    "NPR": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4429x3181+0+0/resize/4429x3181!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F3d%2F654916694ef09b56a5cbd0916ceb%2Fap26343185607307.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+   "age": "10h",
+   "s": [
+    "AP",
+    "Mother Jones"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/alexandria-ocasio-cortez-announces-senate-run-in-2028/"
    }
   },
   {
-   "t": "Watch live: Pelosi gives farewell speech from House floor",
-   "age": "1h",
+   "t": "Supreme Court wrestles with Arizona law requiring citizenship proof and voter-roll purges",
+   "age": "14h",
    "s": [
-    "Washington Examiner",
+    "AP",
     "The Hill"
    ],
    "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/house/4826590/watch-live-nancy-pelosi-farewell-address-house/",
-    "The Hill": "https://thehill.com/homenews/house/6266744-watch-live-nancy-pelosi-farewell-speech-house-floor/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2025/11/PelosiFoloMemorable_Rego_AP-SFChronicle_GabrielleLurie.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
-   "age": "2h",
-   "s": [
-    "Wall Street Journal",
-    "Breitbart"
-   ],
-   "u": {
-    "Wall Street Journal": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=rss_worldnews",
-    "Breitbart": "https://www.breitbart.com/economy/2026/12/08/ap-chinese-executive-accused-of-helping-megaspeed-divert-nvidia-chips-to-china/"
-   },
-   "img": "https://images.wsj.net/im-94377173",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Supreme Court wrestles with Arizona proof-of-citizenship, voter purge laws",
-   "age": "4h",
-   "s": [
-    "The Hill",
-    "New York Times"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/",
-    "New York Times": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html"
+    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjIzU2FDcnloZVgyY1NGdHk1LW9sMkRjbnYyRll6ck5zLUxiNGZNRG5Xck5sSndVMFNLZGhRMDYySWw5NHNkUnh5aUZjUzM3NWZTSERjVWdvcV9hVGIyZHJNMFVPcEh3X2IwelZ0RjJrNm5vanJHSjZPMmdEbjY1VkhqVS04ZGJZRzVlMUo2N09YX1A2X1JucUpPaDVUREdWRTFjdg?oc=5",
+    "The Hill": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/scotus_093026gn07_w.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Biden\u2019s presidential library will be housed in Wilmington Public Library building",
-   "age": "4h",
+   "t": "Steven Cheung to step down as Trump\u2019s White House communications director",
+   "age": "16h",
    "s": [
-    "The Hill",
-    "Breitbart"
+    "Breitbart",
+    "The Guardian"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6266941-joe-biden-presidential-library-wilmington/",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/08/nolte-embattled-joe-biden-presidential-library-to-be-housed-at-delaware-public-library/"
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/08/steven-cheung-stepping-down-as-white-house-communications-director-an-honor-to-be-able-to-serve-trump/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a68a3fb7ca0c8.62495986-e1794237250338.jpeg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://i.guim.co.uk/img/media/b2c2e7e2441656c1b1a122b6700fc90d699e13af/613_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=f4d0bd4f192219e44d5caf6e2b469a03",
+   "imgBy": "The Guardian"
   },
   {
-   "t": "Far-right party takes power in a German state for the first time since World War II",
-   "age": "7h",
+   "t": "Trump's communications director to leave White House in new year",
+   "age": "17h",
    "s": [
-    "New York Times",
-    "AP"
+    "Axios",
+    "Daily Wire"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5"
+    "Axios": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
+    "Daily Wire": "https://www.dailywire.com/news/trumps-legendary-comms-director-to-leave-white-house"
    },
-   "img": "https://static01.nyt.com/images/2026/12/08/multimedia/08int-germany-afd-01-vkgj/08int-germany-afd-01-vkgj-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "A 17-year-old is indicted on murder charges in the Chinese chef's NYC subway beating death",
-   "age": "23h",
-   "s": [
-    "AP",
-    "Washington Post"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWhZaDB6NTd6SGY3cy00Z2UtUVhJWjVBSEZIeUtkaUF6RTdSR0xFVTBhZllEMDhOeV9oX1djMTRHSDRoa3NKQjdTUml6bXU3WkNMZG13UmpORzRrd2g0SGxySlBpWFlqemRuVkpqdHpuOFVxNTdTVnlES2tMT0JFdG1zVDh5a25PVGZIejZTZGgya1JqVWR2MXBHSFZNTjFmbEE?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/07/17-year-old-indicted-murder-charge-new-york-beating-death-chinese-chef/"
-   }
+   "img": "https://images.axios.com/q_XrOD9_qe2jUaeVeQsi7TOsGg0=/0x0:4779x2688/1366x768/2026/12/08/1796758303051.jpeg",
+   "imgBy": "Axios"
   },
   {
    "t": "Tesla, SpaceX won't merge after failing to agree to terms",
