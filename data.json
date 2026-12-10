@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 10, 01:25 UTC",
+ "updated": "Updated Dec 10, 13:35 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,16 +114,20 @@
  },
  "stories": [
   {
-   "t": "Education Department revokes American Bar Association\u2019s ability to accredit law schools",
-   "age": "1h",
+   "t": "Trump administration strips American Bar Association\u2019s authority to accredit law schools",
+   "age": "10h",
    "s": [
-    "The Guardian",
+    "Washington Post",
+    "AP",
     "New York Times",
+    "The Guardian",
     "The Hill"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+    "Washington Post": "https://www.washingtonpost.com/education/2026/12/09/education-dept-strips-american-bar-associations-ability-oversee-law-schools/",
+    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHh4VnNqbUQ0ZWpxUmNSdGg3cWlCYTZZS0JNMW1LZU5QcGxfdktuT014VFlLbUNkYjRTWGFVeVhHYl9ndktjQ243X2w0TEFYWERmSnB4b2szVnJaV2VwcTFUZFRhYjBGazg4WUV4QnlJejZ5UEdsc2dsbVpBa180UHdXcmlDVmozcWd0ZU1OOWliTDVNT05vbXBnWEVQaG9CQ3dRQkJCOGptQQ?oc=5",
     "New York Times": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
     "The Hill": "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/judge_chambers_books_gavel_07142010_AP24101721194195-2.jpg?w=900",
@@ -131,7 +135,7 @@
   },
   {
    "t": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure",
-   "age": "2h",
+   "age": "14h",
    "s": [
     "AP",
     "NPR",
@@ -146,36 +150,64 @@
    "imgBy": "NPR"
   },
   {
-   "t": "House passes bill to avert government shutdown",
+   "t": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
    "age": "1h",
    "s": [
-    "The Guardian",
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says",
+   "age": "10h",
+   "s": [
+    "AP",
+    "The Guardian"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+   },
+   "img": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=140&quality=85&auto=format&fit=max&s=66d86ee3e7bfe371aa5712aee6db7a58",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "House passes bill that would ban lawmakers from buying stocks",
+   "age": "11h",
+   "s": [
+    "NPR",
+    "Daily Wire"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
+    "Daily Wire": "https://www.dailywire.com/news/house-passes-stock-buying-ban-for-lawmakers-a-day-after-pelosi-says-bye"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8618x5746+0+0/resize/8618x5746!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F86%2Fd75944a34ac79f85df4bb263a5db%2Fap26323678599076.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "The House passes a short-term government funding bill to avoid a looming shutdown",
+   "age": "11h",
+   "s": [
+    "AP",
     "Axios"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+    "AP": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5",
     "Axios": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
    },
    "img": "https://images.axios.com/CczJPkcaxWiN8R2q3MOtkvaZbls=/0x0:7420x4174/1366x768/2026/12/09/1796834633437.jpeg",
    "imgBy": "Axios"
   },
   {
-   "t": "Cassidy: Impeaching Trump was \u2018the best vote I ever took in my life\u2019",
-   "age": "1h",
-   "s": [
-    "Washington Examiner",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/senate/4829073/bill-cassidy-jan-6-trump-impeachment-vote/",
-    "The Hill": "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/cassidybill_071626gn01_w.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
    "t": "Supreme Court grills Trump administration on \u2018third country\u2019 deportations",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "Washington Post",
     "Mother Jones"
@@ -187,7 +219,7 @@
   },
   {
    "t": "Mitch McConnell speaks on Senate floor for first time since hospitalization \u2013 video",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "The Guardian",
     "Breitbart"
@@ -198,114 +230,6 @@
    },
    "img": "https://i.guim.co.uk/img/media/51e5507cdf14179ea1a5500726d620696ef6f78a/312_51_1287_1029/master/1287.jpg?width=140&quality=85&auto=format&fit=max&s=6d2bcf046850331d541948f795fa5b65",
    "imgBy": "The Guardian"
-  },
-  {
-   "t": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
-   "age": "2h",
-   "s": [
-    "New York Times",
-    "Axios"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
-    "Axios": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
-   },
-   "img": "https://images.axios.com/rlR2tiJgYQrOPiDyAAY0P9esdHo=/0x0:5616x3159/1366x768/2026/12/08/1796742641580.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "House passes stock trading ban that extends to all three branches",
-   "age": "2h",
-   "s": [
-    "The Hill",
-    "Fox News"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/",
-    "Fox News": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/06/steilbryan_061026gn02_w.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "US House votes to avert shutdown as Senate struggles to align on strategy",
-   "age": "2h",
-   "s": [
-    "Reuters",
-    "Washington Post"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/"
-   }
-  },
-  {
-   "t": "FBI Director Patel Makes Unannounced Trip to Russia",
-   "age": "2h",
-   "s": [
-    "The Guardian",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
-    "Wall Street Journal": "https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299?mod=rss_worldnews"
-   },
-   "img": "https://images.wsj.net/im-09191949",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Princess Diana\u2019s iconic black \u2018revenge dress\u2019 sells at auction for $7.2 million",
-   "age": "3h",
-   "s": [
-    "AP",
-    "Reuters"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVJSNS1iR3JQMVBSa2M0M3Bqd0l3U2wzU3dWVzRIQ3hnMFRJdks3WHA0MFIwMVRzUkZCVTIwcjR6ekxBWVMwakNVZGUybXNRU3FQRGE5SDNRbVNYVG5ULWJiYjh0dVcxR0d5dWZZc29saW5lb2pjWGVHWlZpdllBY24wWG4yWnlkM0xCd3FNVERiV3V5MXhYMG1QcHY?oc=5",
-    "Reuters": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVRyd3h3YkpacFNseGZBMW9aN21TeklCWldjaDVfR085dTVsQm05SDlzX2l3WldkVldqOGNjS3ZfQXNNam44VVVDZjJ1bktCZ3BDU1BCMTQtMTZnSllnZ3dFUnptRVNBRHNKb2lnV0hXUE5vNmRJTkdET1BhaGpud09FWUIwT0hOdXh6TkFiSWZGd0hnX3g1cVFqUmMtMGIyZHc?oc=5"
-   }
-  },
-  {
-   "t": "Air Force chief says US will test space-based missile interceptor in 2027",
-   "age": "3h",
-   "s": [
-    "The Hill",
-    "Reuters"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/defense/6270080-us-plans-space-missile-interceptor/",
-    "Reuters": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODJ1dDdnVHhBTHVzYldlV1I5TERpWlZLalJ1NVVSLXJFWWJ2eUVJR1B3WFViNzI2Q1duc0FmTVVEWGdHRkQtWWdtcUNqOHdlaUxuc1Z0eVRoTVRTcEFJZ2RuamRMRWwxRzZDNTJjV21FR3RyUUE4ei1pZkU2eFVYVlQ5UnRCRlNId1ZDbU5KbGVVYTU4dXZ4bUx1NDlIWmFjOW9MVTJZdDFBcTcwejZ2c3oxaHJMUQ?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/space_force_02122021_AP26259741163203-2.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
-   "age": "3h",
-   "s": [
-    "BBC",
-    "Reuters"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVm9TVDBabEdfYkpWMm1UdFptVm5F?oc=5"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Diana's 'revenge dress' sells for $5.8m at New York auction",
-   "age": "4h",
-   "s": [
-    "The Guardian",
-    "BBC"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
-    "BBC": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg",
-   "imgBy": "BBC"
   },
   {
    "t": "For the first time since Nazi Germany, the far right will run a German state",
