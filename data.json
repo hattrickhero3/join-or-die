@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 9, 13:25 UTC",
+ "updated": "Updated Dec 10, 01:25 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,149 +114,211 @@
  },
  "stories": [
   {
-   "t": "Supreme Court mulls Trump administration\u2019s deportations to \u2018third countries\u2019",
+   "t": "Education Department revokes American Bar Association\u2019s ability to accredit law schools",
    "age": "1h",
    "s": [
-    "The Hill",
-    "Reuters",
-    "Washington Post",
-    "Washington Examiner",
-    "New York Times"
+    "The Guardian",
+    "New York Times",
+    "The Hill"
    ],
    "u": {
-    "The Hill": "https://thehill.com/regulation/court-battles/6268014-supreme-court-trump-administration-third-country-deportations/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbGtiQkZTclkzRWF3eXVxT2FlRVJRcWJ6a05zMWVoTERwMHVZUWoxekNMOFYySjc4Q1dvWEZ5alZVbHpqbHdnQmJubnVoMzFzZ2k5ZlF4bWJWd0NTRXpPaGZGcHhVZU0tbW00VjduZnFFMFdwdDFDTjhPTDdqNnNWdC16NzdhdTBHRGZPMXhNQTFxNmEybjhKSVVMSmMzcVZJaVRNejhRUEFJRjh6N05uZlRuNXlPaHNwR3k4bEVCQnVMMkhpY055YlBn?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/supreme-court/4827247/trump-third-country-deportations-supreme-court-test/",
-    "New York Times": "https://www.nytimes.com/2026/12/09/us/politics/supreme-court-third-country-deportations.html"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
+    "New York Times": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
+    "The Hill": "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/scotus_093026gn08_w.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/judge_chambers_books_gavel_07142010_AP24101721194195-2.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Far-right party takes power in a German state for the first time since World War II",
-   "age": "16h",
+   "t": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure",
+   "age": "2h",
    "s": [
     "AP",
-    "Axios",
-    "Wall Street Journal"
+    "NPR",
+    "Daily Wire"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZks0b3JXOUY4QzZyMHNfZTB2RTBiQlBnWHA1dDBzeVVjT2NINHVzWkdaNmYtdnN0VnBSd0lrb3hTclZsYlkxR0xvWVlEdHdqalRjWDhJTTZXRTg4bjlnRjhkYnNFN0FXV1J5aGZLdkR0bUZPQTJPLXV4ejBpektGb1B2RExCWjBHcEpha19kdjhWX2hRTlo4Q2ludUFxS2tkaGtUX2ZXX1I?oc=5",
-    "Axios": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
-    "Wall Street Journal": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews"
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
+    "NPR": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
+    "Daily Wire": "https://www.dailywire.com/news/fed-hikes-rates-despite-trump-pressure-signals-more-to-come"
    },
-   "img": "https://images.axios.com/FlkTEN7_rvQ3YxqtOHd5TRHl4Ng=/0x0:4953x2786/1366x768/2026/12/08/1796742872409.jpeg",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3744x2496+0+0/resize/3744x2496!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F7b%2F510f710246b38941b104a8f218c7%2Fgettyimages-2302419998-1.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "House passes bill to avert government shutdown",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "Axios"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill",
+    "Axios": "https://www.axios.com/2026/12/09/government-shutdown-house-vote-spending-bill"
+   },
+   "img": "https://images.axios.com/CczJPkcaxWiN8R2q3MOtkvaZbls=/0x0:7420x4174/1366x768/2026/12/09/1796834633437.jpeg",
    "imgBy": "Axios"
   },
   {
-   "t": "Australia hits TikTok with first fine over social media ban",
+   "t": "Cassidy: Impeaching Trump was \u2018the best vote I ever took in my life\u2019",
    "age": "1h",
    "s": [
-    "Reuters",
-    "BBC"
+    "Washington Examiner",
+    "The Hill"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2F5eWJpUFZwdzZBaDFlRGZvUjl6OWxJSWdkazJMRmt2czdBeVByOVlSMVVNZFh3RGQ1VTdLQmM1ZE5FOGUzejMzdGg4NGxTa1poaDF3SWNnRS05c0JZdFRpNUJKakthMVRfem5LVXBoNDFhSkhqRkdIaWdZb19RWUJDd3JSYW15VUNsMGhGZnRyc3pxTHg1WEgtd3RuRkVwU2xUTnM2UjJraTNpcE5nZEZFS0I?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/senate/4829073/bill-cassidy-jan-6-trump-impeachment-vote/",
+    "The Hill": "https://thehill.com/homenews/senate/6270431-cassidy-trump-impeachment-conviction-vote/"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg",
-   "imgBy": "BBC"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/cassidybill_071626gn01_w.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "Man charged with spying on UK Foreign Office staff for Iran",
+   "t": "Supreme Court grills Trump administration on \u2018third country\u2019 deportations",
    "age": "1h",
+   "s": [
+    "Washington Post",
+    "Mother Jones"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/"
+   }
+  },
+  {
+   "t": "Mitch McConnell speaks on Senate floor for first time since hospitalization \u2013 video",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "Breitbart"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/video/2026/dec/09/mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization-video",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/09/elder-abuse-mumbling-mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization/"
+   },
+   "img": "https://i.guim.co.uk/img/media/51e5507cdf14179ea1a5500726d620696ef6f78a/312_51_1287_1029/master/1287.jpg?width=140&quality=85&auto=format&fit=max&s=6d2bcf046850331d541948f795fa5b65",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+   "age": "2h",
+   "s": [
+    "New York Times",
+    "Axios"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/09/us/politics/kash-patel-fbi-russia-visit.html",
+    "Axios": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+   },
+   "img": "https://images.axios.com/rlR2tiJgYQrOPiDyAAY0P9esdHo=/0x0:5616x3159/1366x768/2026/12/08/1796742641580.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "House passes stock trading ban that extends to all three branches",
+   "age": "2h",
+   "s": [
+    "The Hill",
+    "Fox News"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/",
+    "Fox News": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/06/steilbryan_061026gn02_w.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "US House votes to avert shutdown as Senate struggles to align on strategy",
+   "age": "2h",
+   "s": [
+    "Reuters",
+    "Washington Post"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWGhoMGtNOUp3SEFzV2w2V0lsQUlKUUNxQzhxR1h6SVBILWZzOHROdVJmZXdScVJ6bnlEd2hxYmNiTjZwMTNyVlZ6MnZXelV6TUJGM0NQSDFXdFA1U1JUb1E2cWl1ZnZiME5xZ1FMS2hFdnRScEZ0NE1BRWpCWXlqUkVLM1l5MFZWMEozNzlJVUJTNkk0a1ltNGJLdTh0d2ZSZzFmMjFNU0Y4ZXhqY0NEMlBRcV9tTms2NjFTZFIxVjFmYV9i?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/business/2026/12/09/house-votes-avert-shutdown-senate-still-pursuing-separate-plan/"
+   }
+  },
+  {
+   "t": "FBI Director Patel Makes Unannounced Trip to Russia",
+   "age": "2h",
+   "s": [
+    "The Guardian",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/fbi-director-kash-patel-visit-moscow",
+    "Wall Street Journal": "https://www.wsj.com/us-news/law/fbi-director-patel-makes-unannounced-trip-to-russia-5e635299?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-09191949",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Princess Diana\u2019s iconic black \u2018revenge dress\u2019 sells at auction for $7.2 million",
+   "age": "3h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTVJSNS1iR3JQMVBSa2M0M3Bqd0l3U2wzU3dWVzRIQ3hnMFRJdks3WHA0MFIwMVRzUkZCVTIwcjR6ekxBWVMwakNVZGUybXNRU3FQRGE5SDNRbVNYVG5ULWJiYjh0dVcxR0d5dWZZc29saW5lb2pjWGVHWlZpdllBY24wWG4yWnlkM0xCd3FNVERiV3V5MXhYMG1QcHY?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVRyd3h3YkpacFNseGZBMW9aN21TeklCWldjaDVfR085dTVsQm05SDlzX2l3WldkVldqOGNjS3ZfQXNNam44VVVDZjJ1bktCZ3BDU1BCMTQtMTZnSllnZ3dFUnptRVNBRHNKb2lnV0hXUE5vNmRJTkdET1BhaGpud09FWUIwT0hOdXh6TkFiSWZGd0hnX3g1cVFqUmMtMGIyZHc?oc=5"
+   }
+  },
+  {
+   "t": "Air Force chief says US will test space-based missile interceptor in 2027",
+   "age": "3h",
+   "s": [
+    "The Hill",
+    "Reuters"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/defense/6270080-us-plans-space-missile-interceptor/",
+    "Reuters": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODJ1dDdnVHhBTHVzYldlV1I5TERpWlZLalJ1NVVSLXJFWWJ2eUVJR1B3WFViNzI2Q1duc0FmTVVEWGdHRkQtWWdtcUNqOHdlaUxuc1Z0eVRoTVRTcEFJZ2RuamRMRWwxRzZDNTJjV21FR3RyUUE4ei1pZkU2eFVYVlQ5UnRCRlNId1ZDbU5KbGVVYTU4dXZ4bUx1NDlIWmFjOW9MVTJZdDFBcTcwejZ2c3oxaHJMUQ?oc=5"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/space_force_02122021_AP26259741163203-2.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+   "age": "3h",
    "s": [
     "BBC",
     "Reuters"
    ],
    "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cq5y1e6x3dzxo?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWHBtenV3UlNMczBPMGdTNkN5bHVEd2JtNzdVUS12dV9mc2JzNFo2Z0trSHEwLTJTcW4wZGFTc2FrWFlVVU5vTC1rNU5aTGFXaGRENGMtT0JYaG5PTW0yLUNXRThIckFsZFduMFpCNVJNUkJ6RFktc3k1RGE3Q2VSTTIzMWEwcFBoYm1rQS1pb1dENjJxcFYxcE5DbXdDdTE1V1BueS1n?oc=5"
+    "BBC": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOemNEanFPTFZHUlhqNUV6MkNCemRhay1wcmpnZjVXMW9yX1lzT1RKUzIwbVpvMDhaRXVIWmpwZWd4OEo2alNMVkZUc2hrN2V2dXRrS2RNcERRQVBzajZhTmJjSVEyMld4UGtRZFNYc3ktT3ZTYUFReVlNeEtFWHJiOTNldTNjNWNvYWhqMzcyR0tRbzJWTnJ6dERSZnlwUlFFaUhrY3ZteGRmZnRIXzdnMG1OVm9TVDBabEdfYkpWMm1UdFptVm5F?oc=5"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5ab/live/8e64b620-f3ae-11f1-99a1-253766e7ad8b.jpg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg",
    "imgBy": "BBC"
   },
   {
-   "t": "Iran-backed Houthi rebels strike skyscraper in Saudi capital, second hit in less than a week",
-   "age": "2h",
+   "t": "Diana's 'revenge dress' sells for $5.8m at New York auction",
+   "age": "4h",
    "s": [
-    "AP",
-    "NPR"
+    "The Guardian",
+    "BBC"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOS2ZxQ1dqcWtYTzQ1QUpIaXdCUVVzeDdlMTNLSzZIbTY0cmVDcG9ELXk4TnAycjk2OEF5Z2FmbGtRRWY4SkJxQ2dUYVQyZGVHN1B3SExGQ2lQQzNncWR5NWF5ejBjbThwOGVnU2g4azU2WUJ6d2FwbTZRMzF0VlllZV9yZVl1U2JSLXFvT0JWTm9GVmZEdGcya2liXzVUVERJTE4tVjVTeEZFdw?oc=5",
-    "NPR": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+    "The Guardian": "https://www.theguardian.com/us-news/video/2026/dec/09/princess-dianas-revenge-dress-at-new-york-city-auction-video",
+    "BBC": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4429x3181+0+0/resize/4429x3181!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd9%2F3d%2F654916694ef09b56a5cbd0916ceb%2Fap26343185607307.jpg",
-   "imgBy": "NPR"
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg",
+   "imgBy": "BBC"
   },
   {
-   "t": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-   "age": "10h",
-   "s": [
-    "AP",
-    "Mother Jones"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
-    "Mother Jones": "https://www.motherjones.com/politics/2026/12/alexandria-ocasio-cortez-announces-senate-run-in-2028/"
-   }
-  },
-  {
-   "t": "Supreme Court wrestles with Arizona law requiring citizenship proof and voter-roll purges",
-   "age": "14h",
-   "s": [
-    "AP",
-    "The Hill"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMjIzU2FDcnloZVgyY1NGdHk1LW9sMkRjbnYyRll6ck5zLUxiNGZNRG5Xck5sSndVMFNLZGhRMDYySWw5NHNkUnh5aUZjUzM3NWZTSERjVWdvcV9hVGIyZHJNMFVPcEh3X2IwelZ0RjJrNm5vanJHSjZPMmdEbjY1VkhqVS04ZGJZRzVlMUo2N09YX1A2X1JucUpPaDVUREdWRTFjdg?oc=5",
-    "The Hill": "https://thehill.com/homenews/campaign/6264741-supreme-court-arizona-voting-laws-citizenship/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/scotus_093026gn07_w.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Steven Cheung to step down as Trump\u2019s White House communications director",
-   "age": "16h",
-   "s": [
-    "Breitbart",
-    "The Guardian"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/08/steven-cheung-stepping-down-as-white-house-communications-director-an-honor-to-be-able-to-serve-trump/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/08/steven-cheung-resigns-trump-administration"
-   },
-   "img": "https://i.guim.co.uk/img/media/b2c2e7e2441656c1b1a122b6700fc90d699e13af/613_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=f4d0bd4f192219e44d5caf6e2b469a03",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Trump's communications director to leave White House in new year",
-   "age": "17h",
-   "s": [
-    "Axios",
-    "Daily Wire"
-   ],
-   "u": {
-    "Axios": "https://www.axios.com/2026/12/08/steven-cheung-leaving-trump-white-house",
-    "Daily Wire": "https://www.dailywire.com/news/trumps-legendary-comms-director-to-leave-white-house"
-   },
-   "img": "https://images.axios.com/q_XrOD9_qe2jUaeVeQsi7TOsGg0=/0x0:4779x2688/1366x768/2026/12/08/1796758303051.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "Tesla, SpaceX won't merge after failing to agree to terms",
+   "t": "For the first time since Nazi Germany, the far right will run a German state",
    "age": "1d",
    "s": [
-    "Washington Post",
-    "Axios"
+    "Axios",
+    "Wall Street Journal"
    ],
    "u": {
-    "Washington Post": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/",
-    "Axios": "https://www.axios.com/2026/12/07/tesla-spacex-musk-merger"
+    "Axios": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
+    "Wall Street Journal": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews"
    },
-   "img": "https://images.axios.com/hCHtzcQRZbyQulA5RewI_cQxmMg=/0x0:7377x4150/1366x768/2026/12/07/1796645283657.jpeg",
+   "img": "https://images.axios.com/FlkTEN7_rvQ3YxqtOHd5TRHl4Ng=/0x0:4953x2786/1366x768/2026/12/08/1796742872409.jpeg",
    "imgBy": "Axios"
   }
  ]
