@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 10, 13:35 UTC",
+ "updated": "Updated Dec 11, 01:20 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,86 +114,172 @@
  },
  "stories": [
   {
-   "t": "Trump administration strips American Bar Association\u2019s authority to accredit law schools",
-   "age": "10h",
+   "t": "Don McLean, singer of American Pie, dies at 81",
+   "age": "1h",
    "s": [
-    "Washington Post",
+    "BBC",
     "AP",
     "New York Times",
-    "The Guardian",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/education/2026/12/09/education-dept-strips-american-bar-associations-ability-oversee-law-schools/",
-    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHh4VnNqbUQ0ZWpxUmNSdGg3cWlCYTZZS0JNMW1LZU5QcGxfdktuT014VFlLbUNkYjRTWGFVeVhHYl9ndktjQ243X2w0TEFYWERmSnB4b2szVnJaV2VwcTFUZFRhYjBGazg4WUV4QnlJejZ5UEdsc2dsbVpBa180UHdXcmlDVmozcWd0ZU1OOWliTDVNT05vbXBnWEVQaG9CQ3dRQkJCOGptQQ?oc=5",
-    "New York Times": "https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/trump-administration-american-bar-association-law-school-accreditor",
-    "The Hill": "https://thehill.com/homenews/education/6270234-education-department-aba-american-bar-association-law-school-accreditation/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/judge_chambers_books_gavel_07142010_AP24101721194195-2.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump\u2019s pressure",
-   "age": "14h",
-   "s": [
-    "AP",
-    "NPR",
+    "Washington Post",
     "Daily Wire"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMHJGODlsSE4xOHZmVGRKVzEyODYxNTY1VmhhV2Z0ZDFOcGFDeGpxcnU1V0hEUmFESHViX0FFcjRjUDNKSlBPSlR1ZFctekFUcU5RS3IwZmZGdFlOeWNidC1BVFJTTVd4eEtPRm03WExzWWFMZkt6ZFRSWDhfUE1mMGtBTHRGNnlTaXhGZXVITEVVcnZfT2NVTzZNX0F2UQ?oc=5",
-    "NPR": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation",
-    "Daily Wire": "https://www.dailywire.com/news/fed-hikes-rates-despite-trump-pressure-signals-more-to-come"
+    "BBC": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+    "AP": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMnFxeWV3RnZUcFRES21IT3lobFdSSDJLMnFUSDhrSmRoWmNja3pfbGtqY1VDVU5rcXZ1RGNOb0tSVFpvWWRsTy1zM1RNSHI4VXRKM2xvUjdhLXdxbF9CWUlydVRuOTlhZHFoamRFbmZGVGNHbXJqbERkMWZ4LXZWODdqRUEySWRLSl9XS3JkX0NPUQ?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
+    "Washington Post": "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/",
+    "Daily Wire": "https://www.dailywire.com/news/don-mclean-who-turned-a-rock-n-roll-tragedy-into-american-pie-dies-at-81"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3744x2496+0+0/resize/3744x2496!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F24%2F7b%2F510f710246b38941b104a8f218c7%2Fgettyimages-2302419998-1.jpg",
-   "imgBy": "NPR"
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6b/live/373840a0-f4fe-11f1-822d-57100dd59d2c.jpg",
+   "imgBy": "BBC"
   },
   {
-   "t": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+   "t": "US House backs resolution seeking to end Iran war",
    "age": "1h",
    "s": [
-    "NPR",
-    "AP"
+    "The Guardian",
+    "Reuters",
+    "The Hill",
+    "Washington Examiner",
+    "Fox News"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference",
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
+    "Reuters": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRTU1b1FsbnFMd0tGWk1XQ3RQem1yR0hyQ3BmOUZlX04ybXk1MURkbzVqbk1VLTFYSENlM29yOGtZWVR5Q0VwVDFQQ19mUnlaTk9JRlZvc1NKZ3hMVFZZN3lkY0JHOVFaaFMyUEJpTlJMOEtKY3RIcW5jdFROVnBpbkN1Y1hpcVotQXc4UE5fLTRxM3RSeUE?oc=5",
+    "The Hill": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/",
+    "Fox News": "https://www.foxnews.com/politics/house-passes-fourth-iran-war-powers-resolution-effort-limit-trumps-authority"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
-   "imgBy": "NPR"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/khannaro_120226gn01_w.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "AI attacks hit at least 17 states\u2019 unemployment systems and 7 take portals offline, AP source says",
-   "age": "10h",
+   "t": "Netanyahu ousted as Eisenkot confirmed as Israel\u2019s prime minister",
+   "age": "1h",
+   "s": [
+    "New York Post",
+    "The Hill",
+    "Daily Wire"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/10/world-news/what-happens-to-netanyahus-corruption-charges/",
+    "The Hill": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
+    "Daily Wire": "https://www.dailywire.com/news/israels-gadi-eisenkot-teams-with-arabs-to-oust-netanyahu-take-over-as-prime-minister"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344588262007-e1796935194933.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Former Gavin Newsom aide is sentenced on fraud charges",
+   "age": "2h",
+   "s": [
+    "Washington Post",
+    "The Guardian"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/10/former-gavin-newsom-aide-is-sentenced-fraud-charges/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/10/california-gavin-newsom-dana-williamson-sentenced-fraud"
+   },
+   "img": "https://i.guim.co.uk/img/media/c655763a3dee0a84bb16479fc8d30877baf654ac/418_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=16ec3389fba81c1477ae8804b08c6e61",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Dario Amodei Is Not the Person of the Year",
+   "age": "3h",
+   "s": [
+    "Mother Jones",
+    "Breitbart"
+   ],
+   "u": {
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/time-person-of-year-anthropic-ceo-dario-amodei-trump-wars-voters-tariffs/",
+    "Breitbart": "https://www.breitbart.com/tech/2026/12/10/time-magazine-names-anthropic-ceo-dario-amodei-as-2026-person-of-the-year/"
+   }
+  },
+  {
+   "t": "Newsom\u2019s former chief of staff sentenced to 2 years for stealing campaign funds",
+   "age": "4h",
+   "s": [
+    "The Hill",
+    "The Federalist"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/homenews/state-watch/6273061-dana-williamson-sentenced-campaign-fraud/",
+    "The Federalist": "https://thefederalist.com/2026/12/10/watch-closely-as-gavin-newsoms-former-chief-of-staff-is-sentenced/?utm_source=rss&utm_medium=rss&utm_campaign=watch-closely-as-gavin-newsoms-former-chief-of-staff-is-sentenced"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26134660565233-e1796937448914.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Players reject MLB\u2019s proposal to shorten season in first meeting since lockout",
+   "age": "4h",
    "s": [
     "AP",
     "The Guardian"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNT3Z4MldNSkdsVkFMZ0loWmZNRTByUW9zLXNrMGdOLVI5YTNFVS1hV0VDcjBESzZja0p3VS1NN0QyQW9rZ3RfYlh3RzNXOVIzb2F6MnRsQ24yZDdHVnVBdEgwdVBQc1JHSmdmTkxPR3VDYVhaYjhJd2lUbDI2QjA2cVBrR01xTFkxcklpbGtzWEtaTTZpR0ZNV3ZDazBlQWM5WDRn?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWUFqOER3dGdUQ2ZuOXh6OWliVHM4M0Rtc3l3NzdLbnp6QzJuU1BKZFpSRDhtZi1RVmxaMkh3SzFKNFliOHhGYjduNnQ5cE1VaVkyR2RHMklDSmVxR2dwR3F2SzZWMzZIV2VRdnRvZTVqMUNhckx3NVl5dmppVW9KTm84RnVhU09iWldGN0RyMA?oc=5",
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/10/players-reject-mlbs-proposal-to-shorten-season-to-154-games-in-first-meeting-since-lockout"
    },
-   "img": "https://i.guim.co.uk/img/media/697287ad65a94b018a7a6cbe5c3b567531f1426a/26_0_6405_5125/master/6405.jpg?width=140&quality=85&auto=format&fit=max&s=66d86ee3e7bfe371aa5712aee6db7a58",
+   "img": "https://i.guim.co.uk/img/media/912370dbdcc706a331aa6f08e9a254119bf48a2a/1454_62_6331_5065/master/6331.jpg?width=140&quality=85&auto=format&fit=max&s=3a54081e8a90a5608dded7b971ba5079",
    "imgBy": "The Guardian"
   },
   {
-   "t": "House passes bill that would ban lawmakers from buying stocks",
-   "age": "11h",
+   "t": "Trump says US will extend trade truce with China",
+   "age": "6h",
    "s": [
-    "NPR",
-    "Daily Wire"
+    "Reuters",
+    "AP"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban",
-    "Daily Wire": "https://www.dailywire.com/news/house-passes-stock-buying-ban-for-lawmakers-a-day-after-pelosi-says-bye"
+    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUmdvNF9uMkY0ZVZ3cVdiYW92a0pzWmVvdUNqTkxoSl85TlM1VklhaTRfamQ0X3Z6NFU3b2IwQ0ctT09QUW9JSHU2Q1FvVDZJSGdNaVV1dkt3MUFwaFhKUXZfMzZxcGNFVkJJa3ZWQWpwQ05hcXFDRTQwQ0dFTWRGSzBzTE1ySExzZ2lXcDBEZw?oc=5"
+   }
+  },
+  {
+   "t": "FBI names Trump an \u2018honorary special agent\u2019 despite his 34 felony convictions",
+   "age": "6h",
+   "s": [
+    "The Guardian",
+    "Breitbart"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/10/trump-fbi-honorary-special-agent",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/10/kash-patel-names-donald-trump-honorary-special-agent-fbi/"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8618x5746+0+0/resize/8618x5746!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff9%2F86%2Fd75944a34ac79f85df4bb263a5db%2Fap26323678599076.jpg",
+   "img": "https://i.guim.co.uk/img/media/2beb77432b9d8991c91c5adf91686d8b6117af83/184_0_1846_1477/master/1846.jpg?width=140&quality=85&auto=format&fit=max&s=82bc9bb0456c7f290b321c7da92540a6",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Putin boasts about Russia's position in Ukraine and nuclear arsenal in his year-end news conference",
+   "age": "7h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVzNOMVg3SHFCTzAwclhncW5hbHRiU3hhTDJOVW9sZlNRR2NDZjlzSUVCMDAxb3dfeDhzU1NzMjJPNUpVTndQY3hOMXJaS2dqU2UwSTVoZUVuOXpNN1MxZVNuMnY0UTRQZHZyTmlpT081bmFEVXlnNXl2ZmpFYVVrZ0xzMUFrMUtrOWFBb29xcGNPM2hhaUNiTFQzVFZON1BFYnJn?oc=5",
+    "NPR": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3909+0+0/resize/5863x3909!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Trump administration strips American Bar Association\u2019s authority to accredit law schools",
+   "age": "8h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
+    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMHh4VnNqbUQ0ZWpxUmNSdGg3cWlCYTZZS0JNMW1LZU5QcGxfdktuT014VFlLbUNkYjRTWGFVeVhHYl9ndktjQ243X2w0TEFYWERmSnB4b2szVnJaV2VwcTFUZFRhYjBGazg4WUV4QnlJejZ5UEdsc2dsbVpBa180UHdXcmlDVmozcWd0ZU1OOWliTDVNT05vbXBnWEVQaG9CQ3dRQkJCOGptQQ?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4553x2446+0+0/resize/4553x2446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fac%2F11%2F98b2ee62443094085b203e8b280a%2Fap26344092198287.jpg",
    "imgBy": "NPR"
   },
   {
    "t": "The House passes a short-term government funding bill to avoid a looming shutdown",
-   "age": "11h",
+   "age": "23h",
    "s": [
     "AP",
     "Axios"
@@ -207,7 +293,7 @@
   },
   {
    "t": "Supreme Court grills Trump administration on \u2018third country\u2019 deportations",
-   "age": "13h",
+   "age": "1d",
    "s": [
     "Washington Post",
     "Mother Jones"
@@ -216,34 +302,6 @@
     "Washington Post": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
     "Mother Jones": "https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/"
    }
-  },
-  {
-   "t": "Mitch McConnell speaks on Senate floor for first time since hospitalization \u2013 video",
-   "age": "13h",
-   "s": [
-    "The Guardian",
-    "Breitbart"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/video/2026/dec/09/mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization-video",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/09/elder-abuse-mumbling-mitch-mcconnell-speaks-on-senate-floor-for-first-time-since-hospitalization/"
-   },
-   "img": "https://i.guim.co.uk/img/media/51e5507cdf14179ea1a5500726d620696ef6f78a/312_51_1287_1029/master/1287.jpg?width=140&quality=85&auto=format&fit=max&s=6d2bcf046850331d541948f795fa5b65",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "For the first time since Nazi Germany, the far right will run a German state",
-   "age": "1d",
-   "s": [
-    "Axios",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "Axios": "https://www.axios.com/2026/12/08/germany-afd-far-right-saxony-anhalt-nazi-era",
-    "Wall Street Journal": "https://www.wsj.com/world/europe/a-german-state-has-a-far-right-government-for-the-first-time-since-world-war-ii-aabdf360?mod=rss_worldnews"
-   },
-   "img": "https://images.axios.com/FlkTEN7_rvQ3YxqtOHd5TRHl4Ng=/0x0:4953x2786/1366x768/2026/12/08/1796742872409.jpeg",
-   "imgBy": "Axios"
   }
  ]
 }
