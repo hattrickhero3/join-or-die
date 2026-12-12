@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 12, 01:18 UTC",
+ "updated": "Updated Dec 12, 13:03 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,33 +114,17 @@
  },
  "stories": [
   {
-   "t": "Appeals court rules Pentagon can\u2019t punish Mark Kelly for urging troops to refuse illegal orders",
-   "age": "1h",
+   "t": "19 year-old\u2019s deadly shooting at Milwaukee mosque was \u2018targeted attack,\u2019 police say",
+   "age": "3h",
    "s": [
-    "AP",
-    "New York Times",
     "Washington Post",
-    "Axios"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1PeVdPQXlxVHhDVWZNSlFEekdrTEFFSERhWmtEM0M5VFUtN1pwd3NUSU9NaFBoSVZmZVkwbGxrTDljWm1pdkJjMk96YWg4YlVsSVlIMWlxdlRIeURPZ1B6U0lhRzNoZ0RHNWlTM3FLa2sydEt3VTZlZ2ZYUjA4U2VCdW5xODNldXBmeQ?oc=5",
-    "New York Times": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
-    "Axios": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
-   },
-   "img": "https://images.axios.com/tWnXbtYMJm8dmmifgT6itwy5Wqc=/0x0:5000x2813/1366x768/2026/12/11/1797004467634.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "19-year-old man kills 1 and injures another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
-   "age": "1h",
-   "s": [
-    "AP",
+    "New York Times",
     "The Hill",
     "NPR"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/",
+    "New York Times": "https://www.nytimes.com/2026/12/11/us/milwaukee-islamic-center-shooting-mosque.html",
     "The Hill": "https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured/",
     "NPR": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
    },
@@ -148,54 +132,158 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Gadi Eisenkot becomes Israel\u2019s prime minister, in photos",
-   "age": "3h",
+   "t": "Ex-Catalan separatist leader returns to Spain from self-imposed exile",
+   "age": "1h",
    "s": [
-    "New York Times",
+    "BBC",
     "AP",
-    "Daily Wire"
+    "Reuters"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
-    "AP": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEt0YXRFR2YwakxKcFpjVjduTkFXXzR4eWxINHFpWVRVOXJyVVBHUzlIaV9zQ0ZOT0ozTmNDTHBZMWIzUXFmeHgzazdXd0ZOcFpKNUxnd043djJrb1FxdjBLamhPMFlHQVNIVURZa0FyejB5cUJ1andBbl9sRzBVSXhRd3VoTDJYVzdWbVdXLTR1eDU4aTJHVGg3Q3d5eVI5Nmo0WDJZNjBlLTNRVnVScldRcnRWSWRLOWc?oc=5",
-    "Daily Wire": "https://www.dailywire.com/news/israels-gadi-eisenkot-teams-with-arabs-to-oust-netanyahu-take-over-as-prime-minister"
+    "BBC": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+    "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTUQxY0RzbW45d25JYzlyMU10NEI4ckFQeklnZnBYMExMS2phaTFsSC1CSFNDR2pMTmRld0tYTHJWeXkyeGNHazEyZEtwaVNEMXJmS0VaTkxZWEVZenpNdGEzTDhqT3c4R2duLTFYRDZfeENtZUxIdzVWTVNDTXV3dzgyWUpGNjBkQk5IU1MxeW9VeFRTeG1zZWpJR00wUFhYUGhSeVFfMTVPNEZTSkd0Smt5cm5oRlE?oc=5"
    },
-   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b316/live/1c2f5120-f622-11f1-a177-cdd300155b36.jpg",
+   "imgBy": "BBC"
   },
   {
-   "t": "US Senate advances stopgap bill to avert weekend government shutdown",
-   "age": "6h",
+   "t": "What we know about the Milwaukee mosque shooting",
+   "age": "1h",
    "s": [
     "New York Times",
-    "Reuters",
-    "The Guardian"
+    "The Hill",
+    "NPR"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05lbHk4S2dtM0VoWVNKZ0dJYloxdW00c2dPV1BmQ3ZqWXZ0R01reGpEMDZHX2ZkWjBUN1B0aV9URXh4VUtLRUFoanlkaEdfdnd6VVZPSlBxTVpIM0FVd1Y3bkRGV0VKdjBBdVl4Z1p1SGhKdDg2MTYyalotenlJWnVYRU9SMzZUNHJGeVJsU1Y1LW9TaG56cWo2aDRxRmw4bzk5a1FGbWczSWs0cGpCLXlEWDRQLWwwMFE?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances"
+    "New York Times": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-center-mosque.html",
+    "The Hill": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/",
+    "NPR": "https://www.npr.org/2026/12/11/nx-s1-6076311/two-people-dead-including-suspect-in-shooting-at-a-milwaukee-mosque"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26345796648280-e1797045083640.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "World's oldest recorded person dies at 117",
+   "age": "1h",
+   "s": [
+    "Reuters",
+    "New York Times",
+    "BBC"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWkx2S0FCOVFSZFZtN1R5WUh2QkRCLVdhYmtTXzNGeEVHSkQyR2liSXI2VWEycDdZZXdBTzRXX0JCOTVNY3BCV1NxZTdGUU5vZFVCRXc2aDJ3UHJ0OWlNRXEzaFVwVTBJWlMwbkZMdUpZQVRmTGVLM2J1VUlIbjRLNEFKNnJ2VmpSNkZN?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/12/world/europe/oldest-person-dies-england.html",
+    "BBC": "https://www.bbc.co.uk/news/articles/c623j5g7d0xro?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8126/live/40ea91e0-f605-11f1-8a8f-7fada8826abd.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "US Senate passes stopgap bill to avert weekend government shutdown",
+   "age": "10h",
+   "s": [
+    "The Guardian",
+    "Reuters",
+    "The Hill"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+    "Reuters": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
+    "The Hill": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_121126gn07_w.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Appeals court rules Pentagon can\u2019t punish Mark Kelly for urging troops to refuse illegal orders",
+   "age": "12h",
+   "s": [
+    "AP",
+    "Washington Post",
+    "Axios"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1PeVdPQXlxVHhDVWZNSlFEekdrTEFFSERhWmtEM0M5VFUtN1pwd3NUSU9NaFBoSVZmZVkwbGxrTDljWm1pdkJjMk96YWg4YlVsSVlIMWlxdlRIeURPZ1B6U0lhRzNoZ0RHNWlTM3FLa2sydEt3VTZlZ2ZYUjA4U2VCdW5xODNldXBmeQ?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
+    "Axios": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
+   },
+   "img": "https://images.axios.com/tWnXbtYMJm8dmmifgT6itwy5Wqc=/0x0:5000x2813/1366x768/2026/12/11/1797004467634.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "Blasts at Serbian defence facility kill seven, injure 1,300",
+   "age": "1h",
+   "s": [
+    "Wall Street Journal",
+    "Reuters"
+   ],
+   "u": {
+    "Wall Street Journal": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
+    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5"
+   },
+   "img": "https://images.wsj.net/im-05434013",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "India\u2019s Modi arrives in Canada with a trade deal in sight 2 years after diplomatic expulsions",
+   "age": "5h",
+   "s": [
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRHJNS0VWQ3NSY1BBYS10NHp2NER2UjVueEVUWTU3dDlZdkNIV0o4T3BKT2hBY0I5UGFYdTBoN1F5cDdCd1VUOXVlTEFqQXVVY3pfLWFXUjdJRkJoTGhCREFocEZjYV9ZdEZabUZPeHpvVHo5dm1QZjdnVWFROWNXQUNLMVlYVmpWWEg1a2VTdXM5a1BY?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/indias-modi-arrives-canada-free-trade-deal-sight-two-years-diplomatic/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/11/Canada_India_Modi_833_4_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "19-year-old man kills 1 and wounds another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
+   "age": "8h",
+   "s": [
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/shooting-milwaukee-mosque-leaves-two-dead-including-suspected-shooter/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/11/Milwaukee_Mosque_Shooting_75322_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Government Shutdown Is Averted as Senate Votes to Pass Spending Bill",
+   "age": "10h",
+   "s": [
+    "Washington Times",
+    "New York Times"
+   ],
+   "u": {
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/government-shutdown-averted-senate-clears-stopgap-spending-bill/",
+    "New York Times": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html"
    },
    "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg",
    "imgBy": "New York Times"
   },
   {
-   "t": "One killed in \u2018targeted attack\u2019 on Milwaukee Islamic center, police chief says",
-   "age": "1h",
+   "t": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+   "age": "12h",
    "s": [
-    "Washington Post",
-    "The Guardian"
+    "AP",
+    "Washington Times"
    ],
    "u": {
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/",
-    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates"
+    "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeW9rS3ljc3hfdUIxRlF0X2lVLWo3WXByLVlmNXhkU1JIZUZ2VkE2NzBUSFdPaFVHa2IyajdXMlRwZ245enJyUXFjN0l2TDN0a3ZRSnFVNF9KM1U0ZmFncE1kcklwSjJZMXgzdGlzZl84MDkyNzlrUG1kZU1IeV9TZzNlbW5fbzNpVDZ6cDJIbjNlR2p5dFBQcjB6clduRXp6enR0UHYxMk1XNl83UndSMg?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/maryland-becomes-1st-state-declare-emergency-cyberattacks-targeting/"
    },
-   "img": "https://i.guim.co.uk/img/media/4eb92fa0525ec9a775168e79ed519d0a43d07587/60_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=ae47bc028dd17e4ed4f47d70a7b9a110",
-   "imgBy": "The Guardian"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/11/Cybersecurity_Unemployment_36339_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
    "t": "Supreme Court to hear case on Trump\u2019s U.S. attorney picks",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "Washington Post",
     "New York Times"
@@ -208,22 +296,8 @@
    "imgBy": "New York Times"
   },
   {
-   "t": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
-   "age": "2h",
-   "s": [
-    "AP",
-    "Washington Examiner"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4831815/supreme-court-weigh-us-attorneys-serve-without-senate-confirmation/"
-   },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26344721442418.jpg?w=1024",
-   "imgBy": "Washington Examiner"
-  },
-  {
    "t": "Trump holds up Saudi nuclear deal over Israel",
-   "age": "2h",
+   "age": "13h",
    "s": [
     "The Hill",
     "Wall Street Journal"
@@ -237,7 +311,7 @@
   },
   {
    "t": "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
-   "age": "2h",
+   "age": "14h",
    "s": [
     "The Hill",
     "Reuters"
@@ -250,8 +324,22 @@
    "imgBy": "The Hill"
   },
   {
+   "t": "Shen Yun\u2019s lawyer says federal agents searched group\u2019s New York headquarters",
+   "age": "14h",
+   "s": [
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMW15b1lseUhObjdoaE5pelJRbFhzc1lOMkNNNldiM21OSk93NGwwZVE0eDVDU1l2YzVheUNHcXNJYXFLV0xCaFl3X0NWaF9ncjd5T0hEV09HTFV5d2xyM01rLUkwWDIzNUFWNkJlNlRPa1N3aWc2X3ljWU5DNU14RFZIOWwxQWRGM1I0?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/shen-yuns-lawyer-federal-agents-searched-groups-new-york-headquarters/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/11/Shen_Yun_Investigation_2_847_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
    "t": "Trump announces holiday ceasefire, prisoner exchange between Russia, Ukraine",
-   "age": "3h",
+   "age": "15h",
    "s": [
     "Wall Street Journal",
     "The Hill"
@@ -264,18 +352,60 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Indonesia\u2019s parliament elects new vice president as authorities probe alleged plot",
-   "age": "11h",
+   "t": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now",
+   "age": "15h",
    "s": [
-    "NPR",
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/wall-street-halting-global-sell-oil-prices-drop-ai-stocks-stabilize/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/11/Gasoline_Prices_Colorado__5422_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Netflix wins US broadcast rights to the 2030 and 2034 men\u2019s World Cups, AP sources say",
+   "age": "15h",
+   "s": [
+    "AP",
+    "The Guardian"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWmlucmNSSXFpbllvLXlwdURiZmdWaXhocXdVamtZS2hDZjlVUFdOVm9NbTJnc3lQQWdteEliajNsTnA5ejNOYVJSYk85VFNLOE9HMUVBY0RCZjFQdnBMOWpYMTl2MThtMzlMSTR2ajkxa3hEdTd2WUcyanQ5Zkl6Szhoaw?oc=5",
+    "The Guardian": "https://www.theguardian.com/football/2026/dec/11/netflix-wins-exclusive-us-broadcast-rights-for-2030-and-2034-world-cups"
+   },
+   "img": "https://i.guim.co.uk/img/media/2f8bdc9ab7fdf565964c662863eb27acf69a03c5/212_0_4400_3520/master/4400.jpg?width=140&quality=85&auto=format&fit=max&s=9d79ff1c6c6c764b0617f3914a8b9572",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Kyiv car bomb kills a senior Ukrainian commander in an attack Russians say was an overdue response",
+   "age": "16h",
+   "s": [
+    "Washington Times",
     "AP"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnVjRUFtelJQMzdaUVRVbjlWMjNqV1N6SzZBVkRnSGJHTDBiNFU1V2ZVaFM0c1B6X3FCZTJnTEE2d2h4ZThWazZ4TDB6bDVrMVhfbk5SRHZnNG1xZTkxeGJ2RDlVYzQzeDVtMjR4dmV6VkJneGJ2Y0xUcl9YVGR5TWtDdHJNX3pQYTdrY3lUYUFPekUtbWVSb2Y0QzlzbUduUVE?oc=5"
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/kyiv-car-bomb-kills-senior-ukrainian-commander-attack-russia-says/",
+    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNVdDLVN2QzFSQ0JRWDhNX21zQUtQV09TUFZPOWwxT3lCYnR6S2UwZVFLYWdGUTZQZjhQUVlrYVg1UHE2RUpMdWQzdzRMV1dTNk84Njl1cHAxd0RnbkdSVzVKQnE0RHF5ZUM4TlNSeVhrOGQ4SWZjVktwVjM3SzVFc3ZsSlRjRGhWYjhMR3l0cTV2WTNmTGYwV2FuMC02RDNwWk5SUmxLamE3dWltazZF?oc=5"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7612x5075+0+0/resize/7612x5075!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F72%2Fcea1512f4d5bbf84240b6863ac32%2Fap26336363449840.jpg",
-   "imgBy": "NPR"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/11/APTOPIX_Russia_Ukraine_War_38693_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Mississippi approves new House and Senate maps to boost Republican seats",
+   "age": "16h",
+   "s": [
+    "Washington Times",
+    "AP"
+   ],
+   "u": {
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/11/mississippi-approves-new-house-senate-maps-boost-republican-seats/",
+    "AP": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPX3c3aHRPcmxRX213T1EwaERBTjdhRUJia3hCMmNhUmZBUmJnZ2h3M09Rdlh0d0VxYjhfRjNFRkJXZ1Zmb2dpZ3k2NXp3Z3ZvR0xmVUtVcm1ST3diYU1uOFYtZlBkMUFxaEJrTU00aFRLanJJdGRQUmUzcklGZ0dVZFVwbUhFZzdMeDk5OHdyR2haV2M1MmFDaXo4SlA0T3BQbm5NYzhXcTMxRFVlaHBhZktXLTRKYnNZ?oc=5"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/11/US_Redistricting_Mississippi_4_965_s1440x1095.jpg?52c603ba4fbdaaeb06d81592b44deab2d3dbec72",
+   "imgBy": "Washington Times"
   }
  ]
 }
