@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 11, 13:23 UTC",
+ "updated": "Updated Dec 12, 01:18 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,122 +114,168 @@
  },
  "stories": [
   {
-   "t": "Don McLean, singer-songwriter behind 'American Pie,' dies at 81",
+   "t": "Appeals court rules Pentagon can\u2019t punish Mark Kelly for urging troops to refuse illegal orders",
    "age": "1h",
    "s": [
-    "NPR",
+    "AP",
     "New York Times",
     "Washington Post",
-    "Breitbart",
-    "Daily Wire"
+    "Axios"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/11/nx-s1-6073012/don-mclean-dies-at-81",
-    "New York Times": "https://www.nytimes.com/2026/12/10/arts/music/don-mclean-dead.html",
-    "Washington Post": "https://www.washingtonpost.com/obituaries/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-81/",
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/10/don-mclean-american-pie-singer-songwriter-dies-at-81/",
-    "Daily Wire": "https://www.dailywire.com/news/don-mclean-who-turned-a-rock-n-roll-tragedy-into-american-pie-dies-at-81"
+    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdy1PeVdPQXlxVHhDVWZNSlFEekdrTEFFSERhWmtEM0M5VFUtN1pwd3NUSU9NaFBoSVZmZVkwbGxrTDljWm1pdkJjMk96YWg4YlVsSVlIMWlxdlRIeURPZ1B6U0lhRzNoZ0RHNWlTM3FLa2sydEt3VTZlZ2ZYUjA4U2VCdW5xODNldXBmeQ?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/11/us/politics/pentagon-kelly-trump-appeals-ruling.html",
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
+    "Axios": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2999x2284+0+0/resize/2999x2284!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F51%2F83%2F88f6e6b244268fff84c684e19a89%2Fap34022486223.jpg",
-   "imgBy": "NPR"
+   "img": "https://images.axios.com/tWnXbtYMJm8dmmifgT6itwy5Wqc=/0x0:5000x2813/1366x768/2026/12/11/1797004467634.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "19-year-old man kills 1 and injures another in a \u2018targeted attack\u2019 at a Milwaukee mosque, police say",
+   "age": "1h",
+   "s": [
+    "AP",
+    "The Hill",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5",
+    "The Hill": "https://thehill.com/homenews/state-watch/6275737-1-killed-in-milwaukee-islamic-center-shooting-another-victim-injured/",
+    "NPR": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26345777674491-e1797025366661.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
    "t": "Gadi Eisenkot becomes Israel\u2019s prime minister, in photos",
+   "age": "3h",
+   "s": [
+    "New York Times",
+    "AP",
+    "Daily Wire"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html",
+    "AP": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEt0YXRFR2YwakxKcFpjVjduTkFXXzR4eWxINHFpWVRVOXJyVVBHUzlIaV9zQ0ZOT0ozTmNDTHBZMWIzUXFmeHgzazdXd0ZOcFpKNUxnd043djJrb1FxdjBLamhPMFlHQVNIVURZa0FyejB5cUJ1andBbl9sRzBVSXhRd3VoTDJYVzdWbVdXLTR1eDU4aTJHVGg3Q3d5eVI5Nmo0WDJZNjBlLTNRVnVScldRcnRWSWRLOWc?oc=5",
+    "Daily Wire": "https://www.dailywire.com/news/israels-gadi-eisenkot-teams-with-arabs-to-oust-netanyahu-take-over-as-prime-minister"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/01/multimedia/00israel-blog-who-is-eisenkot-cpmv/00israel-blog-who-is-eisenkot-cpmv-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "US Senate advances stopgap bill to avert weekend government shutdown",
    "age": "6h",
    "s": [
-    "AP",
-    "The Hill",
-    "Daily Wire",
+    "New York Times",
+    "Reuters",
+    "The Guardian"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/11/us/politics/senate-vote-spending-bill-government-shutdown.html",
+    "Reuters": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ05lbHk4S2dtM0VoWVNKZ0dJYloxdW00c2dPV1BmQ3ZqWXZ0R01reGpEMDZHX2ZkWjBUN1B0aV9URXh4VUtLRUFoanlkaEdfdnd6VVZPSlBxTVpIM0FVd1Y3bkRGV0VKdjBBdVl4Z1p1SGhKdDg2MTYyalotenlJWnVYRU9SMzZUNHJGeVJsU1Y1LW9TaG56cWo2aDRxRmw4bzk5a1FGbWczSWs0cGpCLXlEWDRQLWwwMFE?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/11dc-cong-hpkf/11dc-cong-hpkf-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "One killed in \u2018targeted attack\u2019 on Milwaukee Islamic center, police chief says",
+   "age": "1h",
+   "s": [
+    "Washington Post",
+    "The Guardian"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/11/milwaukee-police-respond-incident-near-islamic-center/",
+    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates"
+   },
+   "img": "https://i.guim.co.uk/img/media/4eb92fa0525ec9a775168e79ed519d0a43d07587/60_0_3360_2688/master/3360.jpg?width=140&quality=85&auto=format&fit=max&s=ae47bc028dd17e4ed4f47d70a7b9a110",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Supreme Court to hear case on Trump\u2019s U.S. attorney picks",
+   "age": "1h",
+   "s": [
+    "Washington Post",
     "New York Times"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEt0YXRFR2YwakxKcFpjVjduTkFXXzR4eWxINHFpWVRVOXJyVVBHUzlIaV9zQ0ZOT0ozTmNDTHBZMWIzUXFmeHgzazdXd0ZOcFpKNUxnd043djJrb1FxdjBLamhPMFlHQVNIVURZa0FyejB5cUJ1andBbl9sRzBVSXhRd3VoTDJYVzdWbVdXLTR1eDU4aTJHVGg3Q3d5eVI5Nmo0WDJZNjBlLTNRVnVScldRcnRWSWRLOWc?oc=5",
-    "The Hill": "https://thehill.com/policy/international/6272914-gadi-eisenkot-ousts-netanyahu-israel/",
-    "Daily Wire": "https://www.dailywire.com/news/israels-gadi-eisenkot-teams-with-arabs-to-oust-netanyahu-take-over-as-prime-minister",
-    "New York Times": "https://www.nytimes.com/2026/12/06/world/middleeast/who-gadi-eisenkot-israel.html"
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/11/supreme-court-hear-case-trumps-us-attorney-picks/",
+    "New York Times": "https://www.nytimes.com/2026/12/11/us/politics/supreme-court-trump-us-attorney.html"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344588262007-e1796935194933.jpg?w=900",
+   "img": "https://static01.nyt.com/images/2026/12/11/multimedia/00dc-scotus-usatty-pgmq/00dc-scotus-usatty-pgmq-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Supreme Court to weigh Trump administration moves to keep US attorneys in charge without Senate OK",
+   "age": "2h",
+   "s": [
+    "AP",
+    "Washington Examiner"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdElpVFFTWk5OUVF0N1VxUlpCNGxSb20zRnNGU3pTc2Njd0p4bGlvcTg5dENNVFpfNnl4QWpDNjZaYXEyb3pTTXVzbjFfRVo4Zno0ajBrM2pLa2JNLUEyVzNfM2lwZXFCMTR0R2ZNMXVtTGpULWpmRTN5VGV1MUhkN1FKWVNwdUFPREgzbG1TUi1fU2RyWC00UmQ5ZFdpV0lIM2o3dFk4c2o?oc=5",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4831815/supreme-court-weigh-us-attorneys-serve-without-senate-confirmation/"
+   },
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26344721442418.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "Trump holds up Saudi nuclear deal over Israel",
+   "age": "2h",
+   "s": [
+    "The Hill",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/international/6276084-trump-saudi-nuclear-deal-stalled-israel/",
+    "Wall Street Journal": "https://www.wsj.com/politics/policy/trump-to-hold-up-saudi-nuclear-deal-over-israel-normalization-6bc19027?mod=rss_worldnews"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a6eae39dcdd20.45751482.jpeg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "People killed by car explosion in Kyiv, mayor says",
-   "age": "1h",
+   "t": "Fed governor on Trump\u2019s email: \u2018I read it and deleted it\u2019",
+   "age": "2h",
    "s": [
-    "New York Post",
+    "The Hill",
     "Reuters"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/11/world-news/ukraine-capital-kyiv-rocked-by-deadly-car-explosion-mayor-says/",
-    "Reuters": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbndnY3VLazZ5OElvclRPN3dSdjdZUE9KLUMyVVZBZE9UR3B0eFhEU19kTzJIVzgtWnEyQ1hxVjNGQy0zSmMxeHpMNE1KX01HR1pZRlZJRkdmWnpKOTZGY0ZidkNmWW93dUpoNlhUWWg1Ul9kR2sxYXpEUVpUVTgtMGRURTdEWUZ3dTc0RnczQ2NuZzhFRVlIT1hNMA?oc=5"
+    "The Hill": "https://thehill.com/business/6276118-waller-deleted-trump-email/",
+    "Reuters": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmdvc1hKZ3VhODZSbFR5YlRQMGdseDBsMG5XblZxYVRKSGltRk9BMHFodmVGTHIwckoyQ1ViTzJKdERkNTVxUEFZNklaNzZoNnltcnJXY3NmbUZqUXRGcHZmdnlpUjBvZkNaNUg2R2VGQmtVQ3N1OFprTDc0Wi1NNU5nNTVKUXNpSVNfYjJvMlR5VE9hZ2NfZUVhaWxKeUVFQVF6ME5UWW4?oc=5"
    },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151781272.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2023/09/wallerchristopher_AP.jpeg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "Wake Forest's Jake Dickert signs a 6-year contract to take over as coach at Michigan, AP source says",
-   "age": "9h",
+   "t": "Trump announces holiday ceasefire, prisoner exchange between Russia, Ukraine",
+   "age": "3h",
    "s": [
-    "AP",
-    "Breitbart"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcE9WY0J1R1F1Z3BNaVlCWE1DM09CTmwyLTVnSXRmTUJFVHRRUWhDN1lzVVA5d3RGeFhMWVRmcTE1a2hZVml6RVZpTXRUY2lpWHRUUWRDNVN3XzZnSTlNckpwOW5JcTd6c2FHd3RqQXU3dXVKeFBCMkxYLUowd3QzbmJBaWk5ZHVTdHU2VDI2NFo?oc=5",
-    "Breitbart": "https://www.breitbart.com/sports/2026/12/10/michigan-hires-wake-forests-jake-dickert-as-next-head-coach/"
-   }
-  },
-  {
-   "t": "Trump Admin Ends American Bar Association\u2019s Monopoly On Law School Accreditation",
-   "age": "12h",
-   "s": [
-    "Breitbart",
-    "The Federalist"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/10/trump-administration-revokes-federal-recognition-of-american-bar-association-as-law-school-accreditor/",
-    "The Federalist": "https://thefederalist.com/2026/12/10/trump-admin-ends-american-bar-associations-monopoly-on-law-school-accreditation/?utm_source=rss&utm_medium=rss&utm_campaign=trump-admin-ends-american-bar-associations-monopoly-on-law-school-accreditation"
-   },
-   "img": "https://thefederalist.com/wp-content/uploads/2026/12/pexels-quang-vuong-724225078-36623409-1200x675.jpg",
-   "imgBy": "The Federalist"
-  },
-  {
-   "t": "House passes Iran war powers resolution for fourth time",
-   "age": "13h",
-   "s": [
-    "The Guardian",
+    "Wall Street Journal",
     "The Hill"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-    "The Hill": "https://thehill.com/homenews/house/6273476-house-passes-fourth-iran-war-powers-resolution/"
+    "Wall Street Journal": "https://www.wsj.com/world/trump-announces-ukraine-ceasefire-over-russias-christmas-after-putin-call-17106290?mod=rss_worldnews",
+    "The Hill": "https://thehill.com/homenews/administration/6275181-new-year-orthodox-christmas-truce/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/khannaro_120226gn01_w.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_121026upi01_w.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Newsom\u2019s former chief of staff sentenced to 2 years for stealing campaign funds",
-   "age": "16h",
+   "t": "Indonesia\u2019s parliament elects new vice president as authorities probe alleged plot",
+   "age": "11h",
    "s": [
-    "The Hill",
-    "The Federalist"
+    "NPR",
+    "AP"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/state-watch/6273061-dana-williamson-sentenced-campaign-fraud/",
-    "The Federalist": "https://thefederalist.com/2026/12/10/watch-closely-as-gavin-newsoms-former-chief-of-staff-is-sentenced/?utm_source=rss&utm_medium=rss&utm_campaign=watch-closely-as-gavin-newsoms-former-chief-of-staff-is-sentenced"
+    "NPR": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbnVjRUFtelJQMzdaUVRVbjlWMjNqV1N6SzZBVkRnSGJHTDBiNFU1V2ZVaFM0c1B6X3FCZTJnTEE2d2h4ZThWazZ4TDB6bDVrMVhfbk5SRHZnNG1xZTkxeGJ2RDlVYzQzeDVtMjR4dmV6VkJneGJ2Y0xUcl9YVGR5TWtDdHJNX3pQYTdrY3lUYUFPekUtbWVSb2Y0QzlzbUduUVE?oc=5"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26134660565233-e1796937448914.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Supreme Court grills Trump administration on \u2018third country\u2019 deportations",
-   "age": "1d",
-   "s": [
-    "Washington Post",
-    "Mother Jones"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/09/supreme-court-hear-arguments-trumps-third-country-deportations/",
-    "Mother Jones": "https://www.motherjones.com/politics/2026/12/supreme-court-third-country-removals/"
-   }
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7612x5075+0+0/resize/7612x5075!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F72%2Fcea1512f4d5bbf84240b6863ac32%2Fap26336363449840.jpg",
+   "imgBy": "NPR"
   }
  ]
 }
