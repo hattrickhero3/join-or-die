@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 13, 01:29 UTC",
+ "updated": "Updated Dec 13, 13:06 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,168 +114,150 @@
  },
  "stories": [
   {
-   "t": "Louisiana runoffs to settle final balance in US House",
-   "age": "1h",
+   "t": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
+   "age": "16h",
    "s": [
-    "New York Times",
+    "The Hill",
     "Reuters",
     "AP"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/12/us/politics/the-final-midterms-what-to-know-about-louisianas-house-runoffs-on-saturday.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeHZyb1pKUjJrUFdoeE00QTgxRmxSaHJfVFBLRnRCOTAtLWdCQ3NKWU9ubnhnUUpRMzJzQlRPOVhvbUtMRVpISGFZM1NweWdGdmpITUVFVHpHdGhDOUo0eWpQanRhUWRvRHlZUWR3N2w4dkk2UVVwRjJfSkpJTXQtVHZPenZRaHBDY0t0MF9qN2VIS0x3X1VR?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhwTzB1X0JZWXNPOTFNWkNJbGt5ejBUem5NZ2pZaEpRS0NRR0VVcVZpdWFrcU9GYnl1WktvWmcxVVlEWU5oX3JzNkw3cHhvWjlYdUt5cjZ0R29hLUZGWldxcG5qYWtQZU9WeFoyd3V5YlF5RkdLUlVBeDdQSkpHeXVGaFlMSG9qalBmSTRjd25LRlRFbzIw?oc=5"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/12/us/12pol-louisiana-wtw/12pol-louisiana-wtw-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Belgium's prime minister resigns after failed budget negotiations",
-   "age": "6h",
-   "s": [
-    "BBC",
-    "Breitbart",
-    "AP"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/",
-    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJjSDFFQk1ZWG9WenVtX2MwdndhaE5SWUhTNm5XQ2l5cXNBN2xoSUx6ZEJmZ0dsS2R4V19OWU9vZWU4Y3c1SXFia1lNS2ZIVEQ4Wmw0eFFxNnM5Szk0bWFOYVh2b1pKelBYUGdOSzV6Mkc5dUhza2x2RC1KbkxkeXI5R3poelpjODN2bW50MnAxQVZWOWZLbE5OZUhxV3A5dm9yMWNPSUY?oc=5"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Trump signs funding bill to avoid government shutdown",
-   "age": "6h",
-   "s": [
-    "Washington Examiner",
-    "The Hill",
-    "Daily Wire"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4832564/trump-sign-funding-bill-prevent-government-shutdown/",
-    "The Hill": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/",
-    "Daily Wire": "https://www.dailywire.com/news/trump-signs-funding-bill-ending-shutdown-fight-for-now"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26346647287667.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Ohio State receiver Jeremiah Smith the prohibitive favorite to win the Heisman Trophy",
-   "age": "1h",
-   "s": [
-    "Fox News",
-    "AP"
-   ],
-   "u": {
-    "Fox News": "https://www.foxnews.com/outkick-sports/ohio-state-superstar-wide-receiver-jeremiah-smith-wins-2026-heisman-trophy",
-    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa1Z5TzlBWW5SWEkzRVk1aWNhRHlYSXhCaEdlVGFFSjJWWU1VYVBCWTQ5SGtNVEQ5eUJXS2lmQVBNVFA2REtXeTBvQVdmcWlYbm90WF94cXhaSDE3Q2R3Wkd4ZnBKOTBNS1FWZzZyNmVMQjNJWmlwMWlXRnloVDJWUldpektBM3MwYzFFZXEtVFdnWEV5aThYaERR?oc=5"
-   },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/jeremiah-smith-ohio-state-buckeyes-fox-news_.jpg?ve=1&tl=1",
-   "imgBy": "Fox News"
-  },
-  {
-   "t": "Nationwide rallies honor Chinese immigrant killed by youths in NYC subway attack",
-   "age": "1h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSGs3R0g4X195Nll0VFJTelZZQldVeF9DbzBVU1RMQmF5Q1AwR05ONkpvYjRLWGwzOW5qX0dvNnJuXzlvNTZYUmZtME5wd0NydjR1clJfREkxWktRdmFCUDZtX2gxSVV6UFJKVEJBbzJfT0VjUjRkWDNvMlZFLTBhMkllckJQVTh5bzN6ZC1kQzJpdFdLYlA4a0pCM2VNUQ?oc=5",
-    "NPR": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F9a%2F4d6dea344e65987ad46ee19a9493%2Fap26344588761477.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "AP"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/12/business/ssa-cuts-off-some-computer-connections-from-states-amid-cyberattacks/",
-    "AP": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdTk0UXhISlBITWxYd0dJMkMwcUJ6NUR6X0dzRDg0R2p6X3E5YzhLbV9IX1g0VnE2aFQxcFEwU3hsVmdnMU5IdXh1dUtiOC13V1ZDa2dyS2trUGVha09vSU1iUXAzOEVLekdRaXhfb04yYlQ3T2hqcHVuNG1OMVhCYU10cHV6MmhrR1VYTVh1OEszaUZJVVhMU2ZCb294b2xrck90MnZZRTFPX2lpWThyZmRMT01uQm1P?oc=5"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F151966905.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Canada and India reach free trade deal as Modi echoes Carney\u2019s Davos message",
-   "age": "1h",
-   "s": [
-    "AP",
-    "New York Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb1dzRnY5elkxRTdZTGswU0N2S3dvbE50dTNkTktZZGhhQkpObDl3UVFZUE1iaXF5VlFDaThyQ0hWRWhnLVdnaUZPRUFoMU5mZkRrNGtrRW9MUUNJbDJwMEtsY2JtbHF0bFZibnNCMldwQm5KRy12ZUxhRTdmQWpsQzJJMnhiQlRPSUNZ?oc=5",
-    "New York Times": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/12/multimedia/12int-Canada-Modi-bjhl/12int-Canada-Modi-bjhl-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "What we know about the Milwaukee mosque shooting",
-   "age": "2h",
-   "s": [
-    "New York Times",
-    "The Hill"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/12/us/milwaukee-shooting-islamic-dawah-center-grief.html",
-    "The Hill": "https://thehill.com/homenews/state-watch/6276429-milwaukee-mosque-shooting-what-to-know/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26345796648280-e1797045083640.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Federal prosecutors push for life sentence in Mangione case",
-   "age": "2h",
-   "s": [
-    "Washington Examiner",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/crime/4832622/prosecutors-pursue-life-sentence-mangione-case/",
-    "The Hill": "https://thehill.com/regulation/court-battles/6276648-luigi-mangione-federal-prosecutors-life-sentence/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344557019901_abe772-e1797087036829.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-   "age": "4h",
-   "s": [
-    "Wall Street Journal",
-    "Reuters"
-   ],
-   "u": {
-    "Wall Street Journal": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews",
-    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5"
-   },
-   "img": "https://images.wsj.net/im-05434013",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
-   "age": "5h",
-   "s": [
-    "The Hill",
-    "Reuters"
-   ],
-   "u": {
     "The Hill": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5"
+    "Reuters": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_121026upi01_w.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
+   "t": "Judge orders Trump administration to keep East Potomac golf course open indefinitely",
+   "age": "1h",
+   "s": [
+    "The Hill",
+    "New York Times"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/regulation/court-battles/6277202-judge-orders-east-potomac-golf-open/",
+    "New York Times": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26283698497830-e1792534600535.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
+   "age": "1h",
+   "s": [
+    "NPR",
+    "Breitbart"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
+    "Breitbart": "https://www.breitbart.com/local/2026/12/12/video-american-woman-born-1910-named-worlds-oldest-person-116/"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1708x1470+0+0/resize/1708x1470!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F39%2F75%2F12d29bca4d4a8cfa66463bad0917%2Fimg-8546-1.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Judge blocks Trump\u2019s DC golf course redo, in latest setback for the president\u2019s Washington revamp",
+   "age": "1h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Protest against Israel\u2019s new government leads to arrests, and more Mideast news",
+   "age": "1h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObVA0M21rakJyU2JJd3hyd093QWVMZGtTWmVldGxXbkIzNVl3blMyczhULXpWQkNDcW5fd3dwdWoyWkN1YXIxM2taLVVKNk1sNjMzZzltNWpFR0wyS1JLN2dfZVgtUVZlRWp5LWN6SkgtenVFMEtkUTNqSU54MHFvbXZ4QUgtTmI0LXFnQg?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6627x4418+0+0/resize/6627x4418!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa8%2F26%2F72b73fda4a80a501f7ed25205ddc%2Fap26346754469246.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Republicans win last two House seats of midterms following Louisiana runoffs",
+   "age": "1h",
+   "s": [
+    "BBC",
+    "AP"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhwTzB1X0JZWXNPOTFNWkNJbGt5ejBUem5NZ2pZaEpRS0NRR0VVcVZpdWFrcU9GYnl1WktvWmcxVVlEWU5oX3JzNkw3cHhvWjlYdUt5cjZ0R29hLUZGWldxcG5qYWtQZU9WeFoyd3V5YlF5RkdLUlVBeDdQSkpHeXVGaFlMSG9qalBmSTRjd25LRlRFbzIw?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
+   "age": "3h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/13/nx-s1-6077346/japanese-princess-banned-from-becoming-empress",
+    "AP": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaFFuVGdhTC1GSTNMSlVNZ0ZTVjdhcGZlTml4V1VvNUdMeDJibVBsZnBKTEg5cWZBMEo3T2NGMGxLbE1iUDdjcFVPcTU0SkkwTGpMRm5FQTNFdml3bENudXRMMHRfa1pMVWI1S0xTTjRVOGRvV0c0NFh0aDlHN2o5aUswS1JVUndXRURBTjcwejFmT0xUMTFTQk1Vek9YMFBnQ1NadFdTRWRZVDBUTVVyNDI3RDh0dHM?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5000x3333+0+0/resize/5000x3333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fc6%2F37%2Fe41b1d2843bfabde2b3bb0802775%2Fap26343146055055.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+   "age": "4h",
+   "s": [
+    "Reuters",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
+    "Wall Street Journal": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-05434013",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
+   "age": "10h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
+    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Vance compares tablets in classrooms to cigarettes",
+   "age": "12h",
+   "s": [
+    "The Hill",
+    "Daily Wire"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/homenews/administration/6277037-vance-criticizes-school-tablets/",
+    "Daily Wire": "https://www.dailywire.com/news/vance-wants-screens-out-of-classrooms-comparing-tablets-to-cigarettes"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26335675193743-e1796249256912.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
    "t": "Trump to host Xi for bilateral dinner after G20",
-   "age": "5h",
+   "age": "16h",
    "s": [
     "The Hill",
     "Reuters"
@@ -288,22 +270,34 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Shutdown bill gives Trump control of U.S. Copyright Office",
-   "age": "8h",
+   "t": "Trump signs funding bill to avoid government shutdown",
+   "age": "18h",
    "s": [
     "The Hill",
-    "Reuters"
+    "Daily Wire"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6276743-trump-copyright-office-control-ai-infringement/",
-    "Reuters": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFyaTR1aE51WjMzc2lvVU5FUGt5dmRadTVsSVMxM2RLeDk3d1NLTUtqY3BoblNmLW4yQ3VVckZtUFJzdkpDYWlQeGJkaEFkWEVwVVNkSHlVWHJkSHJKb0hmeHlfTGI2Q2RERkVTVUlUSXpTUnJrMk9vZkRfZjM3alAxLWUtSmhaRFNzYk1ZSGlfU2V5Z1VEdEYxLU9OM042aGZ1b3k5dmZkMnZ3WnJOVTY4eEFyY1ltdGhtYXNHTWlsUGdiYWJWdEpucmc?oc=5"
+    "The Hill": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/",
+    "Daily Wire": "https://www.dailywire.com/news/trump-signs-funding-bill-ending-shutdown-fight-for-now"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2025/10/AP24318853676620-e1761591195174.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26346647287667.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
+   "t": "Belgium\u2019s prime minister resigns after failing to break budget deadlock",
+   "age": "21h",
+   "s": [
+    "Breitbart",
+    "AP"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/europe/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/",
+    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJjSDFFQk1ZWG9WenVtX2MwdndhaE5SWUhTNm5XQ2l5cXNBN2xoSUx6ZEJmZ0dsS2R4V19OWU9vZWU4Y3c1SXFia1lNS2ZIVEQ4Wmw0eFFxNnM5Szk0bWFOYVh2b1pKelBYUGdOSzV6Mkc5dUhza2x2RC1KbkxkeXI5R3poelpjODN2bW50MnAxQVZWOWZLbE5OZUhxV3A5dm9yMWNPSUY?oc=5"
+   }
+  },
+  {
    "t": "Maryland declares state of emergency over cyberattacks on government websites",
-   "age": "11h",
+   "age": "22h",
    "s": [
     "The Hill",
     "The Guardian"
@@ -313,34 +307,6 @@
     "The Guardian": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26099588802546-1-e1791310328523.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
-   "age": "11h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
-    "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMmxMdVVGWlNDR0FrQWNpNmJKdWUwSE5vV19GZlBSWnRMUnNxbW51UWxiU1R0YUNhR1F0YmZ4QVYtT1UwN2tjM3JxSldSUWQ2dzc5dkk3ZGZINThVVHNUYU14RHNESTg2SVRYTE92V1doSHNGdy1IQjNjZEU0aXNOUGRZbnpHdmkyVXMwTzhuX0cxakdGeXEzUjlmbjNnWTJvS0EzLUo2RGlKWlB0dGRsVw?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7936x5291+0+0/resize/7936x5291!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fca%2Fc5%2F24f0fb6d41dcad13cb74e84294be%2Fap26346353838663.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Live updates: Senate\u00a0passes bill to avoid government shutdown",
-   "age": "23h",
-   "s": [
-    "The Hill",
-    "The Guardian"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6273717-live-updates-trump-congress-government-shutdown/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/thunejohn_121126gn07_w.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
