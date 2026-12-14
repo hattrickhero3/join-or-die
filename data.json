@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 13, 13:06 UTC",
+ "updated": "Updated Dec 14, 01:22 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,38 +114,160 @@
  },
  "stories": [
   {
-   "t": "White House reports Trump will sign trade deal with Vietnam during G20 summit",
-   "age": "16h",
+   "t": "Lee Majors, star of \u2018The Six Million Dollar Man\u2019 and \u2018The Fall Guy,\u2019 dies at 87",
+   "age": "1h",
    "s": [
-    "The Hill",
+    "New York Times",
+    "AP",
+    "Reuters",
+    "The Guardian",
+    "NPR"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/13/obituaries/lee-majors-dead.html",
+    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWVDMEVwUzdpMlJCM2s5eTlVaVNWRHlHZFB1OTYtYTVsV2l0QlVyeEZ3bjVFT1NXckNYZ002NHlUU2pUc3BFdnVpWVEyVFZRdHVGVjMxNGsxZURNcmRSUUM0dzVPU0RpcTZ4ZVdyaUltWDdsS3d5RFpmckRNZDFZSGtuY21TcVZvaHphMUxnanB2T3FZczFJM1Boekx5XzA?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQX2loMTd2RDJhdy12TXZlWml2SUlnVnZ0WXBmVE1HcHNwMUhoWDVrak5pZmNHb3dhaFhGX2ZRQ191V2prZ19aWG1BbWxpaXRwSFFvYnJyTFI5VFB0c0FaYUROSzZEajlLbkVSbjA5WnhSRi1nQklUM05mMmF2R3k5WlR1SEhycTFXZlZZTmZyM2hJREk4Q0JidVpiaHEzNWo4bl9CY2ZR?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/13/lee-majors-star-the-six-million-dollar-man-dies",
+    "NPR": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x3000+0+0/resize/2400x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2Fc4%2Fe6171e6f45beb5b19840a23c8856%2Fmajors.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "age": "1h",
+   "s": [
+    "BBC",
     "Reuters",
     "AP"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6276872-trump-vietnam-trade-deal-g20/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQmtVYmdubzRUc0dudDM4bDNCRHZObmJQckxHeUV0SUhhWk1PUndmNWpYcDdlVzYxMkpTSW5rTC1MdGlEd2ZaM0kyQi1WQmE3bm5uN3k1MmloTTVaSHRQZWQydTRnQlI3NXRfdmxiZ1VvUzlwcnI3R2lmaEYwVVdkWFhaMnRxSEhVa1hjQXFMNUt3bl91MTctYU01cmR3RmRJTEh3?oc=5"
+    "BBC": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONVpVR2xRNF9SWU91LWhhZlhpVE1jOGM2R0xkU3pHTGJZS0h3QlJFWF9FOVVtbDMtMXNLYnpzT0F6OFVYU0lQQ0NEcmpRbnZLdE05UUZZcWN2T1E5ZDVxdGEtcUdOLVh4ZXROb1RnbG4tck0yWHFaT2tpUFpDV3Y0TG9GTWdjSDRQYlJSVEJEX0JKc0pOYWRaSA?oc=5"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/trumpdonald_121026upi01_w.jpg?w=900",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0443/live/49752f90-f75a-11f1-b627-5d0a472f14c5.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Philadelphia chosen to host 2028 Democratic National Convention",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "New York Times",
+    "The Hill"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
+    "New York Times": "https://www.nytimes.com/2026/12/13/us/politics/democratic-national-convention-philadelphia.html",
+    "The Hill": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2024/07/dnc_072516gn01_w.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Judge orders Trump administration to keep East Potomac golf course open indefinitely",
-   "age": "1h",
+   "t": "Pelosi reveals she kept Trump\u2019s torn State of the Union speech",
+   "age": "3h",
    "s": [
+    "Fox News",
     "The Hill",
-    "New York Times"
+    "Daily Wire"
    ],
    "u": {
-    "The Hill": "https://thehill.com/regulation/court-battles/6277202-judge-orders-east-potomac-golf-open/",
-    "New York Times": "https://www.nytimes.com/2026/12/13/us/politics/judge-reyes-trump-east-potomac-golf.html"
+    "Fox News": "https://www.foxnews.com/media/nancy-pelosi-says-course-kept-torn-pieces-trumps-2020-state-of-the-union-speech",
+    "The Hill": "https://thehill.com/homenews/house/6277285-nancy-pelosi-keeps-shredded-speech/",
+    "Daily Wire": "https://www.dailywire.com/news/pelosi-reveals-the-souvenir-she-kept-from-trumps-presidency"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26283698497830-e1792534600535.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2025/03/AP25060553550875-e1741028982704.jpg?w=900",
    "imgBy": "The Hill"
+  },
+  {
+   "t": "Trump to meet with Eisenkot next week",
+   "age": "3h",
+   "s": [
+    "Breitbart",
+    "Wall Street Journal",
+    "The Hill"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/13/israeli-prime-minister-gadi-eisenkot-expected-to-meet-trump-at-mar-a-lago-next-week/",
+    "Wall Street Journal": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
+    "The Hill": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26128034421344-e1796929921720.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Burnham will call out Putin if he joins G20 via video",
+   "age": "1h",
+   "s": [
+    "BBC",
+    "Reuters"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUZsU0ZfM0ViWkNOVDhKUmw5Um5MODU5TEU0em9wV0pzZ3BvQzlzMkp4aC1YTU00Rl9ueElNSU90NDFlb1hNYU5iWFBuSmVSQkNRelkxNUF0aUpLSTRudmxIaUFnNGpkV2pMNDdvQndGbUhhX0xCdFpRQ2lueEJfVkUwdnFsSHVNUFpRSFpUSlU1LWktX05NaQ?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ffda/live/0fc87bc0-f71f-11f1-8809-836296c609cb.png",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/bf48cbde20f9910b646ba9a4ecc0f1b82fa09534/219_0_2463_1970/master/2463.jpg?width=140&quality=85&auto=format&fit=max&s=45d2d336d8c1886efb33a7ec6961fc70",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Mamdani calls out \u2018normalization of bigotry\u2019 in wake of Milwaukee mosque shooting",
+   "age": "4h",
+   "s": [
+    "Fox News",
+    "The Guardian"
+   ],
+   "u": {
+    "Fox News": "https://www.foxnews.com/media/nyc-mayor-zohran-mamdani-calls-out-republican-party-silence-after-milwaukee-mosque-shooting",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/13/mamdani-milwaukee-mosque-shooting"
+   },
+   "img": "https://i.guim.co.uk/img/media/52b16cdf716b842f3767906e72c3d714a705786a/655_0_6553_5242/master/6553.jpg?width=140&quality=85&auto=format&fit=max&s=3157f5020dfcc6ef50eec3466c4fbeac",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Judge blocks Trump\u2019s DC golf course redo in latest setback for the president\u2019s Washington revamp",
+   "age": "4h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5",
+    "NPR": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Gunmen open fire on Nigerian opposition leader\u2019s convoy, campaign says",
+   "age": "10h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQeFNoUDZ0WWdiV3ZKdU1SWWx5VjR4aWFrUU9aQXV1UmhPNWhsb0FWZHdUaTZIUlBwWlN2YlVxbGtrcEJFbzR4VDNOUzg0dEg1cFFVUUh6Y0VlVlFieUlSRUE4ci1hQWVicGhjUEs2RGttNGdORjJ5cXRHNHpEelI2NGl3bW1IbDZxMmlDUVhhelhUTzFCb0Y1d1NNeWlVd1U5Q3VwSk1R?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSEQ4ZnNFX3l4VG5NVklVXzBQd3ROV2hvdDRjWG5JNVhQQmdweUctTFpweFA5bzJjLUFnUzdRSHJfMkl6U1pndUdMSk9qQ2NBMGg2ZUhZbUVCMmhZdm5seEFWQnQzVG5QSVpaX0xtVk1EYXNUajBENy04SXRMLW11TlRQM0xuNl9aTHhFSU04U184VTNqeUJxeXJxOGFDaDBUUUtEcGt5U2JNYUZYajZyZ1F4NjdtR3NiNGFv?oc=5"
+   }
   },
   {
    "t": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-   "age": "1h",
+   "age": "12h",
    "s": [
     "NPR",
     "Breitbart"
@@ -158,22 +280,8 @@
    "imgBy": "NPR"
   },
   {
-   "t": "Judge blocks Trump\u2019s DC golf course redo, in latest setback for the president\u2019s Washington revamp",
-   "age": "1h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNelpPN0hGRTI5S0RaWF82RUpKN3VVNHAxTWMwN3RqREJ5SnNQdHEzblNDczZWSXJkZ3JKczRQa0pjUUV5dkVCdGVqMDhDMHZOZ29HLV81dlRqYmhMR2xaSGp1c1BwZXBfNDRxbFFhdWJaeG5kcms4NmVyaFRXSlppUnV2VEVzem5Zc3pTS1d3eTVxd1R6Q0RJbg?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8289x5526+0+0/resize/8289x5526!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3d%2Fad%2F21335c474d44b3d179ab6fac711d%2Fap26320668632466.jpg",
-   "imgBy": "NPR"
-  },
-  {
    "t": "Protest against Israel\u2019s new government leads to arrests, and more Mideast news",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "NPR",
     "AP"
@@ -186,22 +294,8 @@
    "imgBy": "NPR"
   },
   {
-   "t": "Republicans win last two House seats of midterms following Louisiana runoffs",
-   "age": "1h",
-   "s": [
-    "BBC",
-    "AP"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
-    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhwTzB1X0JZWXNPOTFNWkNJbGt5ejBUem5NZ2pZaEpRS0NRR0VVcVZpdWFrcU9GYnl1WktvWmcxVVlEWU5oX3JzNkw3cHhvWjlYdUt5cjZ0R29hLUZGWldxcG5qYWtQZU9WeFoyd3V5YlF5RkdLUlVBeDdQSkpHeXVGaFlMSG9qalBmSTRjd25LRlRFbzIw?oc=5"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
-   "imgBy": "BBC"
-  },
-  {
    "t": "New law bans Japanese princess from becoming empress. Her fans are taking to the streets to protest",
-   "age": "3h",
+   "age": "16h",
    "s": [
     "NPR",
     "AP"
@@ -214,36 +308,8 @@
    "imgBy": "NPR"
   },
   {
-   "t": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-   "age": "4h",
-   "s": [
-    "Reuters",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
-    "Wall Street Journal": "https://www.wsj.com/world/europe/blasts-at-serbian-arms-plant-kill-seven-injure-more-than-1-300-662e497f?mod=rss_worldnews"
-   },
-   "img": "https://images.wsj.net/im-05434013",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
-   "age": "10h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/12/g-s1-159087/milwaukee-mosque-victim-gunman",
-    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5168x3446+0+0/resize/5168x3446!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5c%2F87%2Fb89651ee4c0080235e2ef450aa98%2Fap26346667090937.jpg",
-   "imgBy": "NPR"
-  },
-  {
    "t": "Vance compares tablets in classrooms to cigarettes",
-   "age": "12h",
+   "age": "1d",
    "s": [
     "The Hill",
     "Daily Wire"
@@ -254,74 +320,6 @@
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26335675193743-e1796249256912.jpg?w=900",
    "imgBy": "The Hill"
-  },
-  {
-   "t": "Trump to host Xi for bilateral dinner after G20",
-   "age": "16h",
-   "s": [
-    "The Hill",
-    "Reuters"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6276864-trump-xi-g20-bilateral-meeting-dinner/",
-    "Reuters": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323205650464.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Trump signs funding bill to avoid government shutdown",
-   "age": "18h",
-   "s": [
-    "The Hill",
-    "Daily Wire"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6276833-trump-signs-government-funding-bill/",
-    "Daily Wire": "https://www.dailywire.com/news/trump-signs-funding-bill-ending-shutdown-fight-for-now"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26346647287667.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Belgium\u2019s prime minister resigns after failing to break budget deadlock",
-   "age": "21h",
-   "s": [
-    "Breitbart",
-    "AP"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/",
-    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWTJjSDFFQk1ZWG9WenVtX2MwdndhaE5SWUhTNm5XQ2l5cXNBN2xoSUx6ZEJmZ0dsS2R4V19OWU9vZWU4Y3c1SXFia1lNS2ZIVEQ4Wmw0eFFxNnM5Szk0bWFOYVh2b1pKelBYUGdOSzV6Mkc5dUhza2x2RC1KbkxkeXI5R3poelpjODN2bW50MnAxQVZWOWZLbE5OZUhxV3A5dm9yMWNPSUY?oc=5"
-   }
-  },
-  {
-   "t": "Maryland declares state of emergency over cyberattacks on government websites",
-   "age": "22h",
-   "s": [
-    "The Hill",
-    "The Guardian"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/state-watch/6276641-maryland-declares-state-of-emergency-over-cyberattacks-on-government-websites/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26099588802546-1-e1791310328523.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Pentagon can't punish Mark Kelly over video, appeals court rules",
-   "age": "1d",
-   "s": [
-    "Washington Post",
-    "Axios"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/11/pentagon-cant-punish-sen-mark-kelly-message-troops/",
-    "Axios": "https://www.axios.com/2026/12/11/mark-kelly-hegseth-punish-court"
-   },
-   "img": "https://images.axios.com/tWnXbtYMJm8dmmifgT6itwy5Wqc=/0x0:5000x2813/1366x768/2026/12/11/1797004467634.jpeg",
-   "imgBy": "Axios"
   }
  ]
 }
