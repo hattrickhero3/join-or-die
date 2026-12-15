@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 15, 01:22 UTC",
+ "updated": "Updated Dec 15, 13:28 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,174 +114,64 @@
  },
  "stories": [
   {
-   "t": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
-   "age": "2h",
-   "s": [
-    "AP",
-    "NPR",
-    "Washington Post",
-    "Reuters",
-    "Axios"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjdrc1ZNMkNQZWw2UFZNMmQ0VloyOTdZVmIwMFNheVZuR1JzSWFPaXNnOS0ya0dJVjJYd0xnajVMVVVJOVRtTXNJOFdwNXFaY2p5cjRmVWJETUJyTHZkX09QQ05XaEdSR1pTclBvQWxheVBqaW14b3BmOEYzYlJMNkZ2eE9mSXZGc1F3M0RTVWRaWkstMlBvTmdfdDRMUQ?oc=5",
-    "NPR": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFVpNFJHbzE3ODBWT0pGUGFEZ2tvbVk0blNNbmVtU1FHV2t4LU5SV0pQRDlFOVRGZnNmMVlHMFFTdXNLaU53UWRoN0ZMWmFjQW1rOHdkZ24xamxVYmpVaHhBTUx5Ymh0dFhITldFOC1aT0V0RHhadUFxU1JHQUNVZWQtOWhKVHh2R0R2Z0h0VzlNVjRzWmgtUFB0N1FMOGlaZk9SSFROdk5menVBQ0c3aUhMdXJJX210eVNIb2VQdkM?oc=5",
-    "Axios": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
-   },
-   "img": "https://images.axios.com/FpvdgHEbNuWUkLEGYEii3JvGks8=/1366x768/smart/2020/07/10/170929-1594400969035.jpg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "California Supreme Court presses lawyers on governor's bid to commute hundreds of death sentences",
+   "t": "Judge tosses charges against James Comey",
    "age": "1h",
    "s": [
-    "AP",
-    "Washington Examiner",
-    "Washington Post"
+    "Axios",
+    "The Guardian"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEdTVVk0bUJkdGNqRFZzN2QzTVlSUTh4OUw2VjBzbVBScEFmZGVSOGpycWg4QzFoQmRueXh5NWJBWEtBNGNpdWN3cncxQkdiZWRMV0dIV1h0MXRkRnFtaWJneGlEcDRFOHlpOXRiY3kwMHJXb2haVEdVMWFGNUlFMXJYRFJiaDZLTUE0VzBCeWNGNE1xaGp1N1dNZ3EwNEp2dUg0czhRNA?oc=5",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4834101/california-supreme-court-weighs-newsom-bid-commute-death-sentences/",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/"
-   },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348750670329.jpg?w=1024",
-   "imgBy": "Washington Examiner"
-  },
-  {
-   "t": "Judge dismisses classified leak case against ex-FBI Director James Comey",
-   "age": "2h",
-   "s": [
-    "AP",
-    "The Guardian",
-    "Axios"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
-    "Axios": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+    "Axios": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations"
    },
    "img": "https://images.axios.com/3qdenfkW9Li2o98BYADpCbVrPEo=/0x0:3042x1711/1366x768/2026/12/14/1797280568871.jpeg",
    "imgBy": "Axios"
   },
   {
-   "t": "Oklahoma police force resigns after 70-year-old woman tased",
-   "age": "4h",
-   "s": [
-    "The Hill",
-    "New York Times",
-    "Washington Post"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/",
-    "New York Times": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2024/06/666c2da1769cb0.65913546-e1797279108108.jpeg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+   "t": "Three people injured after planes clip tails at JFK airport in New York",
    "age": "1h",
    "s": [
-    "New York Times",
-    "BBC"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
-    "BBC": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "age": "1h",
-   "s": [
-    "The Guardian",
-    "BBC"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
-    "BBC": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "World leaders take aim at Trump\u2019s tariffs at G20 summit",
-   "age": "1h",
-   "s": [
-    "Washington Examiner",
-    "Breitbart"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4833410/world-leaders-take-aim-trump-tariffs-g20/",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/14/world-leaders-gather-miami-g20-summit/"
-   },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348665517885.jpg?w=1024",
-   "imgBy": "Washington Examiner"
-  },
-  {
-   "t": "Tonya Harding returns to the ice for \u2018Tonya and Friends\u2019 show",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "The Hill"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/14/sports/tonya-harding-returns-to-ice-for-sold-out-show-32-years-after-nancy-kerrigan-scandal/",
-    "The Hill": "https://thehill.com/blogs/in-the-know/6279332-tonya-harding-returns-new-show/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26174732807157-e1797277061262.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "US and India announce trade deal at G20",
-   "age": "1h",
-   "s": [
-    "The Hill",
+    "BBC",
     "Reuters"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
-    "Reuters": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5"
+    "BBC": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348771811284-e1797284067727.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1239/live/13233070-f888-11f1-9640-53a78e398cb4.jpg",
+   "imgBy": "BBC"
   },
   {
-   "t": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says",
+   "t": "Tesla's assisted driving system wins EU-wide approval",
    "age": "1h",
    "s": [
-    "AP",
+    "Wall Street Journal",
+    "Reuters"
+   ],
+   "u": {
+    "Wall Street Journal": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?mod=rss_worldnews",
+    "Reuters": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5"
+   },
+   "img": "https://images.wsj.net/im-20554944",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+   "age": "1h",
+   "s": [
+    "Reuters",
     "The Guardian"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHItbnVJdklycmdQQmh0UlB3YjlHVkx6VWxWSGtCODVyMHc4dklkVG4xN3RZcy1kZVoyaDhpc05EN1p4TkdZWDhleWZoWHpWNG04T2ZLWVBta2piZnFCQU44SWNOZFEwNEluSlZJb1ZfMW9OWTlrZi1TZDgtYndxTHhmM3BYc0Rqc1pfVGdRbFNieENkbHZTdC1Pc1pRZw?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/new-york-subway-killing-17-year-old-tried-adult"
+    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
+    "The Guardian": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
    },
-   "img": "https://i.guim.co.uk/img/media/0c90f28c32989e24f4051985e4198ef5e7f12316/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2c0169d98108f184a5b7b7c0ca951eae",
+   "img": "https://i.guim.co.uk/img/media/5b2f561ba459e1e3995a8c38032d285fb6960866/0_0_4024_3220/master/4024.jpg?width=140&quality=85&auto=format&fit=max&s=21a52f15b3720e8fe0a17cb52f2c7105",
    "imgBy": "The Guardian"
   },
   {
-   "t": "The View co-hosts respond to Charles Barkley calling them 'bitter women'",
-   "age": "2h",
-   "s": [
-    "Breitbart",
-    "Fox News"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/sports/2026/12/14/watch-the-view-hosts-gin-up-feud-after-charles-barkley-disses-them-as-bitter-women/",
-    "Fox News": "https://www.foxnews.com/outkick-sports/view-co-hosts-respond-charles-barkley-calling-them-bitter-women"
-   },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/barkley-waving.png?ve=1&tl=1",
-   "imgBy": "Fox News"
-  },
-  {
    "t": "Bipartisan senators press Lutnick to crack down on Nvidia chip exports",
-   "age": "3h",
+   "age": "15h",
    "s": [
     "The Hill",
     "Breitbart"
@@ -294,72 +184,18 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Eight states sue Trump administration over deal to cancel offshore wind lease",
-   "age": "3h",
-   "s": [
-    "The Guardian",
-    "Reuters"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
-    "Reuters": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5"
-   },
-   "img": "https://i.guim.co.uk/img/media/198326b50b6fb3bfd88857e6650be6458ab9d057/343_0_3417_2735/master/3417.jpg?width=140&quality=85&auto=format&fit=max&s=6265a084aafc6ddf9c146c75f27975d7",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Trump seeks oil deal with China",
-   "age": "4h",
-   "s": [
-    "The Hill",
-    "Reuters"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
-    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/G20_111426_Wilson_AP_Julia-Demaree-Nikhinson.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
-   "age": "4h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
-    "NPR": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4265x3200+0+0/resize/4265x3200!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F53%2F6f659f2543eb888a5c751f0ee409%2Fap26348211252769.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
-   "age": "6h",
-   "s": [
-    "AP",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5",
-    "Wall Street Journal": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
-   },
-   "img": "https://images.wsj.net/im-78708866",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Merriam-Webster declares \u2018agency\u2019 its word of the year",
-   "age": "8h",
+   "t": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
+   "age": "18h",
    "s": [
     "Washington Post",
-    "AP"
+    "Axios"
    ],
    "u": {
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/14/merriam-webster-reveals-its-2026-word-year-agency/",
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenJFc0NDcGRXanBoTnEtTVRsX202SktlOU5vbngxUG9xeUx6c2RkNzE3RUtoMk9UNW5JTWpMTDJwVVhvemdUNHRZT0pnV2R1anFPWnVDSTFObWFNcVpvMzNZRWctdmw1OVl4ZXNRR3FVVjliTTJHY0xua2E3cmFRTVFxT0dIZVI5eURDeExQU29jU2JvaFlJd3BoQl9PeERsREE?oc=5"
-   }
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/",
+    "Axios": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+   },
+   "img": "https://images.axios.com/FpvdgHEbNuWUkLEGYEii3JvGks8=/1366x768/smart/2020/07/10/170929-1594400969035.jpg",
+   "imgBy": "Axios"
   }
  ]
 }
