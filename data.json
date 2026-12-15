@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 14, 13:45 UTC",
+ "updated": "Updated Dec 15, 01:22 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,302 +114,252 @@
  },
  "stories": [
   {
-   "t": "Trump to meet with Eisenkot next week",
+   "t": "Supreme Court leaves in place laws in 2 states requiring Ten Commandments in public schools",
+   "age": "2h",
+   "s": [
+    "AP",
+    "NPR",
+    "Washington Post",
+    "Reuters",
+    "Axios"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMjdrc1ZNMkNQZWw2UFZNMmQ0VloyOTdZVmIwMFNheVZuR1JzSWFPaXNnOS0ya0dJVjJYd0xnajVMVVVJOVRtTXNJOFdwNXFaY2p5cjRmVWJETUJyTHZkX09QQ05XaEdSR1pTclBvQWxheVBqaW14b3BmOEYzYlJMNkZ2eE9mSXZGc1F3M0RTVWRaWkstMlBvTmdfdDRMUQ?oc=5",
+    "NPR": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments",
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/",
+    "Reuters": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUFVpNFJHbzE3ODBWT0pGUGFEZ2tvbVk0blNNbmVtU1FHV2t4LU5SV0pQRDlFOVRGZnNmMVlHMFFTdXNLaU53UWRoN0ZMWmFjQW1rOHdkZ24xamxVYmpVaHhBTUx5Ymh0dFhITldFOC1aT0V0RHhadUFxU1JHQUNVZWQtOWhKVHh2R0R2Z0h0VzlNVjRzWmgtUFB0N1FMOGlaZk9SSFROdk5menVBQ0c3aUhMdXJJX210eVNIb2VQdkM?oc=5",
+    "Axios": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+   },
+   "img": "https://images.axios.com/FpvdgHEbNuWUkLEGYEii3JvGks8=/1366x768/smart/2020/07/10/170929-1594400969035.jpg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "California Supreme Court presses lawyers on governor's bid to commute hundreds of death sentences",
+   "age": "1h",
+   "s": [
+    "AP",
+    "Washington Examiner",
+    "Washington Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEdTVVk0bUJkdGNqRFZzN2QzTVlSUTh4OUw2VjBzbVBScEFmZGVSOGpycWg4QzFoQmRueXh5NWJBWEtBNGNpdWN3cncxQkdiZWRMV0dIV1h0MXRkRnFtaWJneGlEcDRFOHlpOXRiY3kwMHJXb2haVEdVMWFGNUlFMXJYRFJiaDZLTUE0VzBCeWNGNE1xaGp1N1dNZ3EwNEp2dUg0czhRNA?oc=5",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4834101/california-supreme-court-weighs-newsom-bid-commute-death-sentences/",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/14/california-supreme-court-weighs-legality-newsoms-death-row-commutations/"
+   },
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348750670329.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "Judge dismisses classified leak case against ex-FBI Director James Comey",
+   "age": "2h",
+   "s": [
+    "AP",
+    "The Guardian",
+    "Axios"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPa1pVY2tiNm9uLWgyb013RDRMcG5SeFd5aHBYdlRoenEzZkZ0VTVXcjVieGhUSUxrMFM5eFhQeTlLbGliZWNFZ0JQV3ozNUJ2UnFsSDMyRmpwQTI3MUdfVlNqMUpNSTNQYWtrWG9FOHRBVjZKZ0lxM1g3a1NXaGhfMi12U2xsSzdBTG9wTzcwWlpsM2FPNzBiY3cwdw?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations",
+    "Axios": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge"
+   },
+   "img": "https://images.axios.com/3qdenfkW9Li2o98BYADpCbVrPEo=/0x0:3042x1711/1366x768/2026/12/14/1797280568871.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "Oklahoma police force resigns after 70-year-old woman tased",
+   "age": "4h",
+   "s": [
+    "The Hill",
+    "New York Times",
+    "Washington Post"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/homenews/state-watch/6279677-howe-oklahoma-police-force-resigned/",
+    "New York Times": "https://www.nytimes.com/2026/12/14/us/police-resign-howe-oklahoma-woman-tased.html",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/14/oklahoma-towns-police-force-quits-after-officer-used-taser-70-year-old/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2024/06/666c2da1769cb0.65913546-e1797279108108.jpeg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Teenager pleads not guilty to murder of Liang Jie Cai in New York subway attack",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "BBC"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/14/nyregion/not-guilty-murder-plea-subway-attack-liang-jiecai.html",
+    "BBC": "https://www.bbc.co.uk/news/articles/cjlyd4pxkg47o?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7534/live/c2bdb2b0-f7d6-11f1-81eb-0b0948ae7bf8.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Billionaire Warren Buffett leaves millions for longtime employees",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "BBC"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details",
+    "BBC": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "World leaders take aim at Trump\u2019s tariffs at G20 summit",
    "age": "1h",
    "s": [
     "Washington Examiner",
-    "Breitbart",
-    "Wall Street Journal",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4833109/trump-meeting-gadi-eisenkot-first-talks-new-israeli-prime-minister-mar-a-lago/",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/13/israeli-prime-minister-gadi-eisenkot-expected-to-meet-trump-at-mar-a-lago-next-week/",
-    "Wall Street Journal": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
-    "The Hill": "https://thehill.com/policy/international/6277626-trump-eisenkot-mar-a-lago-meeting/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26128034421344-e1796929921720.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Strong earthquake in northwest China kills at least 62 as rescuers search in freezing temperatures",
-   "age": "2h",
-   "s": [
-    "AP",
-    "Fox News",
-    "NPR",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
-    "Fox News": "https://www.foxnews.com/world/china-earthquake-kills-dozens-gansu-province-rescue-efforts",
-    "NPR": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/strong-earthquake-hits-northwest-china/"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3554x2304+0+0/resize/3554x2304!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ffb%2F96%2F9f3ac2b240f299990eb5895632c2%2Fap26348098880608.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Trump gathers world leaders in south Florida for G20 summit",
-   "age": "1h",
-   "s": [
-    "Fox News",
-    "Reuters",
-    "Washington Times"
-   ],
-   "u": {
-    "Fox News": "https://www.foxnews.com/politics/live-chat-g20-summit-florida-trump-hosts-world-leaders",
-    "Reuters": "https://news.google.com/rss/articles/CBMingFBVV95cUxNX2pLRHgxbTJoN2h4STdIMDJwWmdwcC1yXzN3OWU2cjliVzNXMG8tSWtsaEZSRU9aNDJDRzN4eUtFeDF2NW4zMlVWd05jWnRkREVtYlVxeG1pQnFXMUdsM1FTUXB3YVFBcFJwTHpjTUd6YjBMODJ5TEhmQXo0WnRzNUtCaTJMWGZuNkEwSU5wRDFabGh1M3FZQjhaT3RQUQ?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/14/watch-world-leaders-arrive-florida-g20-summit/"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/14/G2__Summit_Britain_2_31__s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Democratic socialist Nithya Raman sworn in as Los Angeles mayor",
-   "age": "2h",
-   "s": [
-    "AP",
-    "The Guardian",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYkhEMExjX0ZTbTFOcjdiTUVQUGY5T0hUNU5qOHU0bkN2U0pmUnQ3Y0ZuNUNKWmhYaTZLdEtmdS1zekZ6NjRYZ2daOFpwaXE4NXBKZExVR09HRWFQbDdUX0Z6OTZPMFRpQlFOa3MycE1CbC1Ka3JOSTlJZUphSWdCa3BkdWxVVEZwcnRPblRsSHE4XzJiRnpyLU9YanU4dDJjWWc?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/13/nithya-raman-los-angeles-mayor-swearing-in",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/nithya-raman-sworn-los-angeles-mayor/"
-   },
-   "img": "https://i.guim.co.uk/img/media/bf48cbde20f9910b646ba9a4ecc0f1b82fa09534/219_0_2463_1970/master/2463.jpg?width=140&quality=85&auto=format&fit=max&s=45d2d336d8c1886efb33a7ec6961fc70",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "UK 'almost certain' Russia behind energy cyberattack in June, Burnham says",
-   "age": "3h",
-   "s": [
-    "Reuters",
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb2hBSjVGSHFhRVhjWHkwR3F6NHZRNGw5Ui1WY2xyVTRCOFlfVVozUW9vRUlWbllOMEdDNFJ2Sl9BQlJDa01DcllXZFFia2FlT1VHWi1yZkZJMzhacWpfNVU3TGFzQWdid1J3VEpYTWFMcGN1NVQwZ1JjTnY5T3Vhd0xWRW5waWxWNU5tRU1oM2wwS1pvUG1zNlJmYVdySms2dGd6UEFhREdsaU1p?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/14/british-pm-andy-burnham-says-russia-behind-cyberattack-uk-energy/",
-    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/10/Britain_Ukraine_53364_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Philadelphia chosen to host 2028 Democratic National Convention",
-   "age": "13h",
-   "s": [
-    "The Guardian",
-    "Washington Times",
-    "The Hill"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/13/philadelphia-democratic-national-convention-2028",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/democrats-choose-philadelphia-host-2028-national-convention/",
-    "The Hill": "https://thehill.com/policy/6277857-philadelphia-to-host-2028-dnc/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2024/07/dnc_072516gn01_w.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Lee Majors, star of \u2018The Six Million Dollar Man\u2019 and \u2018The Fall Guy,\u2019 dies at 87",
-   "age": "18h",
-   "s": [
-    "AP",
-    "NPR",
     "Breitbart"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeWVDMEVwUzdpMlJCM2s5eTlVaVNWRHlHZFB1OTYtYTVsV2l0QlVyeEZ3bjVFT1NXckNYZ002NHlUU2pUc3BFdnVpWVEyVFZRdHVGVjMxNGsxZURNcmRSUUM0dzVPU0RpcTZ4ZVdyaUltWDdsS3d5RFpmckRNZDFZSGtuY21TcVZvaHphMUxnanB2T3FZczFJM1Boekx5XzA?oc=5",
-    "NPR": "https://www.npr.org/2026/12/13/nx-s1-105577/lee-majors-six-million-dollar-man-actor-died",
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/13/lee-majors-star-of-the-six-million-dollar-man-dies-at-87/"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4833410/world-leaders-take-aim-trump-tariffs-g20/",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/14/world-leaders-gather-miami-g20-summit/"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2400x3000+0+0/resize/2400x3000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8f%2Fc4%2Fe6171e6f45beb5b19840a23c8856%2Fmajors.jpg",
-   "imgBy": "NPR"
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26348665517885.jpg?w=1024",
+   "imgBy": "Washington Examiner"
   },
   {
-   "t": "Merriam-Webster declares \u2018agency\u2019 word of the year",
+   "t": "Tonya Harding returns to the ice for \u2018Tonya and Friends\u2019 show",
    "age": "1h",
    "s": [
-    "The Hill",
-    "AP"
+    "New York Post",
+    "The Hill"
    ],
    "u": {
-    "The Hill": "https://thehill.com/blogs/in-the-know/6278147-merriam-webster-agency-word-of-year-2026/",
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenJFc0NDcGRXanBoTnEtTVRsX202SktlOU5vbngxUG9xeUx6c2RkNzE3RUtoMk9UNW5JTWpMTDJwVVhvemdUNHRZT0pnV2R1anFPWnVDSTFObWFNcVpvMzNZRWctdmw1OVl4ZXNRR3FVVjliTTJHY0xua2E3cmFRTVFxT0dIZVI5eURDeExQU29jU2JvaFlJd3BoQl9PeERsREE?oc=5"
+    "New York Post": "https://nypost.com/2026/12/14/sports/tonya-harding-returns-to-ice-for-sold-out-show-32-years-after-nancy-kerrigan-scandal/",
+    "The Hill": "https://thehill.com/blogs/in-the-know/6279332-tonya-harding-returns-new-show/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26345832936719-e1797254266781.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26174732807157-e1797277061262.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Israel's new government launches inquiry into October 7 security lapses",
-   "age": "1h",
-   "s": [
-    "Reuters",
-    "NPR"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRWM5UHlXZFNWcnJkS0Z0Sm9ZV09yRl9ZeHgyb1ktWTJTVDZ1QnRMSUxQLU4tbTVQZktRdzdVUjBneVdkZlRJTE5RcE5YeTE3MWZWSk9fTkRGcVJVZkZSS1Z4NE1PN3VUWUZSVDNaN1NoVTM5a2YzU3NPNjI4RmwycjNpeFFJVTF0ZzF2NGtpVlB2TmJSTDIzazAyekxFc3ZwS0xfY0lqbXpQTGNNVWs0VVRGX1dYamM?oc=5",
-    "NPR": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7305x4870+0+0/resize/7305x4870!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F68%2F57%2Fe4f220f6414a8e549795a3758389%2Fap25281637940468.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Trump says he may veto any defense spending bill with Iran restrictions",
+   "t": "US and India announce trade deal at G20",
    "age": "1h",
    "s": [
     "The Hill",
     "Reuters"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6278202-donald-trump-defense-spending-bill-iran-war-veto-threat/",
-    "Reuters": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdV9aMzRoVFdzSjJRQWtaQm5mUjd4Wm00SVJXYU1aZm1tU21JTkI3UzdVR2pHN2ZyYXgzbXI2dFhidEdoVGo4ekozd2d5Z3k1cERmN3RrQXJVNVlKX0d3QTRUejRpQk5SQ3h5X0pScHBxS1lSX000c1EzWDFBbGVsNDdXei1kNWs2U0YtclNNcmp5SG9sRDUwOGhTYXphQWdRenhXOHZRaER1X1FzQzE0VmdrcVRMNFd0SmtvUWxB?oc=5"
+    "The Hill": "https://thehill.com/homenews/administration/6280396-us-india-trade-deal-g20/",
+    "Reuters": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348039349891-e1797253122761.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26348771811284-e1797284067727.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Trump\u2019s Florida G20 summit will have a Mar-a-Lago dinner party but some missing leaders",
+   "t": "A 17-year-old charged in Brooklyn subway killing should be tried as an adult, judge says",
    "age": "1h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/14/g20-summit-includes-dinner-party-trumps-mar-lago-leaders-missing/",
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2025/11/10/Trump_12659_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Ivanka Trump \u2018not considering\u2019 UN ambassador role after president\u2019s suggestion",
-   "age": "1h",
-   "s": [
-    "Fox News",
-    "The Hill"
-   ],
-   "u": {
-    "Fox News": "https://www.foxnews.com/politics/ivanka-trump-not-considering-un-ambassador-role-despite-potus-floating-possibility",
-    "The Hill": "https://thehill.com/homenews/administration/6278012-ivanka-trump-not-considering-un-ambassador/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/03/trumpivanka_022426gn01_w.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Australia marks first Bondi attack anniversary as fear and trauma linger for Jews",
-   "age": "9h",
    "s": [
     "AP",
-    "Washington Times"
+    "The Guardian"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX042NzQ1azdKRFp2MjhGcXc3Y2o3YTlVUHN5Yk9nd1NqTERsd1pCY1c4RTJSVUg4dkJwYnpISW1mZHhra0hFRHd3RWd2TXM2NFZHRGg4SVdhWjU1SE5JOWEyVXBITk5SNkM2LUUyc2tCRk83NGtubFdldUJyREFEbjRnODQ0WVlLOFRtRlRyQmNKMmZKZzJBVTRrSEw5dy1YNGpyRWFYbUdxWUwwS29NWDY2QQ?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/australia-marks-first-hanukkah-attack-anniversary-fear-trauma-linger/"
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOHItbnVJdklycmdQQmh0UlB3YjlHVkx6VWxWSGtCODVyMHc4dklkVG4xN3RZcy1kZVoyaDhpc05EN1p4TkdZWDhleWZoWHpWNG04T2ZLWVBta2piZnFCQU44SWNOZFEwNEluSlZJb1ZfMW9OWTlrZi1TZDgtYndxTHhmM3BYc0Rqc1pfVGdRbFNieENkbHZTdC1Pc1pRZw?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/new-york-subway-killing-17-year-old-tried-adult"
    },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/13/Australia_Hanukkah_Attack_41371_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
+   "img": "https://i.guim.co.uk/img/media/0c90f28c32989e24f4051985e4198ef5e7f12316/333_0_3333_2667/master/3333.jpg?width=140&quality=85&auto=format&fit=max&s=2c0169d98108f184a5b7b7c0ca951eae",
+   "imgBy": "The Guardian"
   },
   {
-   "t": "Johnson debating if he\u2019d be a \u2018bigger influence on things\u2019 outside of Congress",
-   "age": "11h",
-   "s": [
-    "The Hill",
-    "AP"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/house/6277995-mike-johnson-house-speaker-future/",
-    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc0NVWUg3cnJ1M2JyMUl6dHZ3aGJqMm1RLXBkdE5ONGVHVHFfX0ZkTVBiUGlKcEQzUGtsS1lWWGt5OUs4NmFId0dhWDA2RjBrdnZYWHJjWTVaTGlPY2pzSGh2cF9KZk90dWxycmRJc1c2MlpCZmhrOUYxUlFKeVRwbVctY2N0RlNBQnp3QkYya0lSTVJ4aVR5LVJ3QjNYcmlMREkwMVRtQkVKRm9CWWJz?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/johnsonmike_072026nk17_w.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Police respond to active shooter reports at Indiana shopping mall",
-   "age": "13h",
+   "t": "The View co-hosts respond to Charles Barkley calling them 'bitter women'",
+   "age": "2h",
    "s": [
     "Breitbart",
-    "Washington Times"
+    "Fox News"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/2nd-amendment/2026/12/13/police-respond-to-reported-active-shooting-situation-at-mall-in-bloomington-indiana/",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/police-respond-active-shooter-reports-indiana-shopping-mall/"
+    "Breitbart": "https://www.breitbart.com/sports/2026/12/14/watch-the-view-hosts-gin-up-feud-after-charles-barkley-disses-them-as-bitter-women/",
+    "Fox News": "https://www.foxnews.com/outkick-sports/view-co-hosts-respond-charles-barkley-calling-them-bitter-women"
    },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2018/10/24/TWTBreakingNewsBanner_s900x524.jpg?163dca8feba5f0b025a236d8c2116ef74efdb417",
-   "imgBy": "Washington Times"
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/10/931/523/barkley-waving.png?ve=1&tl=1",
+   "imgBy": "Fox News"
   },
   {
-   "t": "Trump will host new Israeli PM Eisenkot for talks in Florida, officials say",
-   "age": "16h",
-   "s": [
-    "AP",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR01xaUJkai1Vc3Z6dF9tMy1yZG5BUEhrRkZLUjdWbnZ4ZG55d25taE5lN1hBcWZzbFpJUW9VQzZVTmVQRmUzNmFxZXBZY2J4VFVGUF85dTlFczBLVVloRTNlY29PLU9wbnVwZW5iMVJIcjJNaDByX1NLM0VHdV9VWktUMGVLMVdOTEtrOEVsQjdzcmlxUjVxcHRjb2tZdw?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/trump-host-new-israeli-pm-eisenkot-upcoming-talks-florida-officials/"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/13/Trump_86643_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Thunderstorms to bring heavy downpours, possible tornadoes to parts of Florida and south Georgia",
-   "age": "17h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/storms-bring-heavy-downpours-possible-tornadoes-parts-florida-south/",
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWFNuMWVjZGhUN3l1c05TY1RKRHc4Qk9YdmwxamZ3dldxS19pelRscmM3eFNMTDlDYkxqVlF0YU8xOUg2ekwwSF9pT2lNcWFrT2w1ZWFDS2xoX3l2Y2ZXWFVsRXpUY3hfZ2VFc2Y0b3NoNk5VS1JjMjl2enhLNU5VcnV2RHJoLUlUc0ZuYjdNU0RXbzExVVB0ZWJkQXg0Zw?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/13/Extreme_Weather_Florida_53678_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Serbia increases security at military facilities following deadly blasts, acting president says",
-   "age": "19h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/serbia-increases-security-military-facilities-following-deadly-blasts/",
-    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMzJ1SVYtampGd2pZXzFUNWpRejcxUUV3RUswNG5nN25QdUtHdU9qQWZBX3diLWhaaEQ4LVRFX2RyQlhfYk04MFRpZEFUbm9uRmhLbUlvQ29MUWJoV2FtSThMNS1pQk96RlhJOEJwTnVwNkhSMU9NTE1ETERJeURKa2ZLdU5CakNINTUzdGZRdU1pcm0xdnN6RldGOXM2QmtNS1dvQjBNUXFLaGc?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/13/Serbia_Blast_29769_s1440x887.jpg?97527c04266bb4aa07a7451004f497d17cbaebe9",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "The farm animal veterinarian shortage is becoming so dire some vets feel they can\u2019t retire",
-   "age": "20h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/13/vets-feel-cant-retire-farm-animal-veterinarian-shortage-becoming-dire/",
-    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTdlVkxWZGhMS2hSVmZ6TVcwLXNRMUdxZlFsMkQ2aG1GUW1iV0M3cnVCSWFHaWFlbFRrcElSRkV5Y2hQTkhreUU1SzlwYTg0ZXNzTWxRNF9JSWdGQnQ5YS03M2ROXzZnTWl5Ry1kUXU0X3M0VXZtY2t2dUw4OTd6Q215amJYT2pBeTZhbXBwUE90MFYtZkpB?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/13/Veterinarian_Shortage_65346_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Pelosi reveals she kept Trump\u2019s torn State of the Union speech",
-   "age": "22h",
+   "t": "Bipartisan senators press Lutnick to crack down on Nvidia chip exports",
+   "age": "3h",
    "s": [
     "The Hill",
-    "Daily Wire"
+    "Breitbart"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/house/6277285-nancy-pelosi-keeps-shredded-speech/",
-    "Daily Wire": "https://www.dailywire.com/news/pelosi-reveals-the-souvenir-she-kept-from-trumps-presidency"
+    "The Hill": "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
+    "Breitbart": "https://www.breitbart.com/tech/2026/12/14/senators-call-on-howard-lutnick-to-crack-down-on-nvidia-chip-exports-to-china-southeast-asia/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2025/03/AP25060553550875-e1741028982704.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337718760029-e1796356453784.jpg?w=900",
    "imgBy": "The Hill"
+  },
+  {
+   "t": "Eight states sue Trump administration over deal to cancel offshore wind lease",
+   "age": "3h",
+   "s": [
+    "The Guardian",
+    "Reuters"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/states-trump-administration-offshore-wind-lease-lawsuit",
+    "Reuters": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWZyR0t1LU9QVTB0c1VnMjRnUXhqR29yLWZBMklkQ3R5X3FYNWJoYlJSakM5MFdzd3JBOFNqVmZXN2taR1NGd19KOHNRaDZ4LW42Snd3allnUjVDcnA3ZTFuRVdtdlpRUGdqdjRIdkNpSk9rZnpITVh0aV9WSlNCMnY2X1ZDMXFGVFlUNTM4WWpYbnlVN3E5Qk5kRWUxNHAxZGdkbmxmOHN6QWFBMEgwcEc3WE5zWFpHQWJSVW13ZXFtUndZNjFv?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/198326b50b6fb3bfd88857e6650be6458ab9d057/343_0_3417_2735/master/3417.jpg?width=140&quality=85&auto=format&fit=max&s=6265a084aafc6ddf9c146c75f27975d7",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Trump seeks oil deal with China",
+   "age": "4h",
+   "s": [
+    "The Hill",
+    "Reuters"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/energy-environment/6279833-trump-g20-china-oil-deal-xi-jinping-florida/",
+    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYURFLVRwTDdXdWExeWM4MVYyY3hlTkxfTTdNZ2pib01Eb2s5ajBrLXRWdmVyWHJqTXVNM1NKdlg1V0N4akFSZ292OEFsT2N5Tk50Um1xNWZITUZuSWRhc1JHeVlZYkpleWoxcXpLN0lGUUdqTDJQN3lRTldjUlNDRWNyckktWFRaZjRzeHhySFJxWC1HekxVQ2ZZTE8?oc=5"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/G20_111426_Wilson_AP_Julia-Demaree-Nikhinson.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Strong earthquake in northwest China kills at least 62 as rescuers largely complete their search",
+   "age": "4h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUW9TYWhnLU5JSF9KVXZFY3c4VTJNUm1qY3M4b19tRnNrcThDQlI2ZHZ5NmFEM3Vid3hEaTNJdkFMcXB5a1NpdmRLbjR0Y3NheGIzLVV4TnBwdDIxM25lNldFdWw0Y3NjVG1mLTZtZ2djSXJDd085OTN4MHFzS3FOeXZOd1o3WGRxQlE?oc=5",
+    "NPR": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4265x3200+0+0/resize/4265x3200!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F5e%2F53%2F6f659f2543eb888a5c751f0ee409%2Fap26348211252769.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "British leader says Russia was behind a cyberattack on the UK energy sector in June",
+   "age": "6h",
+   "s": [
+    "AP",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZ29KTEJ0VVRGM3FySUdGTWczYzZaN1UwVjdUYUl3Z3RCNk1HLVR1ZzBkZ3JmdWlPMGhfNzJYLWJCZ3c4ZDE0R3pVZkd6SWZjTmpmZU9Xc0VfXzBTem52N0VvSWhOM1RxcWM4b2lDbDdNQ2kzbXMyMWJQNzJna0JfclRtamFfWkk4UTBvOFRRUQ?oc=5",
+    "Wall Street Journal": "https://www.wsj.com/world/europe/u-k-accuses-russia-of-cyberattack-against-energy-sector-8ec10cd0?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-78708866",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Merriam-Webster declares \u2018agency\u2019 its word of the year",
+   "age": "8h",
+   "s": [
+    "Washington Post",
+    "AP"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/14/merriam-webster-reveals-its-2026-word-year-agency/",
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenJFc0NDcGRXanBoTnEtTVRsX202SktlOU5vbngxUG9xeUx6c2RkNzE3RUtoMk9UNW5JTWpMTDJwVVhvemdUNHRZT0pnV2R1anFPWnVDSTFObWFNcVpvMzNZRWctdmw1OVl4ZXNRR3FVVjliTTJHY0xua2E3cmFRTVFxT0dIZVI5eURDeExQU29jU2JvaFlJd3BoQl9PeERsREE?oc=5"
+   }
   }
  ]
 }
