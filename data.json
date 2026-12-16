@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 15, 13:28 UTC",
+ "updated": "Updated Dec 16, 00:59 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,78 +114,192 @@
  },
  "stories": [
   {
-   "t": "Judge tosses charges against James Comey",
+   "t": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
    "age": "1h",
    "s": [
-    "Axios",
-    "The Guardian"
-   ],
-   "u": {
-    "Axios": "https://www.axios.com/2026/12/14/james-comey-charges-tossed-judge",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/14/james-comey-charges-leak-statute-limitations"
-   },
-   "img": "https://images.axios.com/3qdenfkW9Li2o98BYADpCbVrPEo=/0x0:3042x1711/1366x768/2026/12/14/1797280568871.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "Three people injured after planes clip tails at JFK airport in New York",
-   "age": "1h",
-   "s": [
+    "AP",
     "BBC",
-    "Reuters"
+    "Washington Post",
+    "Breitbart",
+    "Mother Jones",
+    "Daily Wire"
    ],
    "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOGdvOXJsQ3pnd0g2UzFLRVhmMERkdVNQMUFUTE9Ed1JLc2dSQ0NHc1poWWNLN2FNMmtuZmh4dkV4SGgyMlo5MU9GWkU1RGxjWUd2MUJNWWh5Q2pXVVlpVFJ2T3poMVBQZ2FscXYya09tMk1iSGpBODF2clZZY1VvR2hSa3ZaUHRINU9wT2VhekJwVVE1aDBRWjZ6emVWcTlhQk1Nd2pVcU4wX3M?oc=5"
+    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
+    "Washington Post": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/15/border-patrol-agent-charged-in-fatal-shooting-of-alex-pretti/",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
+    "Daily Wire": "https://www.dailywire.com/news/border-patrol-agent-who-fatally-shot-alex-pretti-charged"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1239/live/13233070-f888-11f1-9640-53a78e398cb4.jpg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
    "imgBy": "BBC"
   },
   {
-   "t": "Tesla's assisted driving system wins EU-wide approval",
+   "t": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
    "age": "1h",
    "s": [
-    "Wall Street Journal",
-    "Reuters"
+    "New York Post",
+    "New York Times"
    ],
    "u": {
-    "Wall Street Journal": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?mod=rss_worldnews",
-    "Reuters": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNnpVa3NRMGN3OUJpOHpVZGZIWDFSWTc2RXlDLUJ5Njl0emMyTnNQUlJSSWpsT3VxNjdDemw1MWZYNldCRWxMZXRCeUp1eEpiQnRyUzZkcjREcnlZQ1dNOVZQb0owNmEyQV9EWDhQbmZNM09KQ2U1NnhBeEVvazh1dGZFSWMwNi0zcHFFQ3lYVDNvaTRJcEtYZHNtcGV3Ym9pQVU5MHRWZ1dUWWVn?oc=5"
+    "New York Post": "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/",
+    "New York Times": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
    },
-   "img": "https://images.wsj.net/im-20554944",
-   "imgBy": "Wall Street Journal"
+   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
   },
   {
-   "t": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+   "t": "Federal grand jury declined to indict James Comey over alleged leak",
    "age": "1h",
    "s": [
-    "Reuters",
-    "The Guardian"
+    "The Guardian",
+    "Washington Examiner"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV3UzRDE4UjUzeWcyVzBhcDQ5QWhLcXFjV2s2cTAwWDdIakhjenV2clJ4YjBtX3FobDViX1VwZE1LSGtGR3hPSU1PcDhyZjdadHJuc0ZSOU5RdXRHSGhTODhRcm1xMVZzb0toSW4tbmF3WmxVVi1Ib1hvZFBxSU92aHUxMUI3N1BhQ3JzNEFoTVRIdENWSEd4LU9pbzdKVEw4T05aS2dWaGN5bmg0dHE1ZVpoVk94WnM?oc=5",
-    "The Guardian": "https://www.theguardian.com/business/2026/dec/15/astrazeneca-buy-us-obesity-drugmaker-rhythm-pharmaceuticals"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4835480/grand-jury-declines-to-indict-james-comey-over-alleged-leak-to-new-york-times/"
    },
-   "img": "https://i.guim.co.uk/img/media/5b2f561ba459e1e3995a8c38032d285fb6960866/0_0_4024_3220/master/4024.jpg?width=140&quality=85&auto=format&fit=max&s=21a52f15b3720e8fe0a17cb52f2c7105",
+   "img": "https://i.guim.co.uk/img/media/0631ddd3b2ed282013f109f7a835197fd8991bb2/314_0_4439_3550/master/4439.jpg?width=140&quality=85&auto=format&fit=max&s=a58fb32185d9400ec6f633fa00c7f76e",
    "imgBy": "The Guardian"
   },
   {
-   "t": "Bipartisan senators press Lutnick to crack down on Nvidia chip exports",
-   "age": "15h",
+   "t": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+   "age": "1h",
    "s": [
-    "The Hill",
-    "Breitbart"
+    "Fox News",
+    "The Hill"
    ],
    "u": {
-    "The Hill": "https://thehill.com/policy/technology/6279754-lawmakers-demand-nvidia-chip-ban/",
-    "Breitbart": "https://www.breitbart.com/tech/2026/12/14/senators-call-on-howard-lutnick-to-crack-down-on-nvidia-chip-exports-to-china-southeast-asia/"
+    "Fox News": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults",
+    "The Hill": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26337718760029-e1796356453784.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP25129710166448-e1777652097864_2b522d_313c03.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
+   "t": "Trump to sit for deposition in BBC case next month",
+   "age": "2h",
+   "s": [
+    "NPR",
+    "Axios"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
+    "Axios": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january"
+   },
+   "img": "https://images.axios.com/xM7FrGN03Tto6c2UO_h3XZ_Y6OM=/0x0:5745x3232/1366x768/2026/12/15/1797353217722.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
+   "age": "2h",
+   "s": [
+    "Washington Post",
+    "AP"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/",
+    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkYxbFc1VzJlSEVOS2ZJajFUNkNUbFc2VlFud3BGZ2dTZjJ5QkphVUV5X1hVaHhzY1dETUcyeVdydnN6enNSVE5qQTF4UDBXam1RaFpNa2tTS1dxZWljbXozMnhtMl82amIxSjFiTXZKY2kwNHhZYWc4R2JkOV9HMHF0RWxTeDVhOVU0UkoxbUc?oc=5"
+   }
+  },
+  {
+   "t": "House fails to advance $1.15 trillion defense policy bill",
+   "age": "2h",
+   "s": [
+    "Axios",
+    "The Hill"
+   ],
+   "u": {
+    "Axios": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
+    "The Hill": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349592823657-e1797365444123.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
+   "age": "2h",
+   "s": [
+    "The Guardian",
+    "Axios"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
+    "Axios": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge"
+   },
+   "img": "https://images.axios.com/6Oif_IyMXB7ztcA2B1bGgFz4kgo=/0x173:4500x2704/1366x768/2026/12/15/1797364574420.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
+   "age": "3h",
+   "s": [
+    "Washington Post",
+    "AP"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/15/mackenzie-scott-donates-record-1075-billion-feeding-america/",
+    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVk1KTXFXbGE4ZW5wb0hTcjV4Y1lrNk5uZ0puenpDLWJFZEdDTEw3cHZCbnc0NFc4ZXpITlZqakFuRU83RXpDX1pxcXRGbjhRUmUydlpObjNPeThzVVM0R0lnV0xLTEhYMTRZSEtRNkRwTFo1eHB0MUpfWHJNR0dzNGpoa3BpVWdvUGl1Nk1hOVl1ZjRpUXVjZFYyZHo0TFpDcGNCQg?oc=5"
+   }
+  },
+  {
+   "t": "2 planes clip tails on the ground at New York\u2019s JFK Airport, injuring 3",
+   "age": "4h",
+   "s": [
+    "AP",
+    "Washington Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGtmSExEZHIxVTZnMWhHR2t2R1NFdDlLdkdyUmtMWUlFdllmdThtV1JTMHdabnF5VFhsU29JOTNlbm5QS2ZQdU5CZEVwSXZlbERjckxTT09tMnNUd2lFNWJ6eDUxR1NCV01ZbzBSRGxBS2xidVVEUUplTWViU3lHUVJWZXpWODROelZsVDVSalNORnN4LXg0cFVTWQ?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
+   }
+  },
+  {
+   "t": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
+   "age": "4h",
+   "s": [
+    "Breitbart",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/latin-america/2026/12/15/colombia-breaks-diplomatic-ties-with-communist-ruled-cuba-and-nicaragua/",
+    "Wall Street Journal": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-22830993",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "G20 Summit",
+   "age": "6h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lblpSbGROSTlJQ0ZwYzM4SXFBMXBpbmN4RTd2QWZCWTJXQW00SGp5c0ptaXByY0lxaGJjanNPd0prUURGSlFnMA?oc=5",
+    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
+   "age": "14h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+   "imgBy": "NPR"
+  },
+  {
    "t": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
-   "age": "18h",
+   "age": "1d",
    "s": [
     "Washington Post",
     "Axios"
