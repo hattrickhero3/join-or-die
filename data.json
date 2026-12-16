@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 16, 00:59 UTC",
+ "updated": "Updated Dec 16, 12:44 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -117,69 +117,167 @@
    "t": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
    "age": "1h",
    "s": [
-    "AP",
-    "BBC",
     "Washington Post",
+    "NPR",
+    "AP",
     "Breitbart",
     "Mother Jones",
     "Daily Wire"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/cjx2r3pppwgwo?at_medium=RSS&at_campaign=rss",
     "Washington Post": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
+    "NPR": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
     "Breitbart": "https://www.breitbart.com/politics/2026/12/15/border-patrol-agent-charged-in-fatal-shooting-of-alex-pretti/",
     "Mother Jones": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
     "Daily Wire": "https://www.dailywire.com/news/border-patrol-agent-who-fatally-shot-alex-pretti-charged"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1190/live/aa8fc810-f8d8-11f1-8709-8773894d26e4.jpg",
-   "imgBy": "BBC"
+   "img": "https://dw-wp-production.imgix.net/2026/12/signal-2026-12-15-155423.jpeg",
+   "imgBy": "Daily Wire"
   },
   {
-   "t": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "New York Times"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/15/us-news/nvidia-ceo-jensen-huang-admitted-to-more-affairs-with-foreign-women-during-closed-door-congressional-grilling-report/",
-    "New York Times": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15dc-intel-nvidia-kbfg/15dc-intel-nvidia-kbfg-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Federal grand jury declined to indict James Comey over alleged leak",
-   "age": "1h",
-   "s": [
-    "The Guardian",
-    "Washington Examiner"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/15/james-comey-federal-grand-jury",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4835480/grand-jury-declines-to-indict-james-comey-over-alleged-leak-to-new-york-times/"
-   },
-   "img": "https://i.guim.co.uk/img/media/0631ddd3b2ed282013f109f7a835197fd8991bb2/314_0_4439_3550/master/4439.jpg?width=140&quality=85&auto=format&fit=max&s=a58fb32185d9400ec6f633fa00c7f76e",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "FDA approves first-of-its-kind blood test that can detect multiple cancers",
+   "t": "Bucky Irving appears to stunningly announce retirement in middle of breakout season",
    "age": "1h",
    "s": [
     "Fox News",
+    "New York Post"
+   ],
+   "u": {
+    "Fox News": "https://www.foxnews.com/outkick-sports/bucs-bucky-irving-appears-announce-retirement-shocking-post-amid-career-best-season",
+    "New York Post": "https://nypost.com/2026/12/16/sports/bucky-irving-appears-to-stunningly-announce-retirement-in-middle-of-season/"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcrop-42628239.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Takeaways from the Trump-hosted G20 summit",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "NPR"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html",
+    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange",
+   "age": "1h",
+   "s": [
+    "AP",
+    "New York Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
+    "New York Post": "https://nypost.com/2026/12/16/world-news/steve-witkoff-jared-kushner-arrive-in-belarus-for-major-russia-ukraine-prisoner-exchange/"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152325147.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
+   "age": "2h",
+   "s": [
+    "BBC",
     "The Hill"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/health/fda-approves-first-blood-test-screen-dozens-cancers-older-adults",
-    "The Hill": "https://thehill.com/policy/healthcare/6282375-fda-cancer-blood-test/"
+    "BBC": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
+    "The Hill": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP25129710166448-e1777652097864_2b522d_313c03.jpg?w=900",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
+   "age": "5h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "House passes Protect College Sports Act, sending bill back to Senate",
+   "age": "8h",
+   "s": [
+    "Breitbart",
+    "The Hill"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/sports/2026/12/15/house-repreesentatives-amended-protect-college-sports-act-senate-passage-awaits/",
+    "The Hill": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343800113600-e1797385764663.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers",
+   "age": "9h",
+   "s": [
+    "Washington Examiner",
+    "AP"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/crime/4835681/canada-pilot-flyers-cuba-arrested-florida/",
+    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblBKbFpzbWw2b3hnQVhySnRQVURjbzJoaFZjOERrODRVRXA1aFdoMUlFVXMzVVN5VF9uM2cwdmhRdWYycExoU3FOelc3Ukx5Qm1EMHZJRV9SeTRXalhhZU1RN0h6WlVZZTZBbU4xUGpxRlRnTGlKVzFUa0hwS043dkJvTU9KcF9EMjdaNzlaUktaLTNfak9UckFn?oc=5"
+   },
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26338698384197.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "House passes revised college sports bill with limits on international athletes and coaches\u2019 buyouts",
+   "age": "10h",
+   "s": [
+    "AP",
+    "The Guardian"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmZkSFV6eUlnWUtrakRWODR6MkY3TklhRFBJOXBvTkV1Z1pwTjFCa2hzb2p3czRvQkpPVDZCVmhLdTk2ZlBxeGk0cHBwWm94WDhkdUpjcFZqa1F5bXJoV3dSc1IzYVQ0eDJzNjZoUlJTV3p6ZUNENXl1NU9GZ1BnamZNdmJpMjY2MjB2TjUtUzJiN0hISVdXX25RT3RRUnowX0dr?oc=5",
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports"
+   },
+   "img": "https://i.guim.co.uk/img/media/bb975e98c4e8b422e550ffa564be9d6d4156fd89/2_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=baa72794979521f44be8e622f96452b4",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Grand jury rejected Comey indictment in classified leak case",
+   "age": "10h",
+   "s": [
+    "The Hill",
+    "AP"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
+    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnlwMXpCTUFoOUdVbGJ5N0lmZlJLM2tlSTJjN3JlRmVWZGl6a01jcjVYNE5mRVlIV21IOGZCc09zc1o5ZjdsZ19TV180YWN4R2pzR2RCYmdrVWNXcmVzMlhVUTVDdU94bXQxby16OXQzQXpzLVVzdE5oTFY3aVlYaDRJS19lV0VHTkZvamtpZVRKTzdNRXAw?oc=5"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26118641283472-e1793098019414.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Jensen Huang admitted to sex with more foreign women: Report",
+   "age": "10h",
+   "s": [
+    "The Hill",
+    "New York Times"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
+    "New York Times": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344789042767.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
    "t": "Trump to sit for deposition in BBC case next month",
-   "age": "2h",
+   "age": "14h",
    "s": [
     "NPR",
     "Axios"
@@ -193,7 +291,7 @@
   },
   {
    "t": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
-   "age": "2h",
+   "age": "14h",
    "s": [
     "Washington Post",
     "AP"
@@ -205,7 +303,7 @@
   },
   {
    "t": "House fails to advance $1.15 trillion defense policy bill",
-   "age": "2h",
+   "age": "14h",
    "s": [
     "Axios",
     "The Hill"
@@ -218,22 +316,8 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Minnesota prosecutors charge federal agent in Alex Pretti's killing",
-   "age": "2h",
-   "s": [
-    "The Guardian",
-    "Axios"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/15/alex-pretti-jesus-ochoa-charge-murder",
-    "Axios": "https://www.axios.com/local/twin-cities/2026/12/15/alex-pretti-federal-agent-shooting-charges-metro-surge"
-   },
-   "img": "https://images.axios.com/6Oif_IyMXB7ztcA2B1bGgFz4kgo=/0x173:4500x2704/1366x768/2026/12/15/1797364574420.jpeg",
-   "imgBy": "Axios"
-  },
-  {
    "t": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
-   "age": "3h",
+   "age": "15h",
    "s": [
     "Washington Post",
     "AP"
@@ -245,7 +329,7 @@
   },
   {
    "t": "2 planes clip tails on the ground at New York\u2019s JFK Airport, injuring 3",
-   "age": "4h",
+   "age": "15h",
    "s": [
     "AP",
     "Washington Post"
@@ -254,48 +338,6 @@
     "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGtmSExEZHIxVTZnMWhHR2t2R1NFdDlLdkdyUmtMWUlFdllmdThtV1JTMHdabnF5VFhsU29JOTNlbm5QS2ZQdU5CZEVwSXZlbERjckxTT09tMnNUd2lFNWJ6eDUxR1NCV01ZbzBSRGxBS2xidVVEUUplTWViU3lHUVJWZXpWODROelZsVDVSalNORnN4LXg0cFVTWQ?oc=5",
     "Washington Post": "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
    }
-  },
-  {
-   "t": "Colombia Severs Diplomatic Ties With Cuba and Nicaragua",
-   "age": "4h",
-   "s": [
-    "Breitbart",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/latin-america/2026/12/15/colombia-breaks-diplomatic-ties-with-communist-ruled-cuba-and-nicaragua/",
-    "Wall Street Journal": "https://www.wsj.com/world/americas/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua-caa1f09a?mod=rss_worldnews"
-   },
-   "img": "https://images.wsj.net/im-22830993",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "G20 Summit",
-   "age": "6h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9lblpSbGROSTlJQ0ZwYzM4SXFBMXBpbmN4RTd2QWZCWTJXQW00SGp5c0ptaXByY0lxaGJjanNPd0prUURGSlFnMA?oc=5",
-    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard",
-   "age": "14h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVGxBdkxDbTFSaGg5OE5aQndlY3NBbjRlTkhnT1A3U0N0R184MXlmUWVqaXZnQWwzcEhZa0haVDkwcFF4ZFNiZHZVVmo3Qm8xdExKNS1Udl9Zd3I4d0VabTYyVldmZmZ6aHFlbk0yYU9MYVpuSDVwODY1TEJ5R1N2X0ZrTDhWc0xwZ3Bfa18zdm42QTI3cWxTRlVGVHpuV25oUTBB?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
-   "imgBy": "NPR"
   },
   {
    "t": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
