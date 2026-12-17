@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 16, 12:44 UTC",
+ "updated": "Updated Dec 17, 00:46 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,244 +114,178 @@
  },
  "stories": [
   {
-   "t": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+   "t": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
    "age": "1h",
    "s": [
+    "AP",
     "Washington Post",
-    "NPR",
-    "AP",
-    "Breitbart",
-    "Mother Jones",
-    "Daily Wire"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
-    "NPR": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
-    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/15/border-patrol-agent-charged-in-fatal-shooting-of-alex-pretti/",
-    "Mother Jones": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/",
-    "Daily Wire": "https://www.dailywire.com/news/border-patrol-agent-who-fatally-shot-alex-pretti-charged"
-   },
-   "img": "https://dw-wp-production.imgix.net/2026/12/signal-2026-12-15-155423.jpeg",
-   "imgBy": "Daily Wire"
-  },
-  {
-   "t": "Bucky Irving appears to stunningly announce retirement in middle of breakout season",
-   "age": "1h",
-   "s": [
-    "Fox News",
-    "New York Post"
-   ],
-   "u": {
-    "Fox News": "https://www.foxnews.com/outkick-sports/bucs-bucky-irving-appears-announce-retirement-shocking-post-amid-career-best-season",
-    "New York Post": "https://nypost.com/2026/12/16/sports/bucky-irving-appears-to-stunningly-announce-retirement-in-middle-of-season/"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcrop-42628239.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Takeaways from the Trump-hosted G20 summit",
-   "age": "1h",
-   "s": [
-    "New York Times",
-    "NPR"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/16/briefing/trump-xi-g20.html",
-    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5878x3918+0+0/resize/5878x3918!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbf%2Fe6%2Fe9b6b71d4094bcc3ef3f4dfd4a3b%2Fgettyimages-2310033668.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Trump envoys go to Belarus to see major Russia-Ukraine prisoner exchange",
-   "age": "1h",
-   "s": [
-    "AP",
-    "New York Post"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMDRtRTJka3d2X0VXMVVLWFJCWGQ3Vk03YXZ3LXVwd1dOakxEbWlZUklvV2hiUTZ6LTE4YXpuWEFkdU1zMTUxcTZMNDFNVkJ1WEZrSFdzeEZKaTJKTXhra2ZvbWs1X052b1ZBMlFsY0ozcGd4V3UzN1hMVFVLR3NFNWhYWVRTc2RmeklDSjlJS1RNZXlvTDFVQTFXa1JFMm8zVVhQYk5MYw?oc=5",
-    "New York Post": "https://nypost.com/2026/12/16/world-news/steve-witkoff-jared-kushner-arrive-in-belarus-for-major-russia-ukraine-prisoner-exchange/"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152325147.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-   "age": "2h",
-   "s": [
-    "BBC",
-    "The Hill"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "The Hill": "https://thehill.com/homenews/administration/6283548-trump-putin-deal-zelensky/"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Russia and Ukraine say they've exchanged 500 prisoners from each side in the first stage of a swap",
-   "age": "5h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcTRXUDJhNmJSZHJCMXpRQkdwcjlrU3BBLWdjdXR4YjVzVFFtVDZ0NmhsVWhtRUdmaTZqOHF1eTV1MHFLdFM5eVFGdm9vM0QtTlQwUVBtRnlLZUpMNFRVWVVNNWRqYThkUTQ1N2VaTTRySWtwZlVPZXBfc0drT0ljWHlqWTBINFRIdVp3eWdMb3R0TFBLT2ptOWZuaFBYN19SLWc?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1c%2F4b%2F750927b5432a8b1f5ed6e55c0f35%2Fap26349578843642.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "House passes Protect College Sports Act, sending bill back to Senate",
-   "age": "8h",
-   "s": [
-    "Breitbart",
-    "The Hill"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/sports/2026/12/15/house-repreesentatives-amended-protect-college-sports-act-senate-passage-awaits/",
-    "The Hill": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26343800113600-e1797385764663.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Pilot who dropped flyers over Cuba arrested in Florida on charges of battery, resisting officers",
-   "age": "9h",
-   "s": [
-    "Washington Examiner",
-    "AP"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/crime/4835681/canada-pilot-flyers-cuba-arrested-florida/",
-    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNblBKbFpzbWw2b3hnQVhySnRQVURjbzJoaFZjOERrODRVRXA1aFdoMUlFVXMzVVN5VF9uM2cwdmhRdWYycExoU3FOelc3Ukx5Qm1EMHZJRV9SeTRXalhhZU1RN0h6WlVZZTZBbU4xUGpxRlRnTGlKVzFUa0hwS043dkJvTU9KcF9EMjdaNzlaUktaLTNfak9UckFn?oc=5"
-   },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26338698384197.jpg?w=1024",
-   "imgBy": "Washington Examiner"
-  },
-  {
-   "t": "House passes revised college sports bill with limits on international athletes and coaches\u2019 buyouts",
-   "age": "10h",
-   "s": [
-    "AP",
+    "Reuters",
+    "The Hill",
     "The Guardian"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUmZkSFV6eUlnWUtrakRWODR6MkY3TklhRFBJOXBvTkV1Z1pwTjFCa2hzb2p3czRvQkpPVDZCVmhLdTk2ZlBxeGk0cHBwWm94WDhkdUpjcFZqa1F5bXJoV3dSc1IzYVQ0eDJzNjZoUlJTV3p6ZUNENXl1NU9GZ1BnamZNdmJpMjY2MjB2TjUtUzJiN0hISVdXX25RT3RRUnowX0dr?oc=5",
-    "The Guardian": "https://www.theguardian.com/sport/2026/dec/15/us-house-passes-sweeping-overhaul-college-sports"
+    "AP": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/business/2026/12/16/stolen-nvidia-chips-worth-200m-recovered-southern-california-bust/",
+    "Reuters": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRl9SbEFObUd1dldtMy1kenYwY0F0X1pscUI0dnlYbUxnWDBuaEloeTJvVnRUNHVsWHUySGxnMUJqRS03OVpURXllNjROSnJVaVhwWjFuM1FDT2NuT2NpWUFSYTZ4dUViSTB0QUhuQXV5RTd1b1F3TFQtcFM4VmR6em5SX285YkxOQjBFa3Q0NC1idjJjcEFjZjdvSFFJd3RlUHVqYjUxU3E5S2tC?oc=5",
+    "The Hill": "https://thehill.com/policy/technology/6285971-california-recovers-stolen-nvidia-chips/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/16/stolen-nvidia-chips-california"
    },
-   "img": "https://i.guim.co.uk/img/media/bb975e98c4e8b422e550ffa564be9d6d4156fd89/2_0_4583_3667/master/4583.jpg?width=140&quality=85&auto=format&fit=max&s=baa72794979521f44be8e622f96452b4",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Grand jury rejected Comey indictment in classified leak case",
-   "age": "10h",
-   "s": [
-    "The Hill",
-    "AP"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/regulation/court-battles/6283812-grand-jury-rejects-comey-indictment/",
-    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWnlwMXpCTUFoOUdVbGJ5N0lmZlJLM2tlSTJjN3JlRmVWZGl6a01jcjVYNE5mRVlIV21IOGZCc09zc1o5ZjdsZ19TV180YWN4R2pzR2RCYmdrVWNXcmVzMlhVUTVDdU94bXQxby16OXQzQXpzLVVzdE5oTFY3aVlYaDRJS19lV0VHTkZvamtpZVRKTzdNRXAw?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/AP26118641283472-e1793098019414.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/04/nvidia_chips_AI_03182026_GettyImages-2266693814-1.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Jensen Huang admitted to sex with more foreign women: Report",
-   "age": "10h",
+   "t": "NYPD adding 200 officers to subway system",
+   "age": "2h",
    "s": [
-    "The Hill",
-    "New York Times"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/6283730-jensen-huang-other-affairs-foreign-women/",
-    "New York Times": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344789042767.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Trump to sit for deposition in BBC case next month",
-   "age": "14h",
-   "s": [
-    "NPR",
-    "Axios"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-    "Axios": "https://www.axios.com/2026/12/15/trump-bbc-defamation-lawsuit-deposition-january"
-   },
-   "img": "https://images.axios.com/xM7FrGN03Tto6c2UO_h3XZ_Y6OM=/0x0:5745x3232/1366x768/2026/12/15/1797353217722.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "The FDA just approved a blood test that can look for cancer in healthy people. Should you get one?",
-   "age": "14h",
-   "s": [
-    "Washington Post",
-    "AP"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/health/2026/12/15/fda-approves-galleri-blood-test-dozens-cancers/",
-    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkYxbFc1VzJlSEVOS2ZJajFUNkNUbFc2VlFud3BGZ2dTZjJ5QkphVUV5X1hVaHhzY1dETUcyeVdydnN6enNSVE5qQTF4UDBXam1RaFpNa2tTS1dxZWljbXozMnhtMl82amIxSjFiTXZKY2kwNHhZYWc4R2JkOV9HMHF0RWxTeDVhOVU0UkoxbUc?oc=5"
-   }
-  },
-  {
-   "t": "House fails to advance $1.15 trillion defense policy bill",
-   "age": "14h",
-   "s": [
-    "Axios",
+    "Washington Examiner",
+    "New York Times",
     "The Hill"
    ],
    "u": {
-    "Axios": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt",
-    "The Hill": "https://thehill.com/homenews/house/6282801-conservatives-block-ndaa-progress/"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/crime/4836832/nypd-deploy-200-officers-subway-liang-killing/",
+    "New York Times": "https://www.nytimes.com/2026/12/16/nyregion/nyc-subway-nypd-officers-jacky-liang.html",
+    "The Hill": "https://thehill.com/homenews/state-watch/6285933-nypd-expedites-subway-officers/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349592823657-e1797365444123.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26346058619517-e1797454853410.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "MacKenzie Scott donates $1 billion to Feeding America, her largest publicly disclosed gift",
-   "age": "15h",
+   "t": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
+   "age": "2h",
    "s": [
-    "Washington Post",
-    "AP"
+    "NPR",
+    "AP",
+    "Reuters"
    ],
    "u": {
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/15/mackenzie-scott-donates-record-1075-billion-feeding-america/",
-    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVk1KTXFXbGE4ZW5wb0hTcjV4Y1lrNk5uZ0puenpDLWJFZEdDTEw3cHZCbnc0NFc4ZXpITlZqakFuRU83RXpDX1pxcXRGbjhRUmUydlpObjNPeThzVVM0R0lnV0xLTEhYMTRZSEtRNkRwTFo1eHB0MUpfWHJNR0dzNGpoa3BpVWdvUGl1Nk1hOVl1ZjRpUXVjZFYyZHo0TFpDcGNCQg?oc=5"
+    "NPR": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk1qZi0xd3VWWHNPVktVOXBVdEdjSUNJc3FKVFF5a25YT1pXVG53ZzJpTGhVYUNHZC1PWjlGRnoxS3EtRDlmZHZ0cXRaMWs5RlZVU3ZaYk81NzhlVEREZEtPOFdqalVjY1RmczFEbzA4RlNJaUdBZThKRGVRUWtfTmpjaTVkeS1rZlFuaHFVc2cxc1o4eVdjZll3?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNenY2cl9DaE02VUNPT1RiaGhsYm5acGFfaGxlenFXOW8yZldQa3J2WVZHMlU2a3puUlhtZlR5MnNVZlJqaHV5OHkzRVVCUVpDV1FjNUp3NzluQmNmQVFpbndLN3A0eUFvREhfVHVnSDNvLWFSNEpsYVc1VnpuVUNGdGpYUGpSMzZPVkVvM0tvVll0TFJkYm9fZVhPSVBkVEw3RzY3OC1MQmJpem1SblhFVWZHdFo5dlU?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3444x2296+0+0/resize/3444x2296!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fd4%2F78%2F984e87254c9da9b771bf281124e9%2Fap26119672196154.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis",
+   "age": "12h",
+   "s": [
+    "Washington Post",
+    "AP",
+    "Mother Jones"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/immigration/2026/12/15/border-patrol-agent-charged-with-second-degree-murder-alex-pretti-shooting/",
+    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQi05SkFuN1l4NkJKSDZKY3RYWm1DWHFaRVJZOFhPRk9NMDhaZmF4VVdVWjQ0WXNzdEh6cTZUX3o5NFdpX3dfOFV6ZDhCVXNpcGxVcmJPX0pIOEwwdFhyWHNpMkNsQVBOeUthZDhobVgycnEwY3d0VERVTWNsOEFMTkNFOU9neVd0Qkd3T05zWVl1MXdHbEhHbE5vZw?oc=5",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/alex-pretti-murder-cbp-jesus-ochoa-charges/"
    }
   },
   {
-   "t": "2 planes clip tails on the ground at New York\u2019s JFK Airport, injuring 3",
-   "age": "15h",
+   "t": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "BBC"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+    "BBC": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "A Tennessee woman fired by the state over her Charlie Kirk posts reaches a $400,000 settlement",
+   "age": "1h",
+   "s": [
+    "Fox News",
+    "AP"
+   ],
+   "u": {
+    "Fox News": "https://www.foxnews.com/us/former-tennessee-government-employee-reaches-settlement-state-firing-charlie-kirk-posts",
+    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ29Mc1JULWZOSnF6V2xfNUNPLTNhYXl6N05zamdPaFFNUlUwdHIyN3FiUTFSQVJ5SG5NdlhVTEl2UHFCUXE4aGY3MWlVNjZ3UGh1RGpUdEdCQWxNNFVLNXY0RmZ0czVkdGRvZWlTaHQyazV1Y1p4dkkxVVZmZkt1Ny1sS1lMN2V2SW1mb203Y2luZ1JEUFNsRTR2TEdobktITE5DS2gza0hnMFk?oc=5"
+   },
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/pam-owens-charlie-kirk.jpg?ve=1&tl=1",
+   "imgBy": "Fox News"
+  },
+  {
+   "t": "EXCLUSIVE: Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
+   "age": "2h",
+   "s": [
+    "Reuters",
+    "The Hill"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTFXUjJ6Rk5iaE5mZURmWVdrNnZDMm14XzB1UDVwak11YUM2cXFpd1RiQ2tVMGNsay1VdThYSks0RU1xeWx2TVVGakxrQmhaQVFiNklfa1kyV1pXUWhVQmhmNVh0R1VoeVVUSDRSU3Nmb2I4aXg0WFA0c19KenVlMmZnOUtFN1g1VURBdFVudkV3cWdoeHFjVzZPLTdLdDVXMHBxaUxDQ1QwZjZK?oc=5",
+    "The Hill": "https://thehill.com/policy/technology/6285584-google-settled-ftc-ai-fine/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/02/699c96f4020048.14742453-e1797449195834.jpeg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Google says it will let schools turn off its AI features following a $1B settlement",
+   "age": "2h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+    "AP": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3487x2325+0+0/resize/3487x2325!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8c%2F49%2F533a096b42549d7900f87e89d8df%2Fap26350633032865.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "The New York attorney general is investigating Nvidia, a source tells AP",
+   "age": "3h",
    "s": [
     "AP",
     "Washington Post"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZGtmSExEZHIxVTZnMWhHR2t2R1NFdDlLdkdyUmtMWUlFdllmdThtV1JTMHdabnF5VFhsU29JOTNlbm5QS2ZQdU5CZEVwSXZlbERjckxTT09tMnNUd2lFNWJ6eDUxR1NCV01ZbzBSRGxBS2xidVVEUUplTWViU3lHUVJWZXpWODROelZsVDVSalNORnN4LXg0cFVTWQ?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/15/faa-probes-ground-collision-between-passenger-jets-new-york-airport/"
+    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVdIU2pQTnBKMTdvTFc2S2RGQVozUC1xV2tKd0VtYzE2TF9BV0RNRVB2WFFSNTZIUHR1VFNxZkxYVHM0LU95YjVjQURyMmtRc29mdEtzbndTRWtzU1Z0dV9vTVpvNFpySUVHY19TazlWVE51SzAzbDVYb2NDRElvWUdGRGhzREtjWDJWdHZsTlZOOEk?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/business/2026/12/16/new-yorks-attorney-general-opens-investigation-into-nvidia/"
    }
   },
   {
-   "t": "Supreme Court lets Louisiana, Texas mandate Ten Commandments in public schools",
-   "age": "1d",
+   "t": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
+   "age": "3h",
    "s": [
-    "Washington Post",
-    "Axios"
+    "The Guardian",
+    "AP"
    ],
    "u": {
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/",
-    "Axios": "https://www.axios.com/local/new-orleans/2026/12/14/supreme-court-ten-commandments-schools-texas-louisiana"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/16/venezuelan-driver-ice-officer-assault-texas",
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1MyUXU5RzM5ekl6aEoyc0ZiTE41NThjWEVaZWpNMGlheEJxd1g1ZVN1NjdncW1KTVZhaTlpZGRRNWgyeENJYnBfdkI3UkJLTnVIXy1ZTTJEX2Q2b0hQUDJ5NFg5UmVDcm9QQmRjTlBzWnJvVlk2QW5WRDB3OE9aSWtWV2ZxaVNUNXRZeEFEbmgyZ1N0QVN3QzhpeWZ1ZS1FS0tj?oc=5"
    },
-   "img": "https://images.axios.com/FpvdgHEbNuWUkLEGYEii3JvGks8=/1366x768/smart/2020/07/10/170929-1594400969035.jpg",
-   "imgBy": "Axios"
+   "img": "https://i.guim.co.uk/img/media/0d947182d1cb5fa75cd26114a209e4a57cfbabc1/1032_684_4146_3316/master/4146.jpg?width=140&quality=85&auto=format&fit=max&s=3ed3e695cf456eb99e2c5ddbbdd927ed",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya",
+   "age": "3h",
+   "s": [
+    "AP",
+    "Breitbart"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5",
+    "Breitbart": "https://www.breitbart.com/health/2026/12/16/5-people-dead-23-hospitalized-in-kenya-after-consuming-anthrax-infected-hippo-meat/"
+   }
+  },
+  {
+   "t": "Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case",
+   "age": "6h",
+   "s": [
+    "Washington Post",
+    "Daily Wire"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/",
+    "Daily Wire": "https://www.dailywire.com/news/supreme-court-gives-new-life-to-trumps-bid-to-overturn-83m-e-jean-carroll-judgment"
+   },
+   "img": "https://dw-wp-production.imgix.net/2026/12/DW-illustration-.jpg",
+   "imgBy": "Daily Wire"
   }
  ]
 }
