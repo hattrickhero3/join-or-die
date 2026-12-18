@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 17, 12:41 UTC",
+ "updated": "Updated Dec 18, 00:44 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,172 +114,230 @@
  },
  "stories": [
   {
-   "t": "Trump vetoes Epstein bill requiring release of more files",
+   "t": "New Epstein files bill becomes law after US Congress overrides Trump veto",
    "age": "1h",
    "s": [
-    "New York Post",
+    "BBC",
+    "The Hill",
+    "New York Times",
+    "AP",
     "Axios",
-    "Reuters",
-    "Fox News",
+    "NPR",
+    "Mother Jones",
     "The Guardian",
+    "Daily Wire"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
+    "The Hill": "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/",
+    "New York Times": "https://www.nytimes.com/2026/12/17/us/politics/epstein-trump-veto-congress-override.html",
+    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONHowcEdEVG9hWWF2NHRxcEdzTGlhXzl4Zi1aMXF4bkJHWGp3OGI4Z3l2LWdaaWpaNDdhUXNaU2RjVFJTem5pWXJWVVVMRVVxaExDWEtfY2szQWtua1NMWlhjeUNlS0JwUWJUMmlobXpXZU4taGR4SkJLNHI2M0VWY2R6dGtJS3otVzhVamhTWDVmLVpzVTlkWjlLekpMVkxjQ2ZoUQ?oc=5",
+    "Axios": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
+    "NPR": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/",
+    "The Guardian": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
+    "Daily Wire": "https://www.dailywire.com/news/congress-kills-trumps-epstein-veto-but-doj-has-a-play-left"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "AP",
+    "Daily Wire"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/17/nyregion/jacky-liang-15-year-old-released-subway-attack.html",
+    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
+    "Daily Wire": "https://www.dailywire.com/news/brooklyn-judge-releases-15-year-old-charged-in-jacky-liang-murder"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-subway-hearing-01-tpwl/17met-subway-hearing-01-tpwl-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+   "age": "1h",
+   "s": [
+    "AP",
+    "New York Times",
     "The Hill"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/17/us-news/read-trumps-full-message-vetoing-bill-to-release-more-epstein-files/",
-    "Axios": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto",
-    "Reuters": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNGJ5NzVXNXB3bmw5RTA1a1pyUGRMODBtTWFValJnSGgwQlByM1p0bkJVWDVWd0VpWnJ6U2FZQ2phU3A4TTlzUXZjX0VOcXZMcHdPc2FrSUx4eTk5VGlhQXZDQV9ZTWdYTW5tbGZxTlFKWm45SWFfaUZRQkFEd1ZDLXBhY1BSV1MyWHBmY1dVLUF3Y1R4WVRNSzllT1I3NlB5UDRacjhHREc0UQ?oc=5",
-    "Fox News": "https://www.foxnews.com/politics/trump-vetoes-epstein-files-bill-calls-legislation-unconstitutional",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/16/epstein-files-transparency-act-ii-deadline-trump-veto",
-    "The Hill": "https://thehill.com/homenews/administration/6285690-trump-vetoes-epstein-files-act/"
+    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmM0cDAxNTM5aEZ4Sl9lN2gyVi1aRnFWV0ZJSWlqcUM4eFp1OXlzYnRiUjJsVUd3NWR0RzlBVDVGLU9CWUhvbGUtdExhZE1LSi1xSVhETEVwbjJ4TTBQVVdodFV2ZTZyelZsTm1pLXRhZEVyZVpGcnJmVDhtdEZlbHhzOTN5SFoybkl0NFhoVVM?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html",
+    "The Hill": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/05/epstein_files_senate_dems_022626gn05_w.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341811017692-e1797374499309.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Takeaways From Lutnick\u2019s Senate Testimony on Nvidia and Megaspeed",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "New York Times"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
+    "New York Times": "https://www.nytimes.com/2026/12/17/technology/howard-lutnick-megaspeed-nvidia-testimony-takeaways.html"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/17lutnick-live-takeaways-phfc/17lutnick-live-takeaways-phfc-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Epstein files showdown: Trump\u2019s attempt to block release overruled \u2013 The Latest",
+   "age": "1h",
+   "s": [
+    "Washington Examiner",
+    "The Guardian"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4838679/can-trump-block-release-more-epstein-files-veto-override/",
+    "The Guardian": "https://www.theguardian.com/news/video/2026/dec/17/epstein-files-showdown-why-did-trump-try-to-stop-the-release-the-latest"
+   },
+   "img": "https://i.guim.co.uk/img/media/b9b8039600f6a03b057c969340b192043c8db15b/0_177_3600_2879/master/3600.jpg?width=140&quality=85&auto=format&fit=max&s=ecd9fbe900fde6e9a1c98fd942a17998",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "New York City approves safety bill regulating Amazon package deliveries",
+   "age": "2h",
+   "s": [
+    "Reuters",
+    "New York Times"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjA1ZE8xVjNOR252czJueE91Sk42WWdsVzlHNWQteGdQaXdHNXAyaC1jWmpfd2ZpOUNfRzNyRFducmY1MTlwTjlHVDZ3SXRkd1VrUng4LXIyb2VxeGs0bU9hai1DeGNZNk5hMGJzNXFvMnBvXzQxNURwb01rMVVEdmxHeFplYmhxNXh1UkRWN3lNNDhyYnZPR0l2ZmFSdlRxdHJhNTdFQ29zcHNFLXJHTW9CR296czlVV0pZUGt5UUZhQQ?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/17/nyregion/amazon-delivery-mamdani-nyc-regulations.html"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/17met-amazon-kpcm/17met-amazon-kpcm-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "House ethics panel refers Rep. Andy Ogles for possible prosecution",
+   "age": "2h",
+   "s": [
+    "Washington Examiner",
+    "AP"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/house/4838733/ethics-panel-refers-andy-ogles-to-justice-department-over-possible-campaign-finance-violations/",
+    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5"
+   },
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/08/AP24215177709494.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "EU fines TikTok $2B over \u2018addictive design\u2019",
+   "age": "2h",
+   "s": [
+    "NPR",
+    "The Hill"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
+    "The Hill": "https://thehill.com/policy/technology/6288573-eu-fines-tiktok-billions-addictive/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a63589d0961d4.94883623-e1797533022215.jpeg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "US in early talks to send oil to China for refining, energy secretary says",
+   "age": "3h",
+   "s": [
+    "Reuters",
+    "The Hill"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
+    "The Hill": "https://thehill.com/policy/energy-environment/6289103-trump-energy-secretary-china-oil-trade/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26349783904942-e1797542136828.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Learjet 60 hit turbulence, dove 50,000 feet per minute in fatal crash: NTSB",
+   "age": "3h",
+   "s": [
+    "The Hill",
+    "Washington Post"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/transportation/6289177-learnerjet-crash-florida-nitsb/",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/17/learjet-plummeted-50000-feet-per-minute-before-florida-crash-ntsb-says/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26308560809999.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "What Is the House of Lords and What Does It Do?",
+   "age": "3h",
+   "s": [
+    "New York Times",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/17/world/europe/what-is-house-lords-uk-burnham.html",
+    "Wall Street Journal": "https://www.wsj.com/world/uk/what-is-the-house-of-lords-and-what-does-it-do-1c680f4c?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-81237249",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Lutnick tussles with senators in fiery hearing: 5 takeaways",
+   "age": "3h",
+   "s": [
+    "The Hill",
+    "Daily Wire"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/",
+    "Daily Wire": "https://www.dailywire.com/news/watch-live-lutnick-in-the-hot-seat-over-a-key-call-in-the-nvidia-scandal"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/lutnickhoward_121726gn22_w.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Venezuelan man shot by ICE officer pleads guilty to assault in Texas",
+   "age": "4h",
+   "s": [
+    "The Hill",
+    "AP"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/regulation/court-battles/6288683-venezuelan-man-pleads-guilty-ice/",
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1MyUXU5RzM5ekl6aEoyc0ZiTE41NThjWEVaZWpNMGlheEJxd1g1ZVN1NjdncW1KTVZhaTlpZGRRNWgyeENJYnBfdkI3UkJLTnVIXy1ZTTJEX2Q2b0hQUDJ5NFg5UmVDcm9QQmRjTlBzWnJvVlk2QW5WRDB3OE9aSWtWV2ZxaVNUNXRZeEFEbmgyZ1N0QVN3QzhpeWZ1ZS1FS0tj?oc=5"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/ShockGloves_Beitsch_Getty_BlakeFagan.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
    "t": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-   "age": "1h",
+   "age": "10h",
    "s": [
     "AP",
-    "NPR",
-    "New York Post"
+    "NPR"
    ],
    "u": {
     "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlFpNzlZTDVJQk5OSlV1VTYzckxXQnhrdmdZV2VUV1RGb2RSRURtcWtuTHlnZTNZVWYta1htLWNkdHU1UVl1U2d5eGY3dFA3QTNIWVhOTW5RblhzeVBNdUU5UzJxaXZiQjlHMGEzSXJjaUF3YndpYmJ3X2gyOEd3ZEJhUmJnVFcwU0g0TDRmNUZ4VHFLNUZDT3VrRUllZFdxcGRNVjVZYmVkVmtMQklQbw?oc=5",
-    "NPR": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-    "New York Post": "https://nypost.com/2026/12/17/world-news/philippine-vp-sara-duterte-guilty-of-having-unexplained-wealth-after-impeachment-trial/"
+    "NPR": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
    },
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7716x5144+0+0/resize/7716x5144!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6c%2F8a%2F253293e14c5eb74f2061084ab2a7%2Fap26350344681522.jpg",
    "imgBy": "NPR"
   },
   {
    "t": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
-   "age": "2h",
+   "age": "14h",
    "s": [
     "AP",
-    "Washington Post",
-    "The Hill"
+    "Washington Post"
    ],
    "u": {
     "AP": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/business/2026/12/16/stolen-nvidia-chips-worth-200m-recovered-southern-california-bust/",
-    "The Hill": "https://thehill.com/policy/technology/6285971-california-recovers-stolen-nvidia-chips/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/04/nvidia_chips_AI_03182026_GettyImages-2266693814-1.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Supreme Court will hear appeal of $83 million verdict won by writer E. Jean Carroll against Trump",
-   "age": "18h",
-   "s": [
-    "Washington Post",
-    "AP",
-    "Daily Wire"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/16/supreme-court-hear-trumps-bid-toss-83m-judgment-e-jean-carroll-case/",
-    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSk1qZi0xd3VWWHNPVktVOXBVdEdjSUNJc3FKVFF5a25YT1pXVG53ZzJpTGhVYUNHZC1PWjlGRnoxS3EtRDlmZHZ0cXRaMWs5RlZVU3ZaYk81NzhlVEREZEtPOFdqalVjY1RmczFEbzA4RlNJaUdBZThKRGVRUWtfTmpjaTVkeS1rZlFuaHFVc2cxc1o4eVdjZll3?oc=5",
-    "Daily Wire": "https://www.dailywire.com/news/supreme-court-gives-new-life-to-trumps-bid-to-overturn-83m-e-jean-carroll-judgment"
-   },
-   "img": "https://dw-wp-production.imgix.net/2026/12/DW-illustration-.jpg",
-   "imgBy": "Daily Wire"
-  },
-  {
-   "t": "TikTok fined \u20ac1.91 billion by EU over harmful addictive designs",
-   "age": "1h",
-   "s": [
-    "New York Times",
-    "Reuters"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZG5iS0ZlVGkzLUtxRHdFS1MxRl9MVG1MTFZob2JrM0xNUnl4QW9ESXpNRDZCUjF6a183REp0MkVFNHBXZFd0WmdodWVEQ2ljTEVicXh6dWlkdXpnWVdHRFRPbzZjT2tGUHdUWGhwc0htck5OUm5LdlhTUmtDOFR0Qi04QWRPdkMwaXpGRnprVGs3N3R6ZTNlR2xUX2FQMTQzN1h6THlB?oc=5"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/17/multimedia/17biz-eu-tiktok-01-lkhw/17biz-eu-tiktok-01-lkhw-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Ex-Marine accused of training Chinese pilots extradited to US from Australia",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "Reuters"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/17/us-news/ex-marine-daniel-duggan-extradited-to-us-from-australia-for-training-chinese-pilots/",
-    "Reuters": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQzNITC15OV9haEVyNDgxWkNodGo2VG1aRFpEWlhia1JOLUJPbTV2Mi1JY0ktVDRXWFR5dHNVTjN0OEY3MGoyMXpfSkJfUGtEQnVfZXViOGFCdlZuZDhEbEZlSHlWXzQ1NUs2NVFlNEpraXVNTFVFelNPOGNtN2RqdDJKdDFQZXB1WHp2YnBlRTY4Q25CemhlVk14cFBwTmJRRC1pZE9JNnVTWTBkcFIxTWVnR2ZTdlI4OFJraQ?oc=5"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152450793.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "SpaceX says Musk can gift shares to children after lock-up waiver",
-   "age": "2h",
-   "s": [
-    "New York Post",
-    "Reuters"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/17/business/spacex-says-musk-can-gift-shares-to-children-after-lock-up-waiver/",
-    "Reuters": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152438025.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "National Park Service announces visitors can now carry firearms in public federal buildings",
-   "age": "6h",
-   "s": [
-    "Fox News",
-    "The Guardian"
-   ],
-   "u": {
-    "Fox News": "https://www.foxnews.com/us/visitors-carry-firearms-public-areas-national-park-service-buildings",
-    "The Guardian": "https://www.theguardian.com/environment/2026/dec/16/national-park-service-visitors-firearms"
-   },
-   "img": "https://i.guim.co.uk/img/media/655f4c4d239190eecaae2e331f12f6281161040d/600_0_3000_2400/master/3000.jpg?width=140&quality=85&auto=format&fit=max&s=3108bc6746c3e9d61c013ceb354a1fdb",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Trump vetoes Epstein files bill, rejecting calls for transparency and daring Congress to override",
-   "age": "6h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdTltZ1llUHI3ZkdyQk4tMUpKSWRoWlZYaDNPQ1lXaGFmM21mdEFrcFBqb2NZNTlsTV9oaFpJUkNKZTJyWEpxUkNzZTJVMUgwdzJiSjU2SXF1em1mUDFwYW11aGt1cWNHWHN3VVg2YjVhVTBjZ2dOS25icThaS2RGVWpJNWNlY1NKVkhSY0p6cTdCeFd6RVBkeEJ6aDhGcGM?oc=5",
-    "NPR": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5211x3474+0+0/resize/5211x3474!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F75%2F8f%2F0c17239842798f45465eacae440e%2Fgettyimages-2307871555.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "House approves short-term extension of divisive national security surveillance measure",
-   "age": "8h",
-   "s": [
-    "AP",
-    "The Guardian"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSFlqYTY4OTl1YmVJZkV3VGVHaEprWE1TNXVCUnFCOXd0YmlmOTRPZl91bGtldEZCV2YxZXNXQWRGeFk1QTVHSkZ1bll3bFdGSXEwU0Zjd3Izd0FxeWVPenZVNEFHVGEycUJYQVR4Tk0zX3BUZS1nY2hCaTVDZ0RLQ1RmcG16N2J3bTJzUXhTQQ?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/17/us-house-reauthorizes-fisa"
-   },
-   "img": "https://i.guim.co.uk/img/media/6f36d157dc60215ffbcf7e23c3896cdcdf1cb650/80_0_4278_3423/master/4278.jpg?width=140&quality=85&auto=format&fit=max&s=73a0a7f06e3173f19813ed293c45d51d",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Woman fired over Charlie Kirk posts reaches $400K settlement",
-   "age": "13h",
-   "s": [
-    "The Hill",
-    "AP"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/regulation/court-battles/6286306-tennessee-settlement-pam-owens-charlie-kirk-criticism/",
-    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZ29Mc1JULWZOSnF6V2xfNUNPLTNhYXl6N05zamdPaFFNUlUwdHIyN3FiUTFSQVJ5SG5NdlhVTEl2UHFCUXE4aGY3MWlVNjZ3UGh1RGpUdEdCQWxNNFVLNXY0RmZ0czVkdGRvZWlTaHQyazV1Y1p4dkkxVVZmZkt1Ny1sS1lMN2V2SW1mb203Y2luZ1JEUFNsRTR2TEdobktITE5DS2gza0hnMFk?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2025/10/Kirk_Schonfeld_AP_JeffreyPhelps.jpg?w=900",
-   "imgBy": "The Hill"
+    "Washington Post": "https://www.washingtonpost.com/business/2026/12/16/stolen-nvidia-chips-worth-200m-recovered-southern-california-bust/"
+   }
   }
  ]
 }
