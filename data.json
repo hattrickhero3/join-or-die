@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 18, 12:42 UTC",
+ "updated": "Updated Dec 19, 00:44 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,122 +114,180 @@
  },
  "stories": [
   {
-   "t": "Congress overrides Trump's Epstein veto",
+   "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
    "age": "1h",
    "s": [
-    "NPR",
+    "BBC",
+    "Reuters",
     "Axios",
-    "Mother Jones",
-    "The Guardian"
+    "The Guardian",
+    "Washington Times"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-    "Axios": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress",
-    "Mother Jones": "https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/",
-    "The Guardian": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video"
+    "BBC": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
+    "Axios": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
+    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/luigi-mangione-sentenced-35-years-prison-killing-healthcare-executive/"
    },
-   "img": "https://images.axios.com/BPWW7Vyo2iQsnpFgxzI3Cv3HzXk=/0x0:7919x4454/1366x768/2026/12/17/1797534918711.jpeg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Trump says a meeting will be scheduled \u2018sometime next year\u2019 with North Korea\u2019s Kim Jong Un",
+   "age": "2h",
+   "s": [
+    "Washington Times",
+    "Washington Examiner",
+    "AP"
+   ],
+   "u": {
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/trump-plans-meet-north-koreas-kim-jong-un-coming-year/",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4840058/trump-to-meet-kim-jong-un-2027/",
+    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/10/29/North_Korea_Koreas_Tensions_64643_s1440x936.jpg?524c2266a1b97790c887f326e62f4990e35b09d9",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Why Trump said he vetoed the Epstein files bill",
+   "age": "3h",
+   "s": [
+    "The Guardian",
+    "Mother Jones",
+    "Axios"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii",
+    "Mother Jones": "https://www.motherjones.com/politics/2026/12/congress-overrides-trumps-veto-of-epstein-files-bill/",
+    "Axios": "https://www.axios.com/2026/12/17/trump-epstein-veto-statement"
+   },
+   "img": "https://images.axios.com/R3SVho543Klk7QUlChOeAX2OL8c=/0x337:5165x3242/1366x768/2026/12/17/1797506048256.jpeg",
    "imgBy": "Axios"
   },
   {
-   "t": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
+   "t": "Trump says lawmakers called him to apologize for overriding veto on Epstein bill",
    "age": "1h",
    "s": [
     "The Guardian",
-    "BBC",
     "The Hill"
    ],
    "u": {
     "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-    "BBC": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-    "The Hill": "https://thehill.com/regulation/court-battles/6289373-epstein-survivors-sue-doj-trump-veto/"
+    "The Hill": "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
-   "imgBy": "BBC"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350007947783-e1797631563266.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
+   "t": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
    "age": "1h",
    "s": [
-    "New York Post",
+    "Reuters",
     "AP"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/18/us-news/house-ethics-panel-refers-gop-rep-andy-ogles-for-possible-prosecution-over-campaign-finance-shenanigans/",
-    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPamtZdmcyRmFaVFloUVVIeExlcUpoQ0ZSQll4V3NsNnlHUDBzV1FGb0FuUzlaZDhwMXFrOHM4dUhlUl9fQUNObDVwaXpLNmRZa3dwZ1lmVkR4d29mMF9Kc2FJM2JiVGh3WndMc2s5aTd2amFfeDBoLVFlMXktWU1HUlNEZGZXdWxaSWhReE1uUjJEZFdOdE9JckloLUQ?oc=5"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcrop-42687888.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
+    "Reuters": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5"
+   }
   },
   {
-   "t": "What to Know About Luigi Mangione\u2019s Federal Sentencing",
+   "t": "Commerce Department adds dozens of foreign companies to blacklist",
    "age": "1h",
    "s": [
     "New York Times",
+    "Axios"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/18/business/economy/commerce-entity-list.html",
+    "Axios": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+   },
+   "img": "https://images.axios.com/AdOBMudQuPmS1C21K7VZD0mt_gM=/0x0:3877x2181/1366x768/2026/12/18/1797619067741.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "Hassan eyes investigation into Burgum over data centers on public lands",
+   "age": "1h",
+   "s": [
+    "The Hill",
+    "Axios"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/",
+    "Axios": "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/burgumdoug_12032026ap.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Judge forbids Trump administration from sending immigrants to Guant\u00e1namo Bay",
+   "age": "2h",
+   "s": [
+    "Washington Post",
     "The Guardian"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/article/luigi-mangione-sentencing-murder-case.html",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing"
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump"
    },
-   "img": "https://static01.nyt.com/images/2026/12/15/multimedia/15met-mangione-wwk-01-hpkq/15met-mangione-wwk-01-hpkq-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
+   "img": "https://i.guim.co.uk/img/media/edb4b1bc9fa84c7e06391a70e41d05644aef35e8/646_0_1354_1084/master/1354.jpg?width=140&quality=85&auto=format&fit=max&s=45523e13156d885e8a9b44546c47d48f",
+   "imgBy": "The Guardian"
   },
   {
-   "t": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "t": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami",
+   "age": "3h",
+   "s": [
+    "Washington Times",
+    "AP"
+   ],
+   "u": {
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/ncaa-asks-court-set-aside-order-letting-texas-techs-thomas/",
+    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0lQUTg1X0Q5OTNvRm5YeFF3eXU2MU02OFA0aEx0a0FZVl84RU5DdnViYTA1WW1aejJGM2Vwck0tcGxUQUtZa3BKcF9uN3pWSk1rQTFDS2NRcGJqQ19sUXlnVVlra1g3QUlxaFFZbEJScEFaeFRlUDEwaFBVZUFlcGNSSUNpMU1TV3ZQNTlxVzJvLWd5eHV1QV9KVHFXWm8?oc=5"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/17/TCU_Texas_Tech_Football_41697_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "State Department debunks Beijing summit statement saying Trump criticized Taiwan leader",
    "age": "4h",
    "s": [
-    "Fox News",
-    "BBC"
+    "Washington Times",
+    "Breitbart"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/us/elizabeth-holmes-seeks-overturn-fraud-conviction-claims-prosecutors-suppressed-millions-files",
-    "BBC": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/state-department-debunks-beijing-summit-statement-saying-trump/",
+    "Breitbart": "https://www.breitbart.com/national-security/2026/12/18/state-department-says-beijing-misquoted-trump-on-taiwan/"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg",
-   "imgBy": "BBC"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/16/APTOPIX_G2__Summit_78668_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+   "t": "Ethics panel refers Cory Mills to DOJ over mystery cash, finds \u2018significant misconduct\u2019",
+   "age": "8h",
+   "s": [
+    "The Hill",
+    "Axios"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/",
+    "Axios": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/millscory_042926gn02_w-e1787108399920.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Congress overrides Trump's Epstein veto",
    "age": "12h",
    "s": [
-    "AP",
-    "The Hill"
+    "NPR",
+    "Axios"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcmM0cDAxNTM5aEZ4Sl9lN2gyVi1aRnFWV0ZJSWlqcUM4eFp1OXlzYnRiUjJsVUd3NWR0RzlBVDVGLU9CWUhvbGUtdExhZE1LSi1xSVhETEVwbjJ4TTBQVVdodFV2ZTZyelZsTm1pLXRhZEVyZVpGcnJmVDhtdEZlbHhzOTN5SFoybkl0NFhoVVM?oc=5",
-    "The Hill": "https://thehill.com/regulation/court-battles/6289552-arkansas-supreme-court-chief-justice-suspended-bar-exam-scandal/"
+    "NPR": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+    "Axios": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26341811017692-e1797374499309.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Learjet 60 hit turbulence, dove 50,000 feet per minute in fatal crash: NTSB",
-   "age": "15h",
-   "s": [
-    "The Hill",
-    "Washington Post"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/transportation/6289177-learnerjet-crash-florida-nitsb/",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/17/learjet-plummeted-50000-feet-per-minute-before-florida-crash-ntsb-says/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26308560809999.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Lutnick tussles with senators in fiery hearing: 5 takeaways",
-   "age": "15h",
-   "s": [
-    "The Hill",
-    "Daily Wire"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/technology/6289067-lutnick-senate-chip-exports-hearing/",
-    "Daily Wire": "https://www.dailywire.com/news/watch-live-lutnick-in-the-hot-seat-over-a-key-call-in-the-nvidia-scandal"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/lutnickhoward_121726gn22_w.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://images.axios.com/BPWW7Vyo2iQsnpFgxzI3Cv3HzXk=/0x0:7919x4454/1366x768/2026/12/17/1797534918711.jpeg",
+   "imgBy": "Axios"
   }
  ]
 }
