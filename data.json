@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 19, 00:44 UTC",
+ "updated": "Updated Dec 19, 12:36 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,44 +114,58 @@
  },
  "stories": [
   {
-   "t": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "age": "1h",
+   "t": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
+   "age": "8h",
    "s": [
+    "AP",
     "BBC",
-    "Reuters",
-    "Axios",
-    "The Guardian",
-    "Washington Times"
+    "Breitbart",
+    "Axios"
    ],
    "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNV9lX3NQZFhmcF9RY1Exa1JTNGNManZvZ1FzTG9QYllNb09LZmFONDNTSnJNcEVTZ0pWY29sekFObF9oUHZtaU5FVTJmZkVKRXVFMlFsUFdIdXFmYVhCQnRCajM4eEkwS2pXNVRxMmF0cUJCb2doblNiQ01oUHJYLU1EbUpoQkU2ZXh1ZEZVN2ZkVVd0ZktPT1llX2xINXM3bm9WSENkalJzdw?oc=5",
     "BBC": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaWtlN1NXWjhtUVFUOUpmamFHSXV5LUpYZVB3RVQ3OFlaZl9JQW9FSnBoVTIwcC1MUVRLbGF3b2d6UDlhakE2bFVuanc0UDJmdjNWSUFTbWZGOTUtaElEYmh3YkNYWjlEb1JNdzVZaVlfMXE2VlpqRnRRaTRQMGNYYTdUZlZCTGctMm9uX0tDLXNlZG5OcjJZaFNaVjdvY1RJWkFlWWVWRFJyMGo4Q0ZN?oc=5",
-    "Axios": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing",
-    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/luigi-mangione-sentenced-35-years-prison-killing-healthcare-executive/"
+    "Breitbart": "https://www.breitbart.com/crime/2026/12/18/luigi-mangione-gets-35-years-5-months-for-unitedhealthcare-ceo-killing/",
+    "Axios": "https://www.axios.com/2026/12/18/luigi-mangione-sentenced-ceo-killing"
    },
    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/026f/live/b6169770-fb2d-11f1-8cff-032d5705a4e0.jpg",
    "imgBy": "BBC"
   },
   {
-   "t": "Trump says a meeting will be scheduled \u2018sometime next year\u2019 with North Korea\u2019s Kim Jong Un",
-   "age": "2h",
+   "t": "FAA officials push for AI to take some air traffic control duties, NYT reports",
+   "age": "4h",
    "s": [
-    "Washington Times",
-    "Washington Examiner",
+    "New York Post",
+    "Reuters",
+    "New York Times"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/19/us-news/faa-officials-push-for-ai-to-take-some-air-traffic-control-duties-report/",
+    "Reuters": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQ2o3MkZ4VWVqM3AwSm9qdUl5YUtjM3Y0WmxtbWhJU3dyWUJPU0Fkdm9Qb0pfNU9EVzdzbkNuT25zTHBoMExjMmZ6S19WUk0tblZncTBfODZnZy05NTNHRHQ4eV9kWDJZaUhBNzFvWVhlaU5YdU90ZmxwcHJfWElHckd5b0l2ZjhIQjdNMVY5R1hSa0xyMXlEbnpTeFYwb1ZYbzhLcFBrSnREdVVsc2JyUHV3RlAxQm1hQm1GMGdHWG9nTFc4OUJvQ1VRUmFMQQ?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/18/business/air-traffic-controllers-artificial-intelligence.html"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/18/multimedia/18dc-faa-ai-lgpq/18dc-faa-ai-lgpq-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+   "age": "10h",
+   "s": [
+    "Fox News",
+    "Reuters",
     "AP"
    ],
    "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/trump-plans-meet-north-koreas-kim-jong-un-coming-year/",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4840058/trump-to-meet-kim-jong-un-2027/",
-    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5"
+    "Fox News": "https://www.foxnews.com/us/us-soldier-convicted-wire-fraud-winning-400k-polymarket-bets-maduros-ouster",
+    "Reuters": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5"
    },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/10/29/North_Korea_Koreas_Tensions_64643_s1440x936.jpg?524c2266a1b97790c887f326e62f4990e35b09d9",
-   "imgBy": "Washington Times"
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/gannon-ken-van-dyke-federal-courthouse-fox-news.jpg?ve=1&tl=1",
+   "imgBy": "Fox News"
   },
   {
    "t": "Why Trump said he vetoed the Epstein files bill",
-   "age": "3h",
+   "age": "15h",
    "s": [
     "The Guardian",
     "Mother Jones",
@@ -166,8 +180,106 @@
    "imgBy": "Axios"
   },
   {
+   "t": "Arkansas Supreme Court chief justice challenges suspension amid bar exam scandal",
+   "age": "2h",
+   "s": [
+    "New York Post",
+    "AP"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/19/us-news/arkansas-supreme-court-chief-justice-karen-baker-appeals-suspension-after-bar-exam-scandal/",
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSUoyeTBySkJEY2ZDeHR3bENwUUhfOFdKU1EtVkJ2YlBZcWZ5UmVyekFaQTdzTFQ0RzRISFVRQ2VnTXV3VWhsQTZTcnBpTExsWXZKXzVFWGZvWklrQzNvUGx6S0ZvUXBYMzBBaExteEN6UmlJcWVoaC1TUjJrQXF5NFFaSExFd2twQm9RTWgwZllwRGxnd3UtUk0wQzc5SnhnMHRQVjhkbw?oc=5"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-v7i15poxf-1797672545019.jpg?quality%3D90%26strip%3Dall%261797654591",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Cambridge University chancellor steps back from duties over 'serious misconduct' allegations",
+   "age": "3h",
+   "s": [
+    "New York Post",
+    "Reuters"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/19/world-news/cambridge-university-chancellor-chris-smith-stepping-back-after-serious-misconduct-allegations/",
+    "Reuters": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeG1Sa0dkcWFLRS03YlVtQnozdE92dnJsbktBLUUtdkY5WV9kRUNzbFo2Um5adUlvZzNMekh5VlN2RUlndjJmU0VSVkZocFYydXdmZEViaEFJeHFTRkRWMVJqZVJnT3RlUjhXS2FWeThSeG9JdGhLVEJsQkd5XzZxM0ZDcUFOUG1jOTFKeXVoSmxwN0hUUWpVZ1dVRHM3eXVCd1NBdlVwak5NUFc4Q1dSb0dUSTdyUXV0ekF5RExTeUFZR213a2VlSFRsYUE?oc=5"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-bzfhesr9t-1797671954594.jpg?quality%3D90%26strip%3Dall%261797653967",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+   "age": "3h",
+   "s": [
+    "New York Post",
+    "Fox News"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/19/us-news/two-michigan-bay-county-deputies-shot-during-welfare-check-suspect-killed/",
+    "Fox News": "https://www.foxnews.com/us/michigan-deputies-shot-standoff-welfare-check-gunman-killed-hours-long-police-response"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-ouztvvhil-1797669026570.jpg?quality%3D90%26strip%3Dall%261797651072",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Man who sold gun to Old Dominion University ROTC terror shooter sentenced after prior crime scene sales",
+   "age": "4h",
+   "s": [
+    "New York Post",
+    "Fox News"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/19/us-news/virginia-man-kenya-mcchell-chapman-sentenced-for-selling-gun-used-in-odu-rotc-shooting/",
+    "Fox News": "https://www.foxnews.com/us/man-sold-gun-old-dominion-university-rotc-terror-shooter-sentenced-prior-crime-scene-sales"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-03cvsoqdi-1797668200356.jpg?quality%3D90%26strip%3Dall%261797650257",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Ohio woman accused in fatal shootings of 2 girls fired at 1 victim who was fleeing, prosecutor says",
+   "age": "4h",
+   "s": [
+    "New York Post",
+    "AP"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/19/us-news/ohio-woman-allesha-young-accused-of-killing-2-girls-outside-school-fired-at-1-victim-who-was-fleeing/",
+    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMVVSOEVMSVRQUlpIWFdmTWFncFpOa3AwT3dJZElOT1FXOHozSEZ2TG51UkFPWHdxS1gtOHdSLTJ1YkJJNVVBU3JwUnNWTHhGV0tlOGlObXBOYmcxQ21mZjBFUzZPZ1FQazlYS1Z0UU5Qelk2MHowajVsM1lEWDdZZlQyb0lJNmtZVFQ4V0pUX2hUNUxCWnhnZDdQc3lZVnJnTW9PVUVjaGpqazA?oc=5"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-e2pvul8br-1797666930102.jpg?quality%3D90%26strip%3Dall%261797649000",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup",
+   "age": "6h",
+   "s": [
+    "AP",
+    "The Guardian"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ0ZKYThWaVl4WEQyQWJWRDNjZmh5eEc1dkhmTWFiLUpTNXJmOWdOc2k5RW84cEFJTUgxaHJMLWRpZi1RY21BSWV1TlFsMUdjbVVYZ0lBSTF2NHVMQ0R6UUVUa3ZqbUVnTWJpZV9oMi1kZ01EMlV2QTlZX2k1WXBJUUlaZHB1TU9mLS01Y2kyMA?oc=5",
+    "The Guardian": "https://www.theguardian.com/football/2026/dec/18/mls-cup-vancovuer-whitecaps-new-england-revolution"
+   },
+   "img": "https://i.guim.co.uk/img/media/87a7022d4736d7c9b93dcd04812fcad923497bae/216_0_2272_1817/master/2272.jpg?width=140&quality=85&auto=format&fit=max&s=9d86e9602b882e89847f492316c81db4",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Court orders Trump administration to reinstate billions in green grants yanked from blue states",
+   "age": "7h",
+   "s": [
+    "New York Times",
+    "The Hill"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+    "The Hill": "https://thehill.com/policy/energy-environment/6291561-trump-green-grants-blue-states-energy-department/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26344524692759-e1796915731745.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
    "t": "Trump says lawmakers called him to apologize for overriding veto on Epstein bill",
-   "age": "1h",
+   "age": "9h",
    "s": [
     "The Guardian",
     "The Hill"
@@ -180,20 +292,36 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
-   "age": "1h",
+   "t": "15-year-old suspect in fatal beating of Jacky Liang released to mother\u2019s custody",
+   "age": "11h",
    "s": [
-    "Reuters",
-    "AP"
+    "Fox News",
+    "Washington Post"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5"
-   }
+    "Fox News": "https://www.foxnews.com/us/who-brooklyn-judge-who-released-15-year-old-suspect-jacky-liang-murder-case",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/17/jacky-liang-case-15-year-old-suspect-released-mothers-custody/"
+   },
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/judge-raymi-ramseur-usher-2.jpg?ve=1&tl=1",
+   "imgBy": "Fox News"
+  },
+  {
+   "t": "Hegseth pushes \u2018Bibles, babies, borders and bullets\u2019 in Turning Point USA speech",
+   "age": "11h",
+   "s": [
+    "The Guardian",
+    "The Hill"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech",
+    "The Hill": "https://thehill.com/policy/defense/6292235-pentagon-sec-religious-rhetoric-speech/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1aeb8b87e808.19399682.jpeg?w=900",
+   "imgBy": "The Hill"
   },
   {
    "t": "Commerce Department adds dozens of foreign companies to blacklist",
-   "age": "1h",
+   "age": "12h",
    "s": [
     "New York Times",
     "Axios"
@@ -206,8 +334,22 @@
    "imgBy": "Axios"
   },
   {
+   "t": "House Ethics Committee refers GOP Rep. Cory Mills for criminal probe over $450,000 in cash deposits",
+   "age": "12h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+    "AP": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc3ZGR1dDUHBVUkJERUdKWkdxOVRXVUhFdkhTV05PZE1jeHlyUVFsV2RMQmx5SUJOalNqTTlQbFBzTXE3THJDY3FIUGJIeUZ3MDhlUlZ0RUhhRWNvWVhmRWxmcFM1ODRTcVRoa2VRUHo0cm9zZTc4clpWeVpndUV6cklZZU91aHA3VWItSTdoSWRLOUUyYlpKeEpOYUpjUzEtMVZkeHowaUJVUldfZDNYZFM1X3M?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5572x3714+0+0/resize/5572x3714!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2Fc4%2F4759928d42b3b2fca6f40c33cc9e%2Fgettyimages-2272586695.jpg",
+   "imgBy": "NPR"
+  },
+  {
    "t": "Hassan eyes investigation into Burgum over data centers on public lands",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "The Hill",
     "Axios"
@@ -218,76 +360,6 @@
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/burgumdoug_12032026ap.jpg?w=900",
    "imgBy": "The Hill"
-  },
-  {
-   "t": "Judge forbids Trump administration from sending immigrants to Guant\u00e1namo Bay",
-   "age": "2h",
-   "s": [
-    "Washington Post",
-    "The Guardian"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/18/judge-forbids-trump-administration-sending-immigrants-guantnamo-bay/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/18/guantanamo-bay-migrants-judge-trump"
-   },
-   "img": "https://i.guim.co.uk/img/media/edb4b1bc9fa84c7e06391a70e41d05644aef35e8/646_0_1354_1084/master/1354.jpg?width=140&quality=85&auto=format&fit=max&s=45523e13156d885e8a9b44546c47d48f",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Texas Tech QB Thomas Castellanos gets court order allowing him to play in CFP game vs. Miami",
-   "age": "3h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/ncaa-asks-court-set-aside-order-letting-texas-techs-thomas/",
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd0lQUTg1X0Q5OTNvRm5YeFF3eXU2MU02OFA0aEx0a0FZVl84RU5DdnViYTA1WW1aejJGM2Vwck0tcGxUQUtZa3BKcF9uN3pWSk1rQTFDS2NRcGJqQ19sUXlnVVlra1g3QUlxaFFZbEJScEFaeFRlUDEwaFBVZUFlcGNSSUNpMU1TV3ZQNTlxVzJvLWd5eHV1QV9KVHFXWm8?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/17/TCU_Texas_Tech_Football_41697_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "State Department debunks Beijing summit statement saying Trump criticized Taiwan leader",
-   "age": "4h",
-   "s": [
-    "Washington Times",
-    "Breitbart"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/18/state-department-debunks-beijing-summit-statement-saying-trump/",
-    "Breitbart": "https://www.breitbart.com/national-security/2026/12/18/state-department-says-beijing-misquoted-trump-on-taiwan/"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/16/APTOPIX_G2__Summit_78668_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Ethics panel refers Cory Mills to DOJ over mystery cash, finds \u2018significant misconduct\u2019",
-   "age": "8h",
-   "s": [
-    "The Hill",
-    "Axios"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/house/6290800-house-ethics-cory-mills-justice-referral/",
-    "Axios": "https://www.axios.com/2026/12/18/cory-mills-house-ethics-doj-misconduct"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/millscory_042926gn02_w-e1787108399920.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Congress overrides Trump's Epstein veto",
-   "age": "12h",
-   "s": [
-    "NPR",
-    "Axios"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-    "Axios": "https://www.axios.com/2026/12/17/trump-veto-override-epstein-house-congress"
-   },
-   "img": "https://images.axios.com/BPWW7Vyo2iQsnpFgxzI3Cv3HzXk=/0x0:7919x4454/1366x768/2026/12/17/1797534918711.jpeg",
-   "imgBy": "Axios"
   }
  ]
 }
