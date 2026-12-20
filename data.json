@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 20, 00:37 UTC",
+ "updated": "Updated Dec 20, 12:39 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,54 +114,162 @@
  },
  "stories": [
   {
-   "t": "China cancels premiere, early screenings of \"Dune: Part Three\" over reported Dalai Lama link",
-   "age": "2h",
+   "t": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "age": "4h",
    "s": [
-    "Washington Examiner",
-    "New York Times",
+    "AP",
+    "NPR",
+    "New York Post",
+    "The Guardian",
     "Reuters",
-    "AP"
+    "The Hill"
    ],
    "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4840747/china-dune-part-three-screenings-halted-after-dalai-lama-comments/",
-    "New York Times": "https://www.nytimes.com/2026/12/19/movies/dune-part-three-china-canceled.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZTlsNmFVYXVQT0tGVUpuQkFQanNRZzVFS0gtSGZZQnNKMk9aaTlIRkdNdG9Id1dtby02ZVJYUm9SNXVGSm5Qb1c3RXlWenp6cEFXb01DTXZZaG8tZDhndXBRLU1hcUNlZDRRWnJPWGhhZmlaMWl0YXI2Z1hod081UHRfUjN1SU1zYlU2UTJPQjBEUXA1Wm5vUHhVYVFoaHZsd2xZcUlJc2s4Wm9mSGlZaGlVelY4cTY2UGxibVMta3ROOE42X0x0Z1QxandaSGFoT1BNbG93?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSFBwSHVxVExxM2NMSFhLUTlZMVhsYWwwSjl6OXIzRmlYOE5LZmhLdTlES3c1eTRaU09qbmdhRzQzaGhWcGNRX2ZRUWxxQkhTNnZqUkU2NFFmUVp1RkhhSmh4bUM4V1lQemkwVXFIbnY0X196Ujgzd3kxSVNKdFNKZi0wMC1ETi1RUklMNGpIcDJXdw?oc=5"
+    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSlFZanBLeDFOQWZrQVF5Z2xaN0U2dVBTU1hSU2lPVFdtMFRsdmttZUhqcDNadG5WN09HMlpiS2tpS1dCTGJDTEFXUDZaLXo1V2hmMjZaeWdDaFBFNjlHd2lmVUF1VzlraFpvZHl2STY4TkNHNEUtUm9hRGtPMGVQcVUzdkt3UEFtMTlfZkE5LU9ZLVRaSm5rNVgzY3pQYUxnREx3eWln?oc=5",
+    "NPR": "https://www.npr.org/2026/12/20/nx-s1-6086732/congress-approves-overhaul-college-sports",
+    "New York Post": "https://nypost.com/2026/12/20/us-news/us-senate-sends-college-sports-overhaul-to-trump/",
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+    "Reuters": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcnRwVGZpd0YxZ3dJNm5Td2RtSE5KV3VwR3ZoTmRUT05fRW1YZW92d1lFZUJEZUdOODhaanl3NmhaME1lXzZmNm13NnJDUmEzNkpRQjRGQXQxVW1veS1Ja3Jjc0hsbWRuNWpWb0NlSElYbVNRQXAxRFhtcXVMUU1VeE55QTVOWUJQYzlCT2pvMFJxMFg0?oc=5",
+    "The Hill": "https://thehill.com/homenews/senate/6291615-senate-passes-protect-college-sports-act/"
    },
-   "img": "https://static01.nyt.com/images/2026/12/19/multimedia/19cul-dune-china-lgbt/19cul-dune-china-lgbt-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/cruzted_091426gn02_w.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
-   "age": "1h",
+   "t": "Three people survive strike on drug boat in Pacific, US military says",
+   "age": "7h",
    "s": [
-    "New York Post",
-    "New York Times"
+    "Reuters",
+    "AP",
+    "The Hill",
+    "Washington Times",
+    "Wall Street Journal"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/19/world-news/russian-spies-behind-deadly-serbian-defense-facility-blast/",
-    "New York Times": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html"
+    "Reuters": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU2RYVU9QMU96TWN3OVB5eUVIMTdmT0FrNEpIS0pBZzMzMVdQWHN6QkVUeml6M3hfSmk0SGFoQVcyNVFncnczaEhkTE16dGczLW5TZ3k3ckJqR1R4YnctTjZvdGgwOVJPMzBTT0lGU201RnRZREE5TTRPUGpWWmt5dzRlM195S2pOY0x0UE5jX3BjRzB4ak95WmNyQzZxcGZrTHZxa2VaZHROelU?oc=5",
+    "The Hill": "https://thehill.com/policy/defense/6292825-southcom-drug-boat-strike-three-rescued/",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/19/3-people-survive-us-military-strike-accused-drug-smuggling-vessel/",
+    "Wall Street Journal": "https://www.wsj.com/world/americas/three-people-rescued-alive-after-u-s-strike-on-suspected-drug-boat-64eb59f2?mod=rss_worldnews"
    },
-   "img": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-serbia-explosions-topart-hmwv/19int-serbia-explosions-topart-hmwv-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/AP18082768443144-e1794958240493.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+   "t": "Thousands protest in Tel Aviv in largest demonstration since Prime Minister Eisenkot took office",
+   "age": "4h",
+   "s": [
+    "AP",
+    "NPR",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
+    "NPR": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/19/thousands-expected-israels-biggest-protest-yet-since-gadi-eisenkot/"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3017x2011+0+0/resize/3017x2011!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F6b%2F1d%2F72945155483a9fc009e6daac44a3%2Fap26353854561422.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Serbia seeks international help to investigate factory explosion",
+   "age": "10h",
+   "s": [
+    "BBC",
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "AP": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/19/serbia-seek-international-help-probe-blasts-explosives-factory/"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Jordan executes three men over deadly church shooting",
    "age": "1h",
    "s": [
-    "New York Post",
+    "BBC",
     "Reuters"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/19/us-news/ohio-supreme-court-upholds-state-ban-on-gender-affirming-care-for-minors/",
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEZmcERTeF9YTWd0VHVDLWRYdXNONlpBOVFnaUpnTThUYnNfWV9zUXhfWG5jZEhaUFgyN3pkcHkwZWdJVVJRN21EMUZMeGRPc1BxR0VQZU15eUd3MGpOdXBkOHdUbWc3TzRfYzVqQURYZGpWNjlVbGp0RDg1M0NodlFqc0l0Q1duQnRoTDl6RzlRaDlsM0R6Q21hZjViU1NSMFpMenhXLTBJN2tXQTJvYnhFLVk?oc=5"
+    "BBC": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5"
    },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152693734.jpg?quality%3D90%26strip%3Dall",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8316/live/0ba106a0-fc58-11f1-857b-116d6e26972c.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "PETA wants NORAD to give Rudolph the boot, replace Santa\u2019s reindeer with electric sleigh",
+   "age": "5h",
+   "s": [
+    "New York Post",
+    "Fox News"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/20/us-news/peta-wants-norad-to-give-rudolph-the-boot-replace-santas-reindeer-with-electric-sleigh/",
+    "Fox News": "https://www.foxnews.com/lifestyle/peta-wants-norad-give-rudolph-boot-replace-santas-reindeer-electric-sleigh"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-vr5cgyo8t-1797751472385.jpg?quality%3D90%26strip%3Dall%261797733481",
    "imgBy": "New York Post"
   },
   {
-   "t": "Supreme Court ups ante in battle with DOJ over Dobbs leak: NYT",
-   "age": "2h",
+   "t": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+   "age": "5h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5"
+   }
+  },
+  {
+   "t": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
+   "age": "8h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNLUNKdElEQjY3djFic25tOWhrblB1cVlGMFpYbDhFYmlyR043SXN0ZTN6VXdKUTcwelpDSnI0TGpHWlFYVGlObEhzTW5EUFVXc211WWxzX1NzdjRyWEpjLUJpVEpDSDVVTVA0ZW4tRUJyZk42cWJuRHJRWVFfM200OUIxZTJYRklESE1aTUNUZzQ4WUwtZmNTeHJ0cEpzd3pGb1hDekI5VnlIV0NZdGtoU1lidmJBdw?oc=5"
+   }
+  },
+  {
+   "t": "Bucks fined $15M, lose 2 first-round picks and GM Horst is suspended for salary cap circumvention",
+   "age": "9h",
+   "s": [
+    "AP",
+    "The Guardian"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanBaUDVXZy0zbUgwZDRuTWxla2NpOHphUFZLcDNtMEVicngzeUxnRk9ZTWFUVkx1Qm44MHExS3NHSlYtX011X1FwNzF5NG43cDE1aVFPTHNQSFMzdXdUd3R4WmFsMVNLbThjV1FwVzA0MXFzci1jMXZqcHVNSkIyWA?oc=5",
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/19/milwaukee-bucks-nba-salary-cap-violation-gary-trent-jr-klutch"
+   },
+   "img": "https://i.guim.co.uk/img/media/7973a0ef58d6a1c71e5529830f5215039c61b9bb/487_0_4846_3879/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=104be8b194f7e61621da5a72d13b3dc3",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Ohio Supreme Court upholds state ban on hormone therapy and puberty blockers for trans youth",
+   "age": "11h",
+   "s": [
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUVl4a05SbGFFUWszcUktelNzTldoX1loVmRIS2JXR3ZOWGM1TzctaG43a2NjbXlIeHRuVFd1YVMtS05nQmZpdGJndHJ5aE1ObzNvSEFIQUZPZUJUU29teVAydW02QkVFdVJfZHphVnhzNnlmTTcwRnIxZkVxcHFtcFJHRkFaOVhsVmhmR01KSG1ZcmlyT1NkT0NCT1lkSEE?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/19/ohio-supreme-court-upholds-ban-hormone-therapy-puberty-blockers-trans/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Transgender_Health_Ohio_17561_s1440x1023.jpg?e85cf10091cb93fc6532236bf37880b5a0708445",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Supreme Court ups ante in battle with DOJ over Dobbs leak: Report",
+   "age": "14h",
    "s": [
     "The Hill",
     "Daily Wire"
@@ -174,50 +282,50 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "A\u2019ja Wilson and Bam Adebayo announce they are expecting their first child together",
-   "age": "3h",
+   "t": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+   "age": "16h",
    "s": [
-    "The Guardian",
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQnd3RkpKSlBqNTBNNlVORFBhODFqZWc2QkdpSlpFbnZMdW55RHlrVkphYnBwUTVsTk1GRHNZSHZtRkVlMTA3RUJMUm1CVnJDMDJSaUx5WlF2OUtIeDhyckZ2Wm9pUm4zN3o4UzRPTVJoYmJNd203SWZPdVktQTZzTTA3VWVmWl92b2lFQm1QbWdsbEFVRllTNV9B?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/19/massive-storm-threatens-travel-ahead-christmas-holiday-across-eastern/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Indiana_Weather_32893_s1440x810.jpg?b902618a5575a8db94b5c0b671b87a203a26ff30",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Brazilian Supreme Court reduces sentences in pro-Bolsonaro 2023 riot convictions",
+   "age": "16h",
+   "s": [
+    "Washington Times",
     "AP"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/sport/2026/dec/19/aja-wilson-bam-adebayo-pregnancy-first-child-wnba-nba",
-    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSlBkYmcyRzFhR3p2MVVzdGJ2ejVsSXd1MS1qaWs5S25sNXgwS2RVbzEzZmZiaHp2Y0h6UmZJNGRwRFRaQnlqb3BOVGhLWDFBVGxJWUlHeWRKcjFPVFVHTXQzV3dSbGc1WmR4YzZUZHlhMzAtN0RqdzhtdERYTktwS3RiUlFNWm01blhjeUw2MWdkUTRUZF9PWVROSHg?oc=5"
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/19/brazilian-supreme-court-reduces-sentences-pro-bolsonaro-2023-riot/",
+    "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRVdlVGwwMGU3LVZ6REJsY1kyVUpiaGJCaEpwMHJVZFlXdWsxRUpaRzJzQVM2RUxSbFBhYlNhaEE4YmNVT1R2Y01zUG5FNGxsd3Nnb2VPUEs4Sm15X0NZYlhiTE5hM05yNlpUeXlQSnk2MkZBbDZXMlA0UlBKN05jQmlaaUhuS0ZCYTJZSVZJZzNXZTBEMk9rS2VrQkIzbkthMHpxelpGbTVrUUthZUZyNQ?oc=5"
    },
-   "img": "https://i.guim.co.uk/img/media/404fb639e7a528f8cf74510616a45c624f9a4fdd/447_0_4473_3579/master/4473.jpg?width=140&quality=85&auto=format&fit=max&s=29929f64f8ed797be6f1a90bfe23b588",
-   "imgBy": "The Guardian"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Brazil_Election_48498_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Rubio lays groundwork to deport Somali refugees from US",
-   "age": "3h",
+   "t": "The last Saturday before Christmas means it\u2019s time for millions of people to go shopping",
+   "age": "16h",
    "s": [
-    "NPR",
-    "Reuters"
+    "Washington Times",
+    "AP"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
-    "Reuters": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSU5ueXdvN3RETUZOb2tySUhrckE4RUIwUHVmUm5rNHZOdThPYmZxWnc1VUs4VWFacllRUEJxR1JjbTJFRm9qWmNRSWZibHAzME5QSUxLbzhfRzFDcXBfZ2w4N0pDVFJ5QVlIbFpiVlREQmUwanAybVR6ZHdUbmxJMWh5NHp1bXBQcWIwWkZieE5RNGRBTFJXNnRBV0RkaEExcmlrQ0NB?oc=5"
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/19/last-saturday-christmas-sees-millions-going-shopping/",
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHdiX2twMjRhOXhZeDdma2NpV0NjZ01VMkM4ZEhFRkhDWUMxMGo5ZXU4TkFPanJGU2ZQRENUN1EwbVRUSmZiM3k5RzJldllFNWQ1Y0V0UWV6bHFadElqNE9EQWRVeFB6bWtpMjZNNlpaQTQtTW5Qa3h3Y0pGN2kxU3BLOW1wc1Y3Ml9QZzQ1MTUtVnN1TE0yXw?oc=5"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3741x3174+1017+0/resize/3741x3174!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe8%2F3a%2Ff6435b0540d894ac4be1080fe5bf%2Fap26349831766153.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "MLB ends pride uniforms for all 30 teams",
-   "age": "6h",
-   "s": [
-    "Breitbart",
-    "Washington Examiner"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/sports/2026/12/19/mlb-bans-teams-from-wearing-pride-themed-uniforms-hats/",
-    "Washington Examiner": "https://www.washingtonexaminer.com/sports/4840667/mlb-ends-pride-uniforms-for-all-30-teams/"
-   },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP23165569510965-e1797703940410.jpg?w=1024",
-   "imgBy": "Washington Examiner"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/19/Black_Friday_Shopping_2627__s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
    "t": "FAA officials\u00a0advocate for AI to take over some air traffic control duties: Report",
-   "age": "7h",
+   "age": "19h",
    "s": [
     "Breitbart",
     "The Hill"
@@ -231,94 +339,28 @@
   },
   {
    "t": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander",
-   "age": "7h",
+   "age": "19h",
    "s": [
     "AP",
-    "BBC"
+    "Breitbart"
    ],
    "u": {
     "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0990/live/75b8f320-fbba-11f1-8aa7-cd9aa2e3332e.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-   "age": "7h",
-   "s": [
-    "AP",
-    "Reuters"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
-    "Reuters": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTEc5V3ZSNFNWRWNaNlp3a3hvZ1BmSEJqQnhBMVZkeFd5ekd4a2RsSDZiaXdfTEt1bnlTZE84SXJXRmlsS1d6aGp4ei15Ukswd3lKS2p5SW1wdFZvN3g1YlBjN0tLRnZNNnpHWkxScnFOMXNwYk5LT2d3ZzI2SkFSV185cFlVTDNOZWpreHFyUnpCVUdwUHB1Q1BKbzU3dURxZ0hidFpIdw?oc=5"
+    "Breitbart": "https://www.breitbart.com/europe/2026/12/19/ukraine-charges-suspect-in-kyiv-car-bomb-that-killed-military-commander/"
    }
   },
   {
-   "t": "Rubio determines Somali refugees without permanent residence can be deported",
-   "age": "8h",
-   "s": [
-    "The Guardian",
-    "AP"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNXZXb2FJY0RlM0FRUTQ4Ql9YN050Z21KeEI0ZDFQY215OXdvVnZPRkdMT3NUeUgyekQzRmdGN1RzTHdxaTI5aWdldmhwOTdjMkZGLVR4c0VSSHVkNEoxWmNUeEF0SXh1LVFwWjJjQlZTVlh6QjA2bjM5eWRSYU1wSzJDbmV5MUJQbF9NcEtCZ0hwelphakdGRlIwZlhaWDVMVVBWR09aNA?oc=5"
-   },
-   "img": "https://i.guim.co.uk/img/media/3909ab81ab8a444b8ba7a5ffe0a4ec308a0159e0/425_0_4514_3611/master/4514.jpg?width=140&quality=85&auto=format&fit=max&s=57d6fc609c2ace65b6f13bc581d53b42",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "MLB Commissioner Rob Manfred sends memo to clubs that special Pride Night uniforms no longer allowed",
-   "age": "9h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYUMtVjU1UkhaWlRFOERKRmtoUUhhTFU0dkl6dG9hUm9pZE9QalIzb29aWWR2eW80Y2xwV24yT2FrRFFGMFlickRSVjQ0MWJZeDVFcmZVUk9yNzh0em5xLURWTG5CUXUta3VEeHlnQUl4VjB1bTExMmZPYUFORHU5VktfQzVScEpaZm9LTA?oc=5",
-    "NPR": "https://www.npr.org/2026/12/19/g-s1-160537/mlb-commissioner-rob-manfred-sends-memo-to-clubs-that-special-pride-night-uniforms-no-longer-allowed"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4189x2793+0+0/resize/4189x2793!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fee%2F14%2Fed833b764e7ca5630d1c6f741df2%2Fap26353068022257.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Death toll in migrant shipwreck off Italy rises to 19, including 9 children",
-   "age": "10h",
+   "t": "US soldier who bet $400K on Maduro\u2019s capture found guilty of wire fraud",
+   "age": "19h",
    "s": [
     "Breitbart",
-    "AP"
+    "The Hill"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/19/death-toll-in-people-smuggler-shipwreck-off-italy-rises-to-19-including-nine-children/",
-    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObG9NMmVPN3llTkg2NWNGWVFmWkRRYnR0M2U1UHpkcHpSbkJnZGlBdldNNlNYRXR2ZkhQdllCS1pxb254NG9HMFZWdTNsM245UXdsd3Q2XzRxRVdqZmVoVWRWUWJXUlVWelNHU2pVdHJ0TktRQ0tQazhmUDVWRDRUMEZLOWZrMFByd3llTzVqblh5Q3FKYUM1UDlsUmtjTWZwYzF2bEJRbjY?oc=5"
-   }
-  },
-  {
-   "t": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
-   "age": "18h",
-   "s": [
-    "Reuters",
-    "AP"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZEh6N2FFY0V4UFl6QloyVEFEZGRreWgxYzRwaWxKd3JqS1VlS1dZV2dvV29uSEkycjZZYWkxWlNhTWE2ZnNBbVJJRm1Eb1Y5aDZ5dHdOc0d4ZkVWYmttcDNPMnF3bDNsbHY0emEzR1huSlQ5WUtBZDV0a1dGay1jRk51dmJWcGJQX0otZUFLRlRtTGlaaVV1U3E4TzZOTWs?oc=5"
-   }
-  },
-  {
-   "t": "Hassan eyes investigation into Burgum over data centers on public lands",
-   "age": "1d",
-   "s": [
-    "The Hill",
-    "Axios"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/energy-environment/6292156-hassan-interior-burgum-blm-data-centers-on-public-lands/",
-    "Axios": "https://www.axios.com/2026/12/18/hassan-burgum-interior-data-centers-ai"
+    "Breitbart": "https://www.breitbart.com/crime/2026/12/19/soldier-who-placed-polymarket-wagers-on-capture-of-nicolas-maduro-found-guilty-of-wire-fraud/",
+    "The Hill": "https://thehill.com/regulation/court-battles/6292398-soldier-guilty-maduro-bet/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/burgumdoug_12032026ap.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b188dc8d6b6a6.02829336-e1797643777787.jpeg?w=900",
    "imgBy": "The Hill"
   }
  ]
