@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 21, 12:49 UTC",
+ "updated": "Updated Dec 22, 00:45 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,80 +114,214 @@
  },
  "stories": [
   {
-   "t": "Frankie Valli, Four Seasons lead singer with soaring falsetto, dies at 92",
-   "age": "1h",
-   "s": [
-    "Reuters",
-    "AP",
-    "BBC",
-    "Washington Post",
-    "Fox News"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcFQzX0dZdWhMZFpWMWVKNlIzc3FYMWxzU2VpeGlrYVQxS2M4SzZ3RHFyZ2szZ2lMVmQwV29aTVU4d3QxcHh3Ujg3aXB3RTItaHo5eF9yX211QTJBVFpyNlpJcHZOODVsZHoyaEtsbkhMNWg3eE0zc0hXcWVCQW81NWlwamgzdnRzaF9ZMGNMUUh6eUcwOEtoNHQ5Y0FEUmdoYnI1XzhESnBySG81TzV6S2Zn?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
-    "Washington Post": "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/",
-    "Fox News": "https://www.foxnews.com/entertainment/frankie-valli-four-seasons-singer-who-inspired-jersey-boys-dies-92"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c84d/live/28ba2070-fd00-11f1-83aa-1be806eb3ef7.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Serbia's former PM Vucevic arrested in corruption investigation",
+   "t": "Why \u2018Dune\u2019 event cancellations highlight the Dalai Lama\u2019s significance in China",
    "age": "1h",
    "s": [
     "New York Post",
-    "Reuters"
+    "Wall Street Journal",
+    "AP"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/21/world-news/serbias-former-pm-milos-vucevic-arrested-in-corruption-investigation/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUFlzWGVYVU1IQWsxUXVFX2xNZ0FxTzRqM1pKNS1JMnE2NkdhRzRma3pnZ0pYSmUzYURGb0doNGViYlM2QnhFX2FSQWQ0a1JWVUZrSXdlRy1zbG5CZDcySHN4c2NsOXJ4RlpaUW1JRjVIbXFRbVNQczRUeExkOEExeTVkaXZMcENsZS05TVA3Q29MRWhmUE1mLUZRRml5aV9NbXpJ?oc=5"
+    "New York Post": "https://nypost.com/2026/12/21/world-news/why-dune-event-cancellations-highlight-the-dalai-lamas-significance-in-china/",
+    "Wall Street Journal": "https://www.wsj.com/opinion/china-dune-costumes-dalai-lama-timothee-chalamet-1c029cf4?mod=rss_worldnews",
+    "AP": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjVtdHp2YTQtYjBLWnloWVBBVU56MGcwaThmdXItdEtqclcweWhjYW5ma0RGRjMxQXVoMkRjbHZLOWhyUGxXNmdndU9JS0l0cEJvWjZyMnVTM2oycUtkaWFkRk5QamxiVkp0TXBsZlNtMVBQT3RIZXpBZ0NhUmttQlpQRktvY1I0VE8tR1BsR1dVcGsx?oc=5"
    },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F152829186.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
+   "img": "https://opinion-images.wsj.net/im-45789302",
+   "imgBy": "Wall Street Journal"
   },
   {
-   "t": "Massie suggests 2028 GOP nominee must condemn Iran war to win",
-   "age": "1h",
+   "t": "Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case",
+   "age": "3h",
    "s": [
-    "Fox News",
+    "The Guardian",
+    "Washington Post",
     "The Hill"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/politics/rep-thomas-massie-2028-gop-nominee-needs-oppose-iran-war-proxy-wars-win",
-    "The Hill": "https://thehill.com/homenews/campaign/6293606-thomas-massie-gop-nominee-condemn-iran-war/"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
+    "Washington Post": "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/",
+    "The Hill": "https://thehill.com/regulation/court-battles/6295280-david-hearn-trump-reflecting-pool-case-damages/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Photo_Split-42.png?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a728b4224cc91.79382773-e1797894734700.jpeg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Four men arrested in connection with shooting that killed Florida camper",
-   "age": "19h",
+   "t": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
+   "age": "4h",
    "s": [
-    "The Guardian",
+    "AP",
+    "Breitbart",
     "Washington Post"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/20/florida-shooting-teen-camping",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/"
+    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
+    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
+    "Washington Post": "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
+   }
+  },
+  {
+   "t": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "Daily Wire"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
+    "Daily Wire": "https://www.dailywire.com/news/lauren-boebert-resigns-from-congress"
    },
-   "img": "https://i.guim.co.uk/img/media/2489cdc60a8c762b8a22bb6aba57825948394383/0_0_841_672/master/841.jpg?width=140&quality=85&auto=format&fit=max&s=a1f35edf96d2cdf8217f78e8b9ae51e9",
+   "img": "https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=140&quality=85&auto=format&fit=max&s=c96d227e5a85efe1e3202f355251fac6",
    "imgBy": "The Guardian"
   },
   {
-   "t": "Trump submits report on election fraud",
-   "age": "20h",
+   "t": "Greenland leader says he feared Maduro-style capture by US",
+   "age": "1h",
    "s": [
-    "The Guardian",
+    "Washington Examiner",
     "The Hill"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/20/trump-report-election-fraud-interference",
-    "The Hill": "https://thehill.com/homenews/administration/6293261-trump-announces-voter-fraud-report/"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4842148/greenland-has-prepared-for-siege-like-leader-nicolas-maduro-capture-trump-minister-calls-it-absurd/",
+    "The Hill": "https://thehill.com/policy/international/6295363-greenland-prime-minister-jens-frederik-nielsen-trump-push-worry/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26350007947783-e1797631563266.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26028461923632-e1797882775704.jpg?w=900",
    "imgBy": "The Hill"
+  },
+  {
+   "t": "DOJ charges 12 Tren de Aragua members in nationwide crime ring",
+   "age": "1h",
+   "s": [
+    "Washington Examiner",
+    "Daily Wire"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4842004/doj-charges-12-tren-de-aragua-members-crime-ring/",
+    "Daily Wire": "https://www.dailywire.com/news/doj-charges-12-tren-de-aragua-members-for-horrifying-array-of-violent-crimes"
+   },
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/tda_members_hl.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "Trump admin proposes paying some married parents to stay home",
+   "age": "2h",
+   "s": [
+    "New York Times",
+    "The Hill"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/21/us/politics/trump-vance-child-care-stay-at-home-parents.html",
+    "The Hill": "https://thehill.com/homenews/administration/6295253-vance-push-stay-at-home-pay/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2022/05/childcare_prek_10252021_AP21299682517152.png?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
+   "age": "3h",
+   "s": [
+    "The Guardian",
+    "New York Times"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+    "New York Times": "https://www.nytimes.com/2026/12/21/business/elon-musk-spacex-trump-accounts.html"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21biz-spacex-donation-zjmc/21biz-spacex-donation-zjmc-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+   "age": "3h",
+   "s": [
+    "BBC",
+    "Reuters"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSXNQeEFJdno2aTVpSU52QURjNnBwTXpCLUU3aFVwNnpDLWN6QU5XTG9DR205S08wLUEyZERHWDF1MmRKc2JIV2tscHJLaU9qb0RnRi05OWVRZGFnY0FKeEVlSGtOd3RxOVVnbDlSRVY5ZFNHRDd4RXVaUjZfRlRRaWRLWV9iZmlQQS13d3VSVUhIQ0tsZS1mRmFNeEw1MTluYmVWUjBhelRZUmMwNTdDa3dzMi1xQWc4Z1VhZQ?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f276/live/3043f730-fd69-11f1-83aa-1be806eb3ef7.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
+   "age": "4h",
+   "s": [
+    "Washington Post",
+    "AP"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
+    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZG1hdXlscWgyS0xFZnpWUkFlRzZlVjNmZTZaV3p0aVBtZDVnZHVzR0dsRVJOVHZSU2piaEhVbElLZk02V1pYajV3azBrTzY1OVV5Q1VIT1BmT0VXV05NS2FjY1VrUmc0QUd5SzVNNGMxYzVIc012N00wNVYyanl2dVd1WXhSQzk2aU9fcHhzc3dBdnRCYlJ4dmhCR1N1cmRVQXdweUpBVUJ1LXE5RVBF?oc=5"
+   }
+  },
+  {
+   "t": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
+   "age": "4h",
+   "s": [
+    "AP",
+    "Washington Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/21/new-york-doctor-fired-after-patients-allegedly-prescribed-drugs-without-consent/"
+   }
+  },
+  {
+   "t": "Who is John McEntee, former Trump aide generating 2028 buzz?",
+   "age": "5h",
+   "s": [
+    "Axios",
+    "The Hill"
+   ],
+   "u": {
+    "Axios": "https://www.axios.com/2026/12/21/trump-mcentee-2028-buzz",
+    "The Hill": "https://thehill.com/homenews/campaign/6294226-john-mcentee-tpusa-2028-white-house/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26353039348332-e1797711519629.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "New York governor Kathy Hochul endorses AOC in US Senate race",
+   "age": "7h",
+   "s": [
+    "Breitbart",
+    "The Guardian"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/21/new-york-gov-kathy-hochul-proud-endorse-aoc-u-s-senate/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/21/aoc-senate-race-hochul"
+   },
+   "img": "https://i.guim.co.uk/img/media/63a5262e75126181f1fd7181be7d9c5e49a26a20/616_0_6155_4926/master/6155.jpg?width=140&quality=85&auto=format&fit=max&s=ff2a8c162c57bdfd35c46d356e09b277",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Trump adviser Alex Bruesewitz joins White House",
+   "age": "8h",
+   "s": [
+    "Breitbart",
+    "The Hill"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/21/longtime-trump-adviser-alex-bruesewitz-tapped-to-join-white-house/",
+    "The Hill": "https://thehill.com/homenews/administration/6294623-alex-bruesewitz-trump-white-house/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP23165565753786-e1794512767275.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Minnesota Gov.-elect Klobuchar names Democratic US Rep. Kelly Morrison to replace her in the Senate",
+   "age": "8h",
+   "s": [
+    "The Guardian",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/21/amy-klobuchar-senate-replacement",
+    "AP": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONDFZaWh5Ml9MOW0tekdERXVENVBjeG1rUllLWGlURlROUzBMN0dUdHdCUC10TjFpS0xwR3lsdlFldE5XUEV6djJvTVRDU3l1OG44UFhZcWZJSEw4WEM5RzBSbG5vMlhSQ2txVkg4MjNGTUpXNFlaTHB2b2V3Z2ZuM195VE9RQkRJZ0dYUWFR?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/3a9e1149ab526bfcae3bf12ebc637a484c8ba1a0/458_0_4585_3667/master/4585.jpg?width=140&quality=85&auto=format&fit=max&s=c3c89194745cf24a5a0fd154c5e90678",
+   "imgBy": "The Guardian"
   }
  ]
 }
