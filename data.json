@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 23, 00:46 UTC",
+ "updated": "Updated Dec 23, 12:47 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,17 +114,65 @@
  },
  "stories": [
   {
-   "t": "Trump appoints Jarrod Agen as White House communications director",
-   "age": "1h",
+   "t": "Trump says he and Israel's Eisenkot have \u2018no immediate plan\u2019 for new military action against Iran",
+   "age": "6h",
    "s": [
-    "New York Times",
+    "NPR",
+    "AP",
+    "Breitbart",
+    "The Guardian"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+    "Breitbart": "https://www.breitbart.com/podcast/2026/12/22/trump-no-immediate-plan-strike-iran-tehran-must-virtually-surrender/",
+    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
+   "age": "3h",
+   "s": [
+    "New York Post",
+    "Washington Post",
+    "AP"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/23/us-news/pulitzer-winning-novelist-william-kennedy-master-of-albany-tales-dead-at-98/",
+    "Washington Post": "https://www.washingtonpost.com/books/2026/12/22/william-kennedy-albany-bard-who-won-pulitzer-ironweed-dies-98/",
+    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVdrbU0xbHNMWTFWRDc1c2tfRmwwSmdVZS1vM3VXcGgzT25EbjFYYXo5ZHMyNWdxTFVYSXFkTGNuT2tpX1N2dlNnYTNPcFlnX3gxRHZod2lvS1pRZE1wbHBqclVQdG1pZDJvSWs2Qi0yc2JFbm9sTzZ4cEp5ZGlYNlowMzFyakpWU0FUTVpNSzZPWmxFdmd3RENOcllZN3VS?oc=5"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-wf8aqpefg-1798017826277.jpg?quality%3D90%26strip%3Dall%261797999837",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+   "age": "4h",
+   "s": [
     "Reuters",
+    "AP",
+    "New York Times"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "White House names new communications director in Jarrod Agen",
+   "age": "5h",
+   "s": [
+    "Fox News",
     "The Hill",
     "Axios"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
+    "Fox News": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
     "The Hill": "https://thehill.com/homenews/administration/6297879-trump-names-jarrod-agen-communications/",
     "Axios": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director"
    },
@@ -133,93 +181,105 @@
   },
   {
    "t": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
-   "age": "3h",
+   "age": "9h",
    "s": [
-    "AP",
     "New York Times",
+    "AP",
     "Washington Post"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
     "New York Times": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
     "Washington Post": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
    },
    "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
    "imgBy": "New York Times"
   },
   {
-   "t": "Former Kansas mayor, who isn't a US citizen and illegally voted, is pardoned by outgoing governor",
+   "t": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
    "age": "1h",
    "s": [
     "Fox News",
-    "AP"
+    "Breitbart"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
-    "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWpQYzAwVlhuMWcwZzhfazBEWjlZUE5ROEZMRVFILTJlcVNqYUJDMjZLYlhwMmItQ0xHUVVFVlE4TTFnMGxpdmszLVp4ekwza01rUmprMGhPQU9wQnVQb2ozZFhDMEw5WlpDR0JjM2FLaUpST2h1SjM3WV9qR2o1OEpSNkxJNGRKY2ZQaFVYUHBCQV9sSWlvVUlkRXZYaVpoY29tOFhYbk53UlFKejFnbA?oc=5"
+    "Fox News": "https://www.foxnews.com/us/hollywood-legend-clint-eastwood-more-top-headlines",
+    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/22/clint-eastwood-oscar-winning-hollywood-legend-dies-at-96/"
    },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/noncitizen-illegal-voting-conviction-dhs-001.jpeg?ve=1&tl=1",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/clint-eastwood-award.png?ve=1&tl=1",
    "imgBy": "Fox News"
   },
   {
-   "t": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
-   "age": "1h",
+   "t": "Oil prices fall after Trump says no immediate plan on Iran",
+   "age": "3h",
    "s": [
-    "AP",
-    "The Hill"
+    "Reuters",
+    "Axios"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-    "The Hill": "https://thehill.com/homenews/6297562-trump-eisenkot-to-discuss-gaza-iran/"
+    "Reuters": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+    "Axios": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/MemoTrumpEisenkot_Stanage_AP_IliaYefimovich.jpg?w=900",
+   "img": "https://images.axios.com/jqVp_8MgkBmiPhixOVSixikr_R8=/0x0:5760x3240/1366x768/2026/12/23/1797986420228.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
+   "age": "5h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNby1odC1aYVJPakNIdDQ4eGFUbjQwaXpEaHhNWERFREctdkNia3MtUGd3Sm5kN2dVSWtZUUNrS0lZMTM2cDJOanNUdTBmWlMxbG5wWlBLVU45SEhSX1ZPV0ctQ2E4NmxRUEtiVmgwVEdSODlUREhMX2JxVHI0QmNJT2dLQ3MxVExiV0lCbm1LXzBKMjViSWt1NjR1bmdQa29QQzFWRU1LSFVBTFN2bGh5Q2xjNGY2QURo?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkpRaGYtQ2J4QkJrMjBzVlV3aENfbzV5Q09VVHdkWF9SRmVvTWRNM0xEZWxacXk2OHFxN19KRWJmWlRwM3hPa2pJNjFnR2phMkMtX2MzV2VuRVMwaTBQVVZMMUFDSG1fdW4tYlVOcERJNkRsMmRfTnIxSHJTdGlTUGxBbWxGVHZkLUl4dkRPQklrbDZNWTZkYl8waUJ3dTQwekxPSU9NUVRib3gtcjlFanRR?oc=5"
+   }
+  },
+  {
+   "t": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+   "age": "11h",
+   "s": [
+    "The Guardian",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
+    "AP": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/92874edbbfb3a7da9b5220d921d3b48a8a5f7a0a/558_0_4096_3277/master/4096.jpg?width=140&quality=85&auto=format&fit=max&s=606d5b1b4bf81b3c035cf3cd28159580",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "SantaCon organizer pleads guilty to tax charge after he\u2019s accused of taking $1.4M",
+   "age": "11h",
+   "s": [
+    "The Hill",
+    "Washington Post"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/22/former-nyc-santacon-organizer-pleads-guilty-tax-fraud/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/04/69f11ce5a365d7.74633455-e1797985293345.jpeg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
-   "age": "1h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
-    "NPR": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
-   "imgBy": "NPR"
-  },
-  {
    "t": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot",
-   "age": "1h",
+   "age": "13h",
    "s": [
-    "The Guardian",
+    "Breitbart",
     "The Hill"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "Breitbart": "https://www.breitbart.com/middle-east/2026/12/22/watch-live-donald-trump-meets-with-new-israeli-prime-minister-gadi-eisenkot/",
     "The Hill": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Leading-Trump-Eisenkot_122126_AP_Jacquelyn-Martin-and-Ohad-Zwigenberg.png?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Newsom says he\u2019ll make decision on political future \u2018in next few months\u2019",
-   "age": "2h",
-   "s": [
-    "Washington Examiner",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/campaigns/presidential/4843056/gavin-newsom-2028-president-decision-take-beat-then-announce-next-few-months/",
-    "The Hill": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Newsom_Parnes_AP_HeatherDiehl.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
    "t": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
-   "age": "3h",
+   "age": "15h",
    "s": [
     "AP",
     "The Hill"
@@ -232,20 +292,8 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "2 SpaceX shares arrive in millions of Trump Accounts for children",
-   "age": "6h",
-   "s": [
-    "Breitbart",
-    "AP"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/22/elon-musk-delivers-spacex-shares-to-millions-of-trump-accounts/",
-    "AP": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4?oc=5"
-   }
-  },
-  {
    "t": "CDC releases a measles-response plan, but it\u2019s short on specifics",
-   "age": "6h",
+   "age": "18h",
    "s": [
     "NPR",
     "AP"
@@ -256,70 +304,6 @@
    },
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
    "imgBy": "NPR"
-  },
-  {
-   "t": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
-   "age": "7h",
-   "s": [
-    "AP",
-    "Reuters"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
-    "Reuters": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5"
-   }
-  },
-  {
-   "t": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
-   "age": "9h",
-   "s": [
-    "Washington Post",
-    "AP"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/",
-    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0?oc=5"
-   }
-  },
-  {
-   "t": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
-   "age": "10h",
-   "s": [
-    "The Guardian",
-    "AP"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
-    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ?oc=5"
-   },
-   "img": "https://i.guim.co.uk/img/media/8153d45380ba2e9572400d5e5e183b59644bb4e3/315_0_2431_1945/master/2431.jpg?width=140&quality=85&auto=format&fit=max&s=6846c6ebc5a109d3570d42e81b180e07",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
-   "age": "11h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
-    "AP": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWdnaTdKeVpTZllJaWU3aEcyOUdPdVB0T1hIakFPQUlkbzR4UDI2OFpMY2ZZcmdtbnduTTFoc0JKNV9TY0hHNF9iOHBLcm5YbGgzRXQzMlp2dzVZODV5ZGgxR09pUTlHcG5hdGRmU2lROEMwbkRKNXA3SnByYWg4dGhmZFNjNkV2RkZfU3E5UUR2ZG5fSGVudlRpb3pzelQxZnR5a2hsQnprZ211OFBTem8xWFNBYUhnWS1mbV91WQ?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6292x4195+0+0/resize/6292x4195!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F5b%2F9ba0dd374061ab1dd4bf729cd192%2Fap26356015437995.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
-   "age": "23h",
-   "s": [
-    "AP",
-    "Washington Post"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
-   }
   }
  ]
 }
