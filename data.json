@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 22, 12:46 UTC",
+ "updated": "Updated Dec 23, 00:46 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,169 +114,211 @@
  },
  "stories": [
   {
-   "t": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
-   "age": "11h",
+   "t": "Trump appoints Jarrod Agen as White House communications director",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "Reuters",
+    "The Hill",
+    "Axios"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
+    "Reuters": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVlVOU3hwYWE0UG9HeXR6YkVMNFpWdEg1MjY0Qmd5bUpxdWZ4SmpFdHI5WTdySTdKOUU2Y2NDeDU1Y2tBNUZDZVQyY1VDb0EwdVhZMTk2bkhOa2VtUmE5UENNVU5nSkIxVG9PTXU5SndBckp4Um1TbndPQ2ZBeWV5YjhxbmdtcmNfYkRGdzZFTnZHSFMxNnRWOVRKcDR3NTQ0T0xmQ2V1dkJVYUk?oc=5",
+    "The Hill": "https://thehill.com/homenews/administration/6297879-trump-names-jarrod-agen-communications/",
+    "Axios": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Jarrod-Agen_112226_Wilson-Frazin_AP_Alex-Brandon.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
+   "age": "3h",
    "s": [
     "AP",
+    "New York Times",
+    "Washington Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
+    "Washington Post": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Former Kansas mayor, who isn't a US citizen and illegally voted, is pardoned by outgoing governor",
+   "age": "1h",
+   "s": [
+    "Fox News",
+    "AP"
+   ],
+   "u": {
+    "Fox News": "https://www.foxnews.com/politics/outgoing-democratic-governor-pardons-noncitizen-ex-mayor-who-illegally-voted-kansas-elections",
+    "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSWpQYzAwVlhuMWcwZzhfazBEWjlZUE5ROEZMRVFILTJlcVNqYUJDMjZLYlhwMmItQ0xHUVVFVlE4TTFnMGxpdmszLVp4ekwza01rUmprMGhPQU9wQnVQb2ozZFhDMEw5WlpDR0JjM2FLaUpST2h1SjM3WV9qR2o1OEpSNkxJNGRKY2ZQaFVYUHBCQV9sSWlvVUlkRXZYaVpoY29tOFhYbk53UlFKejFnbA?oc=5"
+   },
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/04/1200/675/noncitizen-illegal-voting-conviction-dhs-001.jpeg?ve=1&tl=1",
+   "imgBy": "Fox News"
+  },
+  {
+   "t": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+   "age": "1h",
+   "s": [
+    "AP",
+    "The Hill"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+    "The Hill": "https://thehill.com/homenews/6297562-trump-eisenkot-to-discuss-gaza-iran/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/MemoTrumpEisenkot_Stanage_AP_IliaYefimovich.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "China warns of countermeasures if US proceeds with AI export controls passed by Congress",
+   "age": "1h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUGtIejZBT1pZREZGTk1PVFpoNnc3eXBodm1XS1dxTVd6bzB2dU5MNVMzX0FpMHhUaWxUSi1PVEpuTXEtSnY3bG1YTW1KYWlIZDdHX1V4MEZHY1JkZ2MwVng3NHJNOTItSnl1TGZ1UlJnMHRiMWRPU3ZoTHIxRGdCUS1xdVcwTjUxUjh5Mm5QQldtUUFrTFdvd2gtbm9HQQ?oc=5",
+    "NPR": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8058x5372+0+0/resize/8058x5372!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe5%2F1b%2Ff5957eba47db8d486e8b24c93079%2Fap26337671041054.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "The Hill"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago",
+    "The Hill": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Leading-Trump-Eisenkot_122126_AP_Jacquelyn-Martin-and-Ohad-Zwigenberg.png?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Newsom says he\u2019ll make decision on political future \u2018in next few months\u2019",
+   "age": "2h",
+   "s": [
+    "Washington Examiner",
+    "The Hill"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/campaigns/presidential/4843056/gavin-newsom-2028-president-decision-take-beat-then-announce-next-few-months/",
+    "The Hill": "https://thehill.com/homenews/campaign/6297917-newsom-political-future-plans/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Newsom_Parnes_AP_HeatherDiehl.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
+   "age": "3h",
+   "s": [
+    "AP",
+    "The Hill"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5",
+    "The Hill": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/6ad0f101143ac6.83276763-e1797970988671.jpeg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+   "age": "6h",
+   "s": [
     "Breitbart",
+    "AP"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/22/elon-musk-delivers-spacex-shares-to-millions-of-trump-accounts/",
+    "AP": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTGJwdHZ4SFo1Zk1XSFRyNnR6WlloNGlqUVRoTVNiUkdTbXYwNjdSVGhUa2dlZmxBb2lId2pZazJvX2xQaUt5aVY4a3dXREt6ZUdqU2Z0UGN2X0FpTldzMl9INVZiU0dxZlJWbVMzRnM3NlNKZ0JSTzlNY0dEall4Q1hxS3dvVmx4?oc=5"
+   }
+  },
+  {
+   "t": "CDC releases a measles-response plan, but it\u2019s short on specifics",
+   "age": "6h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+    "AP": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0ZKUGtWTTJ2YWxXOUhhLWpBRTJDOEx2RzNWeVZaZWwzTWs1dUlRcDNEdUF4UzJlMmx3MDFQQlFxaUdyVHJ0MVlJUUpqTXBEYnI0dzJIRzg3dXY0OThXQ0QtTnhNUGxOQWFWS3hld3IxYmhDRVBKMU9WWVE4aG4yb1BMOUJicldoS3dhMGpHMkJsUQ?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+   "age": "7h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVDlVd1VsVUJROXpTOHJJOUdTUXBzbWM1Wm5ENjFQcHoyNUZIckw0SWI4aDVuemZvcmQwblZQRDdUeGlzazBSaFhNR0hGOWFQLUhQaC03S0JGMlY3cEpwSjZXRl84bktnUG5QVkhZc1VHMGxfMFVOUnJ1VXh5UXlRLVlaeEpmTWN3cHF3TlpRMHA2UkV2R1g0cW1oNUNhRUNRZ2ZOWHdOWlZLY1RzYW5yejVfcnEzQjhGWFRyZ2dPMXdPdw?oc=5"
+   }
+  },
+  {
+   "t": "Parenting advice YouTuber Ruby Franke, convicted of child abuse in Utah, denied parole",
+   "age": "9h",
+   "s": [
+    "Washington Post",
+    "AP"
+   ],
+   "u": {
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/",
+    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeVQtaE9BTTdFV1V3WFBGNG80ZDh4UzViMzFMMFI5d0toYmZkSUdhOEE5UXRTM09yc0lqcm5odGZTTmFKUDhEVnZKdXh4VVlUZHlHSHdZY25TNU55cmtva190WmdOUmJpenJ2eDNIMDQ0TmpGeWtycUxzSURGUUY2N2xMdVE0ZDl0SG95RmFNblBrU0xvNF9ET190SFJZMk94NzEwX1NkU1pZWFRLbWc0?oc=5"
+   }
+  },
+  {
+   "t": "Former US ambassador who spied for Cuba agrees to be stripped of American citizenship",
+   "age": "10h",
+   "s": [
+    "The Guardian",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/22/victor-manuel-rocha-ambassador-cuba-spy-citizenship",
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMEwxbVlBSWIzbkhLUTUxREc2MDRrVk5rM204b3puYmV3TENrOUVBMnlxX19hUXpzNlluaGJFXzlzejFaZlZMNmx3cThINEY2WGdGM1FwNHFjSjBRNzR0RnZwVUxUdXZFVmJCdTJwRHZ0M3Vpemt1QlRhYlBHN3h2QVhvTkpYaU95VjF5RG1QZ2lpclVRdFF3clpqN1piRzRDOWhQaXVjRQ?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/8153d45380ba2e9572400d5e5e183b59644bb4e3/315_0_2431_1945/master/2431.jpg?width=140&quality=85&auto=format&fit=max&s=6846c6ebc5a109d3570d42e81b180e07",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+   "age": "11h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+    "AP": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYWdnaTdKeVpTZllJaWU3aEcyOUdPdVB0T1hIakFPQUlkbzR4UDI2OFpMY2ZZcmdtbnduTTFoc0JKNV9TY0hHNF9iOHBLcm5YbGgzRXQzMlp2dzVZODV5ZGgxR09pUTlHcG5hdGRmU2lROEMwbkRKNXA3SnByYWg4dGhmZFNjNkV2RkZfU3E5UUR2ZG5fSGVudlRpb3pzelQxZnR5a2hsQnprZ211OFBTem8xWFNBYUhnWS1mbV91WQ?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6292x4195+0+0/resize/6292x4195!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F34%2F5b%2F9ba0dd374061ab1dd4bf729cd192%2Fap26356015437995.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Frankie Valli, Four Seasons leader with enduring falsetto and \u2018Jersey Boys\u2019 inspiration, dies at 92",
+   "age": "23h",
+   "s": [
+    "AP",
     "Washington Post"
    ],
    "u": {
     "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pCLS1hSVZac0k1T3BkNVlDNnZGdFg1UXRSbnlQV2Q2dWtlOXY3eW1zMjhhVk00WEJYWVViV19sc1k1eE9tZWRFTk9QcnBEUHVoWV9ya3J1M0lSYXZwWVRZTDNHeGVibWlWb0VtVHRXV252TW9jcWY0MWpEUjJMWThrN01URUhHb2hucUE2SGJuVUNoZ2c?oc=5",
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/21/frankie-valli-four-seasons-leader-with-enduring-falsetto-and-jersey-boys-inspiration-dies-at-92/",
     "Washington Post": "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/"
-   }
-  },
-  {
-   "t": "Olympian seeks more than $3M from Trump administration after failed Reflecting Pool case",
-   "age": "15h",
-   "s": [
-    "The Guardian",
-    "Washington Post",
-    "The Hill"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
-    "Washington Post": "https://www.washingtonpost.com/dc-md-va/2026/12/21/david-hearn-attorneys-file-federal-tort-claims-act-claim-after-reflecting-pool-arrest/",
-    "The Hill": "https://thehill.com/regulation/court-battles/6295280-david-hearn-trump-reflecting-pool-case-damages/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/08/6a728b4224cc91.79382773-e1797894734700.jpeg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Zelenskyy claims first successful strike on Russian target using Ukrainian-made ballistic missile",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "AP"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/22/world-news/zelensky-claims-first-successful-strike-on-russian-target-using-ukrainian-made-ballistic-missile/",
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYzhPekZHOE9PeFdSX0JpbXFZYUtXaEd6aFJpY3U0U3NYd0Q2QzV0NVJrdXRUZ0FoV2ZISTNqV2dFeE5LdTFPWVBwMjRMcDJhSmNiSEJzMkRiSXpQVzNTZHkwOEVVS3c1QjV6ejQwYjYzSFZJS19KRTNDRk9xd2xvQVlLUHJUS2NSc2xuY0pOWE1IdkhyLXNobjNqcW5YalhmY3ZF?oc=5"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-qswbcemx6-1797940674610.jpg?quality%3D90%26strip%3Dall%261797922706",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda",
-   "age": "1h",
-   "s": [
-    "Reuters",
-    "BBC"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Red Cross says it will meet with White House following report its headquarters will be sold",
-   "age": "3h",
-   "s": [
-    "New York Times",
-    "AP"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-headquarters-sale.html",
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/21/multimedia/21dc-RedCross-jbqz/21dc-RedCross-jbqz-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "age": "5h",
-   "s": [
-    "NPR",
-    "BBC"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
-    "BBC": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b66/live/6d386180-fddc-11f1-b462-6bbda1ac84cb.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Trump administration moves to sell Red Cross headquarters to president\u2019s library foundation: Report",
-   "age": "8h",
-   "s": [
-    "Washington Post",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/",
-    "The Hill": "https://thehill.com/homenews/administration/6296171-trump-library-buys-red-cross-hq/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP25063799955256-e1797512802579.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Appeals court tosses Trump administration lawsuit challenging Peltola victory",
-   "age": "8h",
-   "s": [
-    "The Hill",
-    "AP"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/regulation/court-battles/6296241-appeals-court-tosses-peltola-lawsuit/",
-    "AP": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNWNvV2w0RGFra3B6bWhjNlg1SldsTklHYVBScmFFTGdZQ3ZQaEIyaXhpdkc2Ym5CbTBxNEhoYW9WMFpPN2pOQ3RsQUQ3bnFTRFJTcFNBUlJWRVJXeENqcGdkUlBqaDFhZDkyZEpuRlV4di1fbUFiY0N3YkdxV1hfaEFjclVrNFlBdjVIT0hma1U5bU4yVVRjQ0ZsWHFqWk5tYmluX016WGNhLWdjVnNvMnJn?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/AP26308235215554-e1794661198782.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Maga supporter and former Trump ally Lauren Boebert resigns early from Congress",
-   "age": "13h",
-   "s": [
-    "The Guardian",
-    "Daily Wire"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/21/lauren-boebert-resigns",
-    "Daily Wire": "https://www.dailywire.com/news/lauren-boebert-resigns-from-congress"
-   },
-   "img": "https://i.guim.co.uk/img/media/f948c4ba1fa102c381a58051d9cb0f6c2217c037/124_0_3216_2573/master/3216.jpg?width=140&quality=85&auto=format&fit=max&s=c96d227e5a85efe1e3202f355251fac6",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Why \u2018Dune\u2019 event cancellations highlight the Dalai Lama\u2019s significance in China",
-   "age": "14h",
-   "s": [
-    "Wall Street Journal",
-    "AP"
-   ],
-   "u": {
-    "Wall Street Journal": "https://www.wsj.com/opinion/china-dune-costumes-dalai-lama-timothee-chalamet-1c029cf4?mod=rss_worldnews",
-    "AP": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjVtdHp2YTQtYjBLWnloWVBBVU56MGcwaThmdXItdEtqclcweWhjYW5ma0RGRjMxQXVoMkRjbHZLOWhyUGxXNmdndU9JS0l0cEJvWjZyMnVTM2oycUtkaWFkRk5QamxiVkp0TXBsZlNtMVBQT3RIZXpBZ0NhUmttQlpQRktvY1I0VE8tR1BsR1dVcGsx?oc=5"
-   },
-   "img": "https://opinion-images.wsj.net/im-45789302",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Congress moves to ban prediction market bets on deaths, assassinations and wars",
-   "age": "16h",
-   "s": [
-    "Washington Post",
-    "AP"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/21/congress-votes-ban-prediction-market-bets-war-terrorism-assassinations/",
-    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZG1hdXlscWgyS0xFZnpWUkFlRzZlVjNmZTZaV3p0aVBtZDVnZHVzR0dsRVJOVHZSU2piaEhVbElLZk02V1pYajV3azBrTzY1OVV5Q1VIT1BmT0VXV05NS2FjY1VrUmc0QUd5SzVNNGMxYzVIc012N00wNVYyanl2dVd1WXhSQzk2aU9fcHhzc3dBdnRCYlJ4dmhCR1N1cmRVQXdweUpBVUJ1LXE5RVBF?oc=5"
-   }
-  },
-  {
-   "t": "NYC hospital fires doctor after dozens of pregnant patients were prescribed drugs without consent",
-   "age": "16h",
-   "s": [
-    "AP",
-    "Washington Post"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQR2FmZDU4S2VnUEZDMmNiZG4zbDRvUlhTQ2NVZDdULUFMcDNCVHhMTEpaajFJVjNvTTJ4SFU3ZTM2R2pyOF9ibTF2bjZlaUp2dnloSkpPMS1kN3FWRFN2NjN6WG1ZYUtORGpqVEVsTEhmaTl6bnNHbWpxalFWRUZ6dHFpMnVTYl92bmVKamhEUQ?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/21/new-york-doctor-fired-after-patients-allegedly-prescribed-drugs-without-consent/"
    }
   }
  ]
