@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 23, 12:47 UTC",
+ "updated": "Updated Dec 24, 00:45 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,196 +114,236 @@
  },
  "stories": [
   {
-   "t": "Trump says he and Israel's Eisenkot have \u2018no immediate plan\u2019 for new military action against Iran",
-   "age": "6h",
+   "t": "US-China trade truce extended by six months",
+   "age": "1h",
    "s": [
-    "NPR",
+    "BBC",
+    "Reuters",
+    "The Guardian",
+    "New York Times",
     "AP",
-    "Breitbart",
+    "Daily Wire"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
+    "New York Times": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+    "Daily Wire": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "US judge temporarily blocks Trump effort to deport Somali refugees",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "The Guardian",
+    "Reuters",
+    "AP",
+    "The Hill"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
+    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
+    "Reuters": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
+    "The Hill": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/state_department_033026gn04_w_e5e3541.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "The complicated politics of Clint Eastwood",
+   "age": "1h",
+   "s": [
+    "Jacobin",
+    "BBC",
+    "New York Times",
     "The Guardian"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
-    "Breitbart": "https://www.breitbart.com/podcast/2026/12/22/trump-no-immediate-plan-strike-iran-tehran-must-virtually-surrender/",
-    "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates"
+    "Jacobin": "https://media.jacobin.com/images/2026/12/189431461161.jpg",
+    "BBC": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
+    "New York Times": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html",
+    "The Guardian": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
-   "imgBy": "NPR"
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ced/live/66c0b6c0-ff23-11f1-b462-6bbda1ac84cb.jpg",
+   "imgBy": "BBC"
   },
   {
-   "t": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
-   "age": "3h",
+   "t": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
+   "age": "2h",
    "s": [
-    "New York Post",
-    "Washington Post",
-    "AP"
+    "Washington Examiner",
+    "The Hill",
+    "Breitbart"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/23/us-news/pulitzer-winning-novelist-william-kennedy-master-of-albany-tales-dead-at-98/",
-    "Washington Post": "https://www.washingtonpost.com/books/2026/12/22/william-kennedy-albany-bard-who-won-pulitzer-ironweed-dies-98/",
-    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVdrbU0xbHNMWTFWRDc1c2tfRmwwSmdVZS1vM3VXcGgzT25EbjFYYXo5ZHMyNWdxTFVYSXFkTGNuT2tpX1N2dlNnYTNPcFlnX3gxRHZod2lvS1pRZE1wbHBqclVQdG1pZDJvSWs2Qi0yc2JFbm9sTzZ4cEp5ZGlYNlowMzFyakpWU0FUTVpNSzZPWmxFdmd3RENOcllZN3VS?oc=5"
+    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
+    "The Hill": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
+    "Breitbart": "https://www.breitbart.com/middle-east/2026/12/23/anonymous-report-claims-nvidia-chips-found-in-iranian-drones/"
    },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-wf8aqpefg-1798017826277.jpg?quality%3D90%26strip%3Dall%261797999837",
-   "imgBy": "New York Post"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/iran_war_04212026_AP26111544004276-1.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-   "age": "4h",
+   "t": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
+   "age": "9h",
    "s": [
-    "Reuters",
     "AP",
-    "New York Times"
+    "New York Times",
+    "Breitbart"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWVF0ajFORkFROHc5VUZCLUUtWWRHeUZNLXkteXpHNVNVYzE3eGhGbTYyeDVudHB6Q05yZjBFdV9CM0xJQVdHS1NndnpmeU1zcFVZTy0yOWhkYTZvaWJKV0dud1NoekVOcHluMHRuOTQ0ZExfaU43eUNaanhLaUtDaEpqZ09TclpsbllUeG9tQ0tZUER0Z3prNGlKUmpZeGItZ251cXQxVV9Fc0dwVXdUNEZuTVl5TkRTdS1WTkFpQTVBUEZp?oc=5",
     "AP": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5",
-    "New York Times": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html"
+    "New York Times": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
+    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/22/clint-eastwood-oscar-winning-hollywood-legend-dies-at-96/"
    },
    "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
    "imgBy": "New York Times"
   },
   {
-   "t": "White House names new communications director in Jarrod Agen",
-   "age": "5h",
+   "t": "3 dead and 3 injured as Texas warehouse under construction collapses",
+   "age": "1h",
    "s": [
-    "Fox News",
-    "The Hill",
-    "Axios"
+    "New York Post",
+    "The Guardian"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/politics/trump-taps-jarrod-agen-white-house-communications-director-replacing-steven-cheung",
-    "The Hill": "https://thehill.com/homenews/administration/6297879-trump-names-jarrod-agen-communications/",
-    "Axios": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director"
+    "New York Post": "https://nypost.com/2026/12/23/us-news/3-dead-and-3-injured-as-texas-warehouse-under-construction-collapses/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Jarrod-Agen_112226_Wilson-Frazin_AP_Alex-Brandon.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FComp_-46.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
   },
   {
-   "t": "Trump says his library foundation is buying Red Cross headquarters, a deal Democrats call corrupt",
-   "age": "9h",
+   "t": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
+   "age": "1h",
    "s": [
     "New York Times",
-    "AP",
-    "Washington Post"
+    "Washington Examiner"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/22/us/politics/trump-red-cross-hq-sale.html",
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWlYyQkFNS3EtcGxjSzVfdTk5OVp5XzR1WjNNa2lCNzFQVEZkMGlqaERZN092QVpLQUYzc24teWRHcEhRZWJEcjY1QXFraUFuTUFBLTZVMnc3eFFlcEtXS2lreVVoNndERVh2UWI1bE1sYVpmOXBsbThCLTlUdHlXcWZrNGFSb05hbjdTNmd6V2ZFbFM2NTZmS0VwOXhBQWxLejBr?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
+    "New York Times": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/"
    },
-   "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22dc-redcross-folo-wvkq/22dc-redcross-folo-wvkq-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg",
    "imgBy": "New York Times"
   },
   {
-   "t": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
+   "t": "Trump signs farm bill, food stamp fraud executive order",
    "age": "1h",
    "s": [
-    "Fox News",
-    "Breitbart"
+    "New York Post",
+    "The Hill"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/us/hollywood-legend-clint-eastwood-more-top-headlines",
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/22/clint-eastwood-oscar-winning-hollywood-legend-dies-at-96/"
+    "New York Post": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/",
+    "The Hill": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
    },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/clint-eastwood-award.png?ve=1&tl=1",
-   "imgBy": "Fox News"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26357772536313-e1798062836577.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "Oil prices fall after Trump says no immediate plan on Iran",
-   "age": "3h",
+   "t": "The legend behind the lens: The real Clint Eastwood revealed before icon\u2019s death at 96",
+   "age": "1h",
+   "s": [
+    "New York Post",
+    "Daily Wire"
+   ],
+   "u": {
+    "New York Post": "https://pagesix.com/2026/12/23/celebrity-news/the-legend-behind-the-lens-the-real-clint-eastwood-revealed-before-icons-death-at-96/",
+    "Daily Wire": "https://www.dailywire.com/news/american-legend-clint-eastwoods-cause-of-death-revealed"
+   },
+   "img": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152966921.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Court rules TikTok violated Texas parental controls law",
+   "age": "1h",
+   "s": [
+    "Washington Examiner",
+    "The Hill"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/policy/technology/4844097/texas-court-tiktok-violated-state-parental-controls-law/",
+    "The Hill": "https://thehill.com/policy/technology/6299819-texas-tiktok-scope-act-violation/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a63589d0961d4.94883623-e1797533022215.jpeg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
+   "age": "2h",
    "s": [
     "Reuters",
-    "Axios"
+    "The Guardian"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
-    "Axios": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
+    "Reuters": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+    "The Guardian": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
    },
-   "img": "https://images.axios.com/jqVp_8MgkBmiPhixOVSixikr_R8=/0x0:5760x3240/1366x768/2026/12/23/1797986420228.jpeg",
-   "imgBy": "Axios"
-  },
-  {
-   "t": "Philippine Congress swiftly confirms Sotto as new vice president after expelling Duterte",
-   "age": "5h",
-   "s": [
-    "AP",
-    "Reuters"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNby1odC1aYVJPakNIdDQ4eGFUbjQwaXpEaHhNWERFREctdkNia3MtUGd3Sm5kN2dVSWtZUUNrS0lZMTM2cDJOanNUdTBmWlMxbG5wWlBLVU45SEhSX1ZPV0ctQ2E4NmxRUEtiVmgwVEdSODlUREhMX2JxVHI0QmNJT2dLQ3MxVExiV0lCbm1LXzBKMjViSWt1NjR1bmdQa29QQzFWRU1LSFVBTFN2bGh5Q2xjNGY2QURo?oc=5",
-    "Reuters": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUkpRaGYtQ2J4QkJrMjBzVlV3aENfbzV5Q09VVHdkWF9SRmVvTWRNM0xEZWxacXk2OHFxN19KRWJmWlRwM3hPa2pJNjFnR2phMkMtX2MzV2VuRVMwaTBQVVZMMUFDSG1fdW4tYlVOcERJNkRsMmRfTnIxSHJTdGlTUGxBbWxGVHZkLUl4dkRPQklrbDZNWTZkYl8waUJ3dTQwekxPSU9NUVRib3gtcjlFanRR?oc=5"
-   }
-  },
-  {
-   "t": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-   "age": "11h",
-   "s": [
-    "The Guardian",
-    "AP"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball",
-    "AP": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5"
-   },
-   "img": "https://i.guim.co.uk/img/media/92874edbbfb3a7da9b5220d921d3b48a8a5f7a0a/558_0_4096_3277/master/4096.jpg?width=140&quality=85&auto=format&fit=max&s=606d5b1b4bf81b3c035cf3cd28159580",
+   "img": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=140&quality=85&auto=format&fit=max&s=da2a8f1359095a5a0299fc629d28350b",
    "imgBy": "The Guardian"
   },
   {
-   "t": "SantaCon organizer pleads guilty to tax charge after he\u2019s accused of taking $1.4M",
-   "age": "11h",
+   "t": "Trump administration signs deal to sell Red Cross headquarters to president\u2019s library foundation",
+   "age": "2h",
    "s": [
-    "The Hill",
+    "Washington Examiner",
     "Washington Post"
    ],
    "u": {
-    "The Hill": "https://thehill.com/regulation/court-battles/6298547-santacon-organizer-pleads-guilty/",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/22/former-nyc-santacon-organizer-pleads-guilty-tax-fraud/"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4843465/legal-showdown-expected-trump-library-foundation-purchase-red-cross-headquarters/",
+    "Washington Post": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/04/69f11ce5a365d7.74633455-e1797985293345.jpeg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26351653048275.jpg?w=1024",
+   "imgBy": "Washington Examiner"
   },
   {
-   "t": "Watch live: Trump meets with new Israeli Prime Minister Gadi Eisenkot",
-   "age": "13h",
+   "t": "Bessent announces extension of US-China trade deal",
+   "age": "2h",
    "s": [
-    "Breitbart",
+    "Washington Examiner",
     "The Hill"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/middle-east/2026/12/22/watch-live-donald-trump-meets-with-new-israeli-prime-minister-gadi-eisenkot/",
-    "The Hill": "https://thehill.com/policy/international/6297883-watch-live-donald-trump-mar-a-lago-gadi-eisenkot-working-lunch/"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/",
+    "The Hill": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Leading-Trump-Eisenkot_122126_AP_Jacquelyn-Martin-and-Ohad-Zwigenberg.png?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26258693308633-e1790361589225.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Georgia judge overturns victory of Democratic state House candidate after eligibility challenge",
-   "age": "15h",
+   "t": "Former Oakland mayor found guilty in corruption case",
+   "age": "7h",
+   "s": [
+    "The Hill",
+    "The Guardian"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict/",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2158577758-e1798046857884.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+   "age": "21h",
    "s": [
     "AP",
-    "The Hill"
+    "The Guardian"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPODlCblROS1RFQXpqR3BGRHVYYmdfck5JNG95Q1VaNWFad2J4UVFwQXpnZk5YT2hUTmVIbW9BOWV1a3NWc0ZEcXM2TGRubU9DNU9UZVY3MDdMb1JJOHVwdUZIaU9MeGo2NkFVTHlwU3JEQ2Q4cUFJdF9zM01FT2JfMUYxQWhNV2IxRExxSWY4M2Y5aWNrNEIzMFpGNEIycVc2amNBcVEyQVRpQQ?oc=5",
-    "The Hill": "https://thehill.com/homenews/state-watch/6297993-georgia-judge-overturns-house-election/"
+    "AP": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/10/6ad0f101143ac6.83276763-e1797970988671.jpeg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "CDC releases a measles-response plan, but it\u2019s short on specifics",
-   "age": "18h",
-   "s": [
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-    "AP": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb0ZKUGtWTTJ2YWxXOUhhLWpBRTJDOEx2RzNWeVZaZWwzTWs1dUlRcDNEdUF4UzJlMmx3MDFQQlFxaUdyVHJ0MVlJUUpqTXBEYnI0dzJIRzg3dXY0OThXQ0QtTnhNUGxOQWFWS3hld3IxYmhDRVBKMU9WWVE4aG4yb1BMOUJicldoS3dhMGpHMkJsUQ?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F47%2Fb7%2F5f24799b4a39a671c2409a56bf1d%2Fap26343506269303-1.jpg",
-   "imgBy": "NPR"
+   "img": "https://i.guim.co.uk/img/media/92874edbbfb3a7da9b5220d921d3b48a8a5f7a0a/558_0_4096_3277/master/4096.jpg?width=140&quality=85&auto=format&fit=max&s=606d5b1b4bf81b3c035cf3cd28159580",
+   "imgBy": "The Guardian"
   }
  ]
 }
