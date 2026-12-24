@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 24, 00:45 UTC",
+ "updated": "Updated Dec 24, 12:47 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,41 +114,37 @@
  },
  "stories": [
   {
-   "t": "US-China trade truce extended by six months",
+   "t": "US and China agree to extend their trade truce for 6 months",
    "age": "1h",
    "s": [
-    "BBC",
-    "Reuters",
-    "The Guardian",
-    "New York Times",
+    "Wall Street Journal",
     "AP",
+    "New York Times",
+    "NPR",
+    "BBC",
     "Daily Wire"
    ],
    "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-    "New York Times": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+    "Wall Street Journal": "https://www.wsj.com/logistics-report/u-s-china-extend-trade-truce-to-july-a929870a?mod=rss_worldnews",
     "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbW11dGdaMVZWZWx5bmdBUHFwZnFuMTE0MEpvd3B2OVVPNVh4TTdYdGdaSnpKVlNTSVQzMzhpUzYzZGtYVEo3dmxjUUhaVTZQcDNxb1JKcldJeGk3TFBObkFzUVptdjQ5Qk8zZ0JlZTJWdzZsR3BPdGt4MHRiUHFGTzNDR1ZrTS1hdmJiaTBraw?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+    "NPR": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+    "BBC": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
     "Daily Wire": "https://www.dailywire.com/news/u-s-and-china-extend-trade-truce-until-july"
    },
    "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
    "imgBy": "BBC"
   },
   {
-   "t": "US judge temporarily blocks Trump effort to deport Somali refugees",
-   "age": "1h",
+   "t": "Federal judge halts Trump administration\u2019s plan to deport thousands of Somali refugees",
+   "age": "11h",
    "s": [
-    "New York Times",
     "The Guardian",
-    "Reuters",
     "AP",
     "The Hill"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/23/us/politics/judge-pauses-effort-to-deport-somalis.html",
     "The Guardian": "https://www.theguardian.com/us-news/live/2026/dec/23/trump-administration-eisenkot-cuba-red-cross-white-house-us-politics-latest",
-    "Reuters": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS0t1S3dFQm4xQ01WMkhqRWhrbTdqY3JxMHViN3R6Mk1sUkdsbFpOV0lQdDlDSlF4UjNTdGdwSW1odDBPcnRiT2dOTFF5bW50UlVjZktVYmZYYkxTdm1wSmJOV0dweWk0ZWFVWjhHMkRBSUZ5RmtTRVBOSzhxb3R5MlpBa092aXdKaTNRSkRXcFFHLUdLc0xxSHpZR3ZLVjlDVXFCU2h6eGM?oc=5",
     "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbTRtdTZmaEh2MEFaRUJ3NXMzYXFLZ3liNVdNQUVJUjVESXJob0IwVzVNZjA0akFFUUJlUnpUODBDUk9fdG5BOW1tTHR6ZmM2Rm5QdHdRLVY4ODhPY1BVTkZrWVlCWVRtb2xhQmduTHpFbW9oRGw1SV9MZXVLNTRvTlBGLXpES2RURHFsSXBiZmVzSmhGb09yWTMxaURBa1NaQ1E?oc=5",
     "The Hill": "https://thehill.com/regulation/court-battles/6299843-judge-blocks-somali-deportation-policy/"
    },
@@ -156,193 +152,101 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "The complicated politics of Clint Eastwood",
+   "t": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
    "age": "1h",
    "s": [
-    "Jacobin",
     "BBC",
-    "New York Times",
+    "AP"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "AP": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOZ29KbGtWV3R3SUR2Ym9qYWNmLXU2aDZtY3RXYlJ1cHhueDFvbDR5cS1IdGRJV2xHOG5sWlRaYVRnMS1Fb1lLT0lNSzhibk5wS0l2RkNLRlBlc3dJQU94UFEtWUNUbXpsY2FxZGo2Tk5PMVdnMUIzelFjend1WnNJZFl3Q3hoWXBVTWhvMm5vNW1uWnhNN3Z0X2VjeXlJR0hlQVdQYzNnOThBT1paYWhhaUxnSVpTTHpVVlZzU09ValpUbnc?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a33/live/2a8196d0-ff6d-11f1-857b-116d6e26972c.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "A US-brokered Christmas truce begins between Russia and Ukraine",
+   "age": "1h",
+   "s": [
+    "Wall Street Journal",
+    "AP"
+   ],
+   "u": {
+    "Wall Street Journal": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews",
+    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5"
+   },
+   "img": "https://images.wsj.net/im-61695458",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Former Nvidia Partner Megaspeed Faces Criminal Charges in Singapore",
+   "age": "1h",
+   "s": [
+    "Wall Street Journal",
+    "New York Times"
+   ],
+   "u": {
+    "Wall Street Journal": "https://www.wsj.com/world/asia/former-nvidia-partner-megaspeed-faces-criminal-charges-in-singapore-28112c09?mod=rss_worldnews",
+    "New York Times": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html"
+   },
+   "img": "https://images.wsj.net/im-44743119",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+   "age": "1h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "US judge dismisses lawsuit to block Trump's presidential library in Florida",
+   "age": "2h",
+   "s": [
+    "Reuters",
+    "Fox News"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOHdFRW9kb3BTWnhJSlFyVmUtU3ZHVUljN0hsbU5RVm81bXI3dU1oOWdSSlJBeGgzNDhBWGNOQWM4SXNXbzlUVUhBc0syT0NhQVJmVEV4UV9CNjNSQlJKMUV4d3hMY0lUT2VSQkxkVFN2SVNvSTNYTEpZSVN4M2ZmVDEwY2hySkQxWHZXam5jbjBKcm9FZEEzMzN6WVNERUM1UzJTVms3VmJlSFRFTUJDRVBQVU9GT3RzOEZOVk5B?oc=5",
+    "Fox News": "https://www.foxnews.com/politics/trump-miami-presidential-library-lawsuit-dismissed"
+   },
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/03/1200/675/trump-library-plane.jpg?ve=1&tl=1",
+   "imgBy": "Fox News"
+  },
+  {
+   "t": "3 killed, 3 injured in Texas after warehouse under construction collapses",
+   "age": "6h",
+   "s": [
+    "AP",
+    "The Guardian"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaGtndEhpSjdkNnFtWHZlb2J5MVk3a3ZBWmtoemVsUjVFbFdxV0JWY1d3dGtvTWtUeEN2Qm9YU1llTGU5ZmlOMmNULWZMODFWTlBaSW8wT09YU3VLTXBCUWM1LVlXcDVkbHlKRVRtU3J5YUhHZmVLOUVYMkozRW1IVHNib2Utd2Q2V0p2RQ?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses"
+   },
+   "img": "https://i.guim.co.uk/img/media/9706172d2cf5a4c81c9c1da26675a72c7ad69e40/139_0_2700_2160/master/2700.jpg?width=140&quality=85&auto=format&fit=max&s=53608727e0bc8c251203b37106a5e0e0",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Clint Eastwood \u2013 a life in pictures",
+   "age": "13h",
+   "s": [
+    "Jacobin",
     "The Guardian"
    ],
    "u": {
     "Jacobin": "https://media.jacobin.com/images/2026/12/189431461161.jpg",
-    "BBC": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-    "New York Times": "https://www.nytimes.com/2026/12/23/movies/clint-eastwood-unforgiven.html",
     "The Guardian": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ced/live/66c0b6c0-ff23-11f1-b462-6bbda1ac84cb.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Iranian drones targeting US forces in Middle East contained Nvidia chips: Report",
-   "age": "2h",
-   "s": [
-    "Washington Examiner",
-    "The Hill",
-    "Breitbart"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4843973/nvidia-chips-iranian-drones-attack-us-forces/",
-    "The Hill": "https://thehill.com/policy/international/6300015-iranian-drones-used-nvidia-ai-chips/",
-    "Breitbart": "https://www.breitbart.com/middle-east/2026/12/23/anonymous-report-claims-nvidia-chips-found-in-iranian-drones/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/iran_war_04212026_AP26111544004276-1.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Clint Eastwood, tough-guy movie star and Oscar-winning director, dies at 96",
-   "age": "9h",
-   "s": [
-    "AP",
-    "New York Times",
-    "Breitbart"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVlRiSHVJWGhCV0RuU2FTSW8wcjZOSEJBRzRTR2l1MkFSNl84bGxiaFo1dV9FWmdpNnZMRjJsLURxS2pLREVtSHZmU1JYZkFzcFYzQ0liem9ZY3FSMlJIWUNGTFp5STNoSHRqV2VDeUNlWWNXLVpxeUlZNURVc0VONzBFOS16Zw?oc=5",
-    "New York Times": "https://www.nytimes.com/2026/12/22/movies/clint-eastwood-dead.html",
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/22/clint-eastwood-oscar-winning-hollywood-legend-dies-at-96/"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/22/multimedia/22eastwood-top-alt-vlth/22eastwood-top-alt-vlth-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "3 dead and 3 injured as Texas warehouse under construction collapses",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "The Guardian"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/23/us-news/3-dead-and-3-injured-as-texas-warehouse-under-construction-collapses/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2FComp_-46.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Trump Signs Sweeping Farm Bill Into Law With SNAP Cuts Delayed",
-   "age": "1h",
-   "s": [
-    "New York Times",
-    "Washington Examiner"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/23/us/politics/trump-farm-bill-signing.html",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4843438/trump-signs-farm-bill-delaying-snap-cuts/"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/23/multimedia/23evening-nl-farm-bill-pgvh/23evening-nl-farm-bill-pgvh-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Trump signs farm bill, food stamp fraud executive order",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "The Hill"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/23/us-news/trump-targets-food-stamp-fraud-after-bipartisan-farm-bill-gave-ny-a-2-3b-reprieve/",
-    "The Hill": "https://thehill.com/homenews/administration/6300512-trump-farm-bill-executive-order-fraud/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26357772536313-e1798062836577.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "The legend behind the lens: The real Clint Eastwood revealed before icon\u2019s death at 96",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "Daily Wire"
-   ],
-   "u": {
-    "New York Post": "https://pagesix.com/2026/12/23/celebrity-news/the-legend-behind-the-lens-the-real-clint-eastwood-revealed-before-icons-death-at-96/",
-    "Daily Wire": "https://www.dailywire.com/news/american-legend-clint-eastwoods-cause-of-death-revealed"
-   },
-   "img": "https://pagesix.com/wp-content%2Fuploads%2Fsites%2F3%2F2026%2F12%2F152966921.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Court rules TikTok violated Texas parental controls law",
-   "age": "1h",
-   "s": [
-    "Washington Examiner",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/policy/technology/4844097/texas-court-tiktok-violated-state-parental-controls-law/",
-    "The Hill": "https://thehill.com/policy/technology/6299819-texas-tiktok-scope-act-violation/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/07/6a63589d0961d4.94883623-e1797533022215.jpeg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use",
-   "age": "2h",
-   "s": [
-    "Reuters",
-    "The Guardian"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
-    "The Guardian": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-   },
-   "img": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/768_547_4474_3578/master/4474.jpg?width=140&quality=85&auto=format&fit=max&s=da2a8f1359095a5a0299fc629d28350b",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Trump administration signs deal to sell Red Cross headquarters to president\u2019s library foundation",
-   "age": "2h",
-   "s": [
-    "Washington Examiner",
-    "Washington Post"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4843465/legal-showdown-expected-trump-library-foundation-purchase-red-cross-headquarters/",
-    "Washington Post": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
-   },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26351653048275.jpg?w=1024",
-   "imgBy": "Washington Examiner"
-  },
-  {
-   "t": "Bessent announces extension of US-China trade deal",
-   "age": "2h",
-   "s": [
-    "Washington Examiner",
-    "The Hill"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4844039/trump-xi-agree-to-6-month-extension-of-us-china-trade-deal/",
-    "The Hill": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/09/AP26258693308633-e1790361589225.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Former Oakland mayor found guilty in corruption case",
-   "age": "7h",
-   "s": [
-    "The Hill",
-    "The Guardian"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/regulation/court-battles/6299730-former-oakland-mayor-corruption-verdict/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/GettyImages-2158577758-e1798046857884.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
-   "age": "21h",
-   "s": [
-    "AP",
-    "The Guardian"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMjV3c2RxZVdVcmpaRFNjcHpWZXlERTdTME84V3VsNFB2Q1VTYkY2NTg5QzZCMzVfU1pmbjZGTHBid1B0dFZtLVE4d0FsbnNtZnFLelRhVC1jSldvUFVLSTBVa3BTbW1QZGtfZVBPYUhnVnU4SmNhVDF5Y043c2huRHpZbnVhVG12RHVN?oc=5",
-    "The Guardian": "https://www.theguardian.com/sport/2026/dec/23/las-vegas-expansion-team-to-join-nba-2029-30-season-basketball"
-   },
-   "img": "https://i.guim.co.uk/img/media/92874edbbfb3a7da9b5220d921d3b48a8a5f7a0a/558_0_4096_3277/master/4096.jpg?width=140&quality=85&auto=format&fit=max&s=606d5b1b4bf81b3c035cf3cd28159580",
+   "img": "https://i.guim.co.uk/img/media/24a3af850754f640cc14a08ff5c29bbc6c9560bf/66_0_2934_2346/master/2934.jpg?width=140&quality=85&auto=format&fit=max&s=13e0b4943db8bcf2e520a3e929692033",
    "imgBy": "The Guardian"
   }
  ]
