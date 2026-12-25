@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 25, 00:45 UTC",
+ "updated": "Updated Dec 25, 12:42 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,14 +114,16 @@
  },
  "stories": [
   {
-   "t": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "t": "Russia and Ukraine swap accusations over Christmas ceasefire",
    "age": "1h",
    "s": [
+    "Reuters",
     "AP",
     "NPR",
     "Breitbart"
    ],
    "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
     "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWExiMkVzX2tRZE9URlFLT0RISzlCQUdKZ2RaNF9wS1pqeE0yQkxEVl9PR01fWE9jbTljSWx3d2RET2FyWDVCaHZpTXZDeE83YXZGWHQ5eU5VMjNGS2JmOXJ6cE1BR1NGTmlSVUMzMVlQd1huMW4yLTE4Z19Lc3l4S05iZ2tVOFdPMFI5by1OcVZBVTJzSUpTZGxn?oc=5",
     "NPR": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
     "Breitbart": "https://www.breitbart.com/europe/2026/12/24/ukraine-and-russia-trade-accusations-of-violating-christmas-ceasefire/"
@@ -130,15 +132,31 @@
    "imgBy": "NPR"
   },
   {
-   "t": "Judge dismisses challenge to planned Trump library in Miami",
-   "age": "5h",
+   "t": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "age": "1h",
    "s": [
-    "Washington Examiner",
+    "Reuters",
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "NPR": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxPek9vODFCTnNNb2FWZndmMFdiVGVpUm53R084UmxVenREaXNLZlQ3TDF4ODlIOVVhck5UNU95c2dRWUdNcmNNYTZLclU2aGxKSEtCVmhwczJoSDVjUENpekRwLXY3SWtRenRmbUcxSVpOWDRoSnFhQjJiYTFzVEFhdlY3ZnkzVzNnUVpXMUxKdWxOUnVyRUtTVnhQVHVIZw?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Judge throws out lawsuit challenging Donald Trump\u2019s planned presidential library tower in Miami",
+   "age": "18h",
+   "s": [
+    "AP",
     "The Guardian",
     "The Hill"
    ],
    "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4844407/judge-toss-legal-challenge-trump-presidential-library-miami/",
+    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
     "The Guardian": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
     "The Hill": "https://thehill.com/regulation/court-battles/6301047-judge-dismisses-trump-library-lawsuit/"
    },
@@ -146,22 +164,22 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Ukraine and Russia trade blame over violations as Christmas truce begins",
+   "t": "Watch: Royals attend Christmas Day church service without Queen Camilla",
    "age": "1h",
    "s": [
-    "Reuters",
-    "Wall Street Journal"
+    "BBC",
+    "New York Post"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-    "Wall Street Journal": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
+    "BBC": "https://www.bbc.co.uk/news/videos/c6wyyded9k8vo?at_medium=RSS&at_campaign=rss",
+    "New York Post": "https://pagesix.com/2026/12/25/royal-family/queen-camilla-to-miss-christmas-day-church-service-as-she-recovers-from-flu/"
    },
-   "img": "https://images.wsj.net/im-61695458",
-   "imgBy": "Wall Street Journal"
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e8a2/live/a8a40760-005c-11f2-a018-bd4753dcd909.jpg",
+   "imgBy": "BBC"
   },
   {
    "t": "Trump says he\u2019ll sign chip export bill, but \u2018details\u2019 are up to him",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "The Hill",
     "Wall Street Journal"
@@ -174,36 +192,8 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "The weather outside is frightful: Christmas Eve travelers face delayed flights and flooded roads",
-   "age": "1h",
-   "s": [
-    "AP",
-    "Washington Examiner"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMkZSN0pOaEVDelN3endpWGZRVjV3WlVneGg2N0REaUJzVDVsZDlrbFJxNE9rVGIwUC1SZno2VWM0RF9sNnk5RURqbTNlanQ2d0hTWVNpQWgxV0h5U0xOU19CLXZaS0g2WUlrRWhCREFIZnlnRDZ2VHlxdFoxM0VmUERVVDQ2b0FsRi1YSHg1dDJSb3NNZlQ0Wi1Gbw?oc=5",
-    "Washington Examiner": "https://www.washingtonexaminer.com/policy/infrastructure/4844481/holiday-travel-flights-delayed-cancelled-christmas-eve/"
-   },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/AP26349402151128.jpg?w=1024",
-   "imgBy": "Washington Examiner"
-  },
-  {
-   "t": "OpenAI resuming internal use of AI model that planned wedding",
-   "age": "1h",
-   "s": [
-    "The Hill",
-    "Reuters"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/technology/6301891-openai-resumes-ai-model-use/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdWJObGcxc0FpWTJqS0lvSEhPS0R6VzVZZEF5Rk4yRmxrVkJocFRZdUZ6dTk2Z19kSFdnWlJENWR6RlZrZ1k0RjVKWl9MdHA3WE5QS2cyN2dLWGtsNS1IRXhzeTZYbHNBbTdzYUctVlZrOG9vTmhWbXpWRXpWUnRvdGlkd21kWTJ3UHRoTVBieGdLcElRNnpxWnRKU0I3OEw5QWc?oc=5"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/04/69df10ed6b1662.11189273-e1788878721179.jpeg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
    "t": "Hegseth approves Pentagon assistance to ICE for deportation flights",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "The Guardian",
     "The Hill"
@@ -217,7 +207,7 @@
   },
   {
    "t": "Trump says US will \u2018figure out\u2019 in next few weeks whether to take military action against Cuba",
-   "age": "1h",
+   "age": "13h",
    "s": [
     "Washington Examiner",
     "The Hill"
@@ -230,36 +220,8 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Judge throws out lawsuit challenging Donald Trump\u2019s planned presidential library tower in Miami",
-   "age": "6h",
-   "s": [
-    "AP",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGE0azJHVWZEeXZJTUtxa1pMbkdiZDFvSloyVVItcVVabktORDlHQzVDRjZPaWM0M0JDNVRiYTRmLXdEQmN4MVcwbXYwRjFzRjhDM18zX1AxRGI2ZzhOZ3NhY3Q3WjFvenlzMk1BVUVJdW81VzNELWNhaTJmX0NiQzZNM3c5VzdWSnJ2WVhNcUk?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/24/judge-tosses-lawsuit-challenging-donald-trumps-planned-presidential/"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/24/Trump__3741_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "OpenAI\u2019s Altman warns AI has reached a turning point, urges stronger federal oversight",
-   "age": "7h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/24/openais-altman-warning-ai-reached-turning-point-urges-stronger/",
-    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOV1BLM09sNGI0NHVQaktWMGFlMXpjM1FWQnNZeDZud0tkZFZEWnh2WGlMR1piY0tEcVAwN0tpcUk5X0JjbjZJbHkzdUhPSHJsTmNNdTVSNndTOHlyYVpfajJ2VUJHODIyZmpsQk9jTUFPRkI1dF9nRWd5Y0xQbllsdkhqUkhhMHo4RWJ5RGNYQ19CdThWT2lLamdPMFE?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/15/Open_AI_Conference_59385_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
    "t": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
-   "age": "7h",
+   "age": "19h",
    "s": [
     "Breitbart",
     "AP"
@@ -270,22 +232,8 @@
    }
   },
   {
-   "t": "At least 19 people killed in suicide bombing at Pakistan funeral",
-   "age": "9h",
-   "s": [
-    "BBC",
-    "Reuters"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/772b/live/26495bd0-ffa3-11f1-857b-116d6e26972c.jpg",
-   "imgBy": "BBC"
-  },
-  {
    "t": "Singapore to bring criminal charges against Megaspeed",
-   "age": "10h",
+   "age": "22h",
    "s": [
     "The Hill",
     "Wall Street Journal"
@@ -298,22 +246,8 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-   "age": "11h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQamNQSnBaWWNERHNEWXRoNGZzYUo2ek1rWENVSFRLYzE1T1BfczRvbkNRcjdIenUxM2Z5SzRTVHQwMEdSZ0Z4aWRzZnFwenlDaTZQamdXb2lYUTZfbWItZ25uWUNPMzM5ODNFRUdfVTFKaXAtNEhXOTZjdXFubVdPZmdJQ0xGZmdpeG53MlJVdW1CVWFGajJYM1pR?oc=5",
-    "NPR": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4128x3096+0+0/resize/4128x3096!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fbd%2F24%2F60f4a21d4cc988610b01a8c1aaf4%2Fap26358333959409.jpg",
-   "imgBy": "NPR"
-  },
-  {
    "t": "U.S., China Extend Trade Truce to July",
-   "age": "12h",
+   "age": "1d",
    "s": [
     "Wall Street Journal",
     "Daily Wire"
@@ -324,34 +258,6 @@
    },
    "img": "https://images.wsj.net/im-38491472",
    "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Clint Eastwood \u2013 a life in pictures",
-   "age": "1d",
-   "s": [
-    "Jacobin",
-    "The Guardian"
-   ],
-   "u": {
-    "Jacobin": "https://media.jacobin.com/images/2026/12/189431461161.jpg",
-    "The Guardian": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures"
-   },
-   "img": "https://i.guim.co.uk/img/media/24a3af850754f640cc14a08ff5c29bbc6c9560bf/66_0_2934_2346/master/2934.jpg?width=140&quality=85&auto=format&fit=max&s=13e0b4943db8bcf2e520a3e929692033",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "After \"great meeting\" with Eisenkot, Trump tells Axios Iran strikes \"not urgent\"",
-   "age": "1d",
-   "s": [
-    "Breitbart",
-    "Axios"
-   ],
-   "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/23/trump-iranian-regime-is-dying-further-strikes-not-urgent-after-great-meeting-with-eisenkot/",
-    "Axios": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes"
-   },
-   "img": "https://images.axios.com/jqVp_8MgkBmiPhixOVSixikr_R8=/0x0:5760x3240/1366x768/2026/12/23/1797986420228.jpeg",
-   "imgBy": "Axios"
   }
  ]
 }
