@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 26, 00:45 UTC",
+ "updated": "Updated Dec 26, 12:38 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,8 +114,40 @@
  },
  "stories": [
   {
+   "t": "Russia hits Kyiv after Christmas truce ends as Finland probes suspected Russian airspace breach",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "NPR": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+    "AP": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+   "age": "1h",
+   "s": [
+    "NPR",
+    "Reuters",
+    "BBC"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+    "Reuters": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "imgBy": "BBC"
+  },
+  {
    "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "age": "3h",
+   "age": "7h",
    "s": [
     "Reuters",
     "Breitbart",
@@ -130,128 +162,106 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Storms are still disrupting travel as the holidays provide no break from winter\u2019s grasp",
-   "age": "3h",
+   "t": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "age": "11h",
    "s": [
     "AP",
-    "NPR",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
-    "NPR": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/25/storms-continue-interrupt-travel-holidays-provide-no-break-winters/"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "An Iran-backed militia in Iraq claims it targeted a US base in Kuwait, and other Mideast news",
-   "age": "4h",
-   "s": [
-    "Washington Times",
-    "AP",
-    "Reuters"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/25/iran-backed-militia-iraq-asserts-targeted-us-base-kuwait-mideast-news/",
-    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5",
-    "Reuters": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/25/APTOPIX_Israel_Palestinians_Gaza_22531_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Finnish president says downed object was likely a Russian cruise missile",
-   "age": "6h",
-   "s": [
-    "New York Times",
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/25/finnish-president-alexander-stubb-downed-object-likely-russian-cruise/",
-    "AP": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMnUtVWFuX0NueGllZlluVmNpZ1VoZ19uQkVYVXBSMnRYSnNRTVVEajJOU3dqV2NTVUw3SVVfUWFOQWNtbk9RVHBTTUJkSXNIMG5CR3lKNzE0THltaFpSdElyQVU2d24xUjFBYVFMaTlLckY0Zk15UWxaUTVJaG4wbzFFbFhVaWdDRG9BYzNfOWxVMFI1TmVzUVVmNA?oc=5"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/25/multimedia/25int-finland-missile-01-fbhc/25int-finland-missile-01-fbhc-mediumSquareAt3X-v2.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Pope Leo highlights suffering in Ukraine, Gaza and Sudan in Christmas address",
-   "age": "8h",
-   "s": [
     "The Hill",
-    "AP",
     "NPR"
    ],
    "u": {
-    "The Hill": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
     "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
+    "The Hill": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
     "NPR": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26359415394752-e1798214982930.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
-   "age": "2h",
+   "t": "Previously deported illegal migrant wanted in fatal hit-and-run that killed dad of four in Texas",
+   "age": "1h",
    "s": [
-    "Breitbart",
+    "New York Post",
     "Fox News"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/national-security/2026/12/25/iiran-vows-to-destroy-u-s-super-intelligence-infrastructure-if-conflict-resumes/",
-    "Fox News": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes"
+    "New York Post": "https://nypost.com/2026/12/26/us-news/illegal-migrant-david-vazquez-solis-wanted-in-fatal-hit-and-run-that-killed-father-of-four-in-texas/",
+    "Fox News": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
    },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/Hossein-Mohebbi.jpg?ve=1&tl=1",
-   "imgBy": "Fox News"
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153086122.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
   },
   {
-   "t": "Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten",
-   "age": "2h",
+   "t": "Bangladesh\u2019s ousted leader Hasina to return home Monday as tensions rise in the country",
+   "age": "4h",
    "s": [
-    "AP",
-    "Washington Times"
+    "New York Post",
+    "AP"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNODhRcEpDVjhrZU9CeFF5ampleDVpY2pTYzU0N19TMUktNnlKZVFUMWdPeUxKMzlkR0kxWW50UUQzRXRUZUVvTmRDczhLUmVzLXl2TmtHTnIzNVJlek94MjRQNGdRTUs3UVJIYU1pdlFYTGQyRGdleXZnTnJKZ1lvb1o0eUtaSUF2cVpqbU9ISktHblpsa29oNThDbVlUMVZiaWI0UFR2Wi0?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/25/trinidad-tobago-pulls-diplomatic-personnel-cuba-amid-fears-us/"
+    "New York Post": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
+    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
    },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/25/Trinidad_Cuba_Diplomatic_Relations_56_91_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153081392.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
   },
   {
-   "t": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "age": "3h",
+   "t": "US warship spotted off Cuba as fears of military strike mount",
+   "age": "6h",
    "s": [
     "Reuters",
-    "NPR"
+    "The Hill"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-    "NPR": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+    "Reuters": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+    "The Hill": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Trump questions Serbia explosions: \u2018Why would it be Russia?\u2019",
-   "age": "5h",
-   "s": [
-    "The Hill",
-    "Washington Times"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6302356-trump-serbia-explosions-russia-involvement/",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/24/trump-questions-suspected-russian-sabotage-behind-serbia-blasts/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831709279-e1798225376484.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
+   "t": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+   "age": "11h",
+   "s": [
+    "Fox News",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "Fox News": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
+    "Wall Street Journal": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-80018340",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "age": "12h",
+   "s": [
+    "Reuters",
+    "AP"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5"
+   }
+  },
+  {
+   "t": "Storms are still disrupting travel as the holidays provide no break from winter\u2019s grasp",
+   "age": "15h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
+    "NPR": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
+   "imgBy": "NPR"
+  },
+  {
    "t": "Trump shares Christmas message on crime, midterm losses",
-   "age": "6h",
+   "age": "18h",
    "s": [
     "The Hill",
     "Breitbart"
@@ -264,78 +274,8 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-   "age": "7h",
-   "s": [
-    "Washington Times",
-    "AP"
-   ],
-   "u": {
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/25/russian-attack-kills-two-moscow-kyiv-trade-accusations-christmas/",
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGtFbkhqOXFFN0J2eUxYZnlRaUxwY1hseDZmNVlnOTVGVlprSUpJb1VEbDJ5WmRLakNxTjBPejhaYURVbnltaXRBeng1Y2t5c0ExN1NobGY0Z01pQVJsQ2ZqY0dPNjJmZEFpQmtVRFUwWUx1XzF5MlZ1ejN5UUVqdzJUNHU3MGdkVmRkWlB1Rnc1aWcxU081ZGJxRkxtRGc?oc=5"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/25/Russia_Ukraine_War_Christmas_13756_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "King Charles\u2019s Christmas speech calls for compassion in an age of rapid tech advances",
-   "age": "8h",
-   "s": [
-    "AP",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLVNsSC02RkM4TllnaDBlRjBqRGhfN3NKamt1NEVEZDVReVNuNm5NOEdXR1hkbFByMklhTkJIRlBkWGRSYVN3UVN1bEZKR0hqNmc2WHVvM2Z6eXFVMVhRZlpnY3M5ZUlkR2NicUZPYUNiTjdDMjFHZG5ZVkl5bDBabTlIUzlZQ3Y5NjFFQm96WmJmX2NXMXllN2JFLVQ1TEk?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/25/king-charles-iiis-christmas-speech-calls-compassion-age-rapid-tech/"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/25/Britain_Royals_Christmas_75998_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Japan defense minister admits communication failures as army death scandal widens",
-   "age": "8h",
-   "s": [
-    "AP",
-    "Washington Times"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQamZ5NTZ5R0FCNDkwR3JYRlZsYVdZaHRxcng1anF2cThqT1poWnFZNzFpMmRVc3ZwenV2a0ZKbTdFb3I3YnltRkdPODduM3lQWWRiRnN5eFFPUWpLeUlKRWtETVI2TlhpRmNLNGZRZU4zX0U1N2NsaTBWaXVPWkRpTW1tUUV3UW45ckU5dkZ2NGI5VTBBeXpuWDJUbVN4V1U4Znc?oc=5",
-    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/25/japans-defense-minister-shinjiro-koizumi-admits-communication/"
-   },
-   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/17/Japan_Military_Arrest_56586_s1440x913.jpg?155af80d167047ed9d3fc1efe62af4b4450e72ff",
-   "imgBy": "Washington Times"
-  },
-  {
-   "t": "Trump Will Reluctantly Sign Chip-Export Bill",
-   "age": "9h",
-   "s": [
-    "Washington Examiner",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/policy/economy/4844675/china-threatens-retaliate-trump-sign-chip-restriction-bill/",
-    "Wall Street Journal": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
-   },
-   "img": "https://images.wsj.net/im-75803742",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "King Charles warns AI must not eclipse humanity in Christmas message",
-   "age": "9h",
-   "s": [
-    "Reuters",
-    "BBC"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e398/live/00d95250-0076-11f2-857b-116d6e26972c.jpg",
-   "imgBy": "BBC"
-  },
-  {
    "t": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
-   "age": "11h",
+   "age": "23h",
    "s": [
     "Breitbart",
     "The Hill"
@@ -348,18 +288,18 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Ukraine and Russia trade blame over violations as Christmas truce begins",
-   "age": "16h",
+   "t": "Trump says he\u2019ll sign chip export bill, but \u2018details\u2019 are up to him",
+   "age": "1d",
    "s": [
-    "Reuters",
+    "The Hill",
     "Wall Street Journal"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5",
-    "Wall Street Journal": "https://www.wsj.com/world/russia/ukraine-russia-begin-fragile-christmas-truce-02d825ae?mod=rss_worldnews"
+    "The Hill": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
+    "Wall Street Journal": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
    },
-   "img": "https://images.wsj.net/im-61695458",
-   "imgBy": "Wall Street Journal"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831961231-e1798155656449.jpg?w=900",
+   "imgBy": "The Hill"
   }
  ]
 }
