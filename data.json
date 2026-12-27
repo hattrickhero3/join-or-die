@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 26, 12:38 UTC",
+ "updated": "Updated Dec 27, 00:42 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,15 +114,31 @@
  },
  "stories": [
   {
-   "t": "Russia hits Kyiv after Christmas truce ends as Finland probes suspected Russian airspace breach",
+   "t": "Three children, one woman killed in Florida mass stabbing",
    "age": "1h",
    "s": [
-    "New York Times",
+    "The Guardian",
+    "Reuters",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
+    "Reuters": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/a47f37d2a695d1d59a6db039b38544ae09895243/421_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=bf5cef6feb3c0ad09e32bfc5986c3412",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+   "age": "4h",
+   "s": [
+    "Reuters",
     "NPR",
     "AP"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+    "Reuters": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
     "NPR": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
     "AP": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
    },
@@ -130,175 +146,145 @@
    "imgBy": "NPR"
   },
   {
-   "t": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-   "age": "1h",
+   "t": "Iraq puts security forces on highest alert after militia threat",
+   "age": "5h",
    "s": [
-    "NPR",
+    "Reuters",
+    "Washington Examiner",
+    "The Hill"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
+    "The Hill": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26352459227873-e1798296658862.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "A Boko Haram raid kills 56 Chadian soldiers",
+   "age": "9h",
+   "s": [
+    "Washington Examiner",
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
+    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
+    "NPR": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
+   "age": "3h",
+   "s": [
     "Reuters",
     "BBC"
    ],
    "u": {
-    "NPR": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
-    "Reuters": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
    "imgBy": "BBC"
   },
   {
-   "t": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "age": "7h",
-   "s": [
-    "Reuters",
-    "Breitbart",
-    "The Hill"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/25/finland-claims-russian-cruise-missile-shot-down-over-its-territory/",
-    "The Hill": "https://thehill.com/homenews/6302150-finland-shoots-down-russian-missile/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26323487137385-e1798203328761.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-   "age": "11h",
-   "s": [
-    "AP",
-    "The Hill",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5",
-    "The Hill": "https://thehill.com/policy/international/6302231-pope-leo-christmas-address/",
-    "NPR": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26359415394752-e1798214982930.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Previously deported illegal migrant wanted in fatal hit-and-run that killed dad of four in Texas",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "Fox News"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/26/us-news/illegal-migrant-david-vazquez-solis-wanted-in-fatal-hit-and-run-that-killed-father-of-four-in-texas/",
-    "Fox News": "https://www.foxnews.com/us/previously-deported-illegal-migrant-wanted-fatal-hit-and-run-killed-father-four-texas"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153086122.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Bangladesh\u2019s ousted leader Hasina to return home Monday as tensions rise in the country",
-   "age": "4h",
-   "s": [
-    "New York Post",
-    "AP"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/26/world-news/bangladeshs-ousted-prime-minister-sheikh-hasina-to-return-after-exile/",
-    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153081392.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "US warship spotted off Cuba as fears of military strike mount",
-   "age": "6h",
-   "s": [
-    "Reuters",
-    "The Hill"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-    "The Hill": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
-   "age": "11h",
-   "s": [
-    "Fox News",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "Fox News": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
-    "Wall Street Journal": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews"
-   },
-   "img": "https://images.wsj.net/im-80018340",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-   "age": "12h",
-   "s": [
-    "Reuters",
-    "AP"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXFlTDFXaEpXdzBEWUdXQkRGTHVRYjFNWDFqTUpNVldFbkwxNGQybVNBTnN5ZTNfSnBDV2lGSEFmalZ1TkprQ2k1bzRyMldQNTA4dkw2cl9sdi1ndEl0TDRWMXdfZjFMa2NxenE3b3VPWU91NzFQTzJfeU1NWENYQVZSMGNaX2ctalkzbFhVaUFqcFk0c2VOZUpDMlRhRW1y?oc=5"
-   }
-  },
-  {
-   "t": "Storms are still disrupting travel as the holidays provide no break from winter\u2019s grasp",
-   "age": "15h",
+   "t": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
+   "age": "3h",
    "s": [
     "AP",
     "NPR"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5",
-    "NPR": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+    "AP": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanhYNmVoWjRDUFJFQ0dtNElFZFRjM3ZzenNiN1RwN2NwWXpFb3B5UXpYY19WLS1iYlNpVGRzOGVTWG1Hbm5mbDhzTk9ZeHIxdzFvY2VrNlpYWDdBTzBERU05NlVnMFVLVmhITC1vTU55UEpGV1NnbnVmUE95eG40R2s1aXBBWTlpajlsbk8zM2RLWmdWaFJlbVlWd0lyNFlwQkZaN2JULU9XQmh2bDZJTEhSVQ?oc=5",
+    "NPR": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8276x5517+0+0/resize/8276x5517!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1a%2Fc8%2F7eb07f224a879d1fcf50ce5decb1%2Fap26358752198914-1.jpg",
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6000x4000+0+0/resize/6000x4000!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F33%2Ff4f9e7fe4f24b9d53570fced2901%2Fap26360445108592.jpg",
    "imgBy": "NPR"
   },
   {
-   "t": "Trump shares Christmas message on crime, midterm losses",
-   "age": "18h",
+   "t": "Brazil retirement home fire kills at least 14 on Christmas Day",
+   "age": "3h",
    "s": [
-    "The Hill",
-    "Breitbart"
+    "Fox News",
+    "Reuters"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6302343-trump-shares-christmas-message/",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/25/trump-issues-christmas-message-focused-on-crime/"
+    "Fox News": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
+    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831704032-e1798221292674.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1",
+   "imgBy": "Fox News"
   },
   {
-   "t": "Trump, first lady field NORAD Santa Tracker calls from Mar-a-Lago",
-   "age": "23h",
+   "t": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
+   "age": "4h",
    "s": [
-    "Breitbart",
+    "Washington Examiner",
     "The Hill"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/entertainment/2026/12/25/34429172watch-trump-and-the-first-lady-field-calls-from-kids-wondering-when-santa-will-arrive/",
-    "The Hill": "https://thehill.com/homenews/administration/6301880-trump-melania-santa-tracker-calls/"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/",
+    "The Hill": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358820448081-e1798152665361.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/04/AP25322055126134-e1776165835960.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Trump says he\u2019ll sign chip export bill, but \u2018details\u2019 are up to him",
-   "age": "1d",
+   "t": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "age": "5h",
    "s": [
-    "The Hill",
-    "Wall Street Journal"
+    "Fox News",
+    "Reuters"
    ],
    "u": {
-    "The Hill": "https://thehill.com/homenews/administration/6301918-trump-chip-export-controls-signature-details/",
-    "Wall Street Journal": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews"
+    "Fox News": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts",
+    "Reuters": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26358831961231-e1798155656449.jpg?w=900",
+   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/serbia-blast-2.jpg?ve=1&tl=1",
+   "imgBy": "Fox News"
+  },
+  {
+   "t": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
+   "age": "7h",
+   "s": [
+    "Breitbart",
+    "AP"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/europe/2026/12/26/ukrainians-use-ground-robot-to-evacuate-civilians-from-front-line-village/",
+    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5"
+   }
+  },
+  {
+   "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "age": "8h",
+   "s": [
+    "BBC",
+    "Reuters"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "US Navy warship spotted off the coast of Cuba",
+   "age": "10h",
+   "s": [
+    "Washington Examiner",
+    "The Hill"
+   ],
+   "u": {
+    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
+    "The Hill": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
    "imgBy": "The Hill"
   }
  ]
