@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 27, 00:42 UTC",
+ "updated": "Updated Dec 27, 12:40 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,86 +114,188 @@
  },
  "stories": [
   {
-   "t": "Three children, one woman killed in Florida mass stabbing",
+   "t": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+   "age": "16h",
+   "s": [
+    "AP",
+    "Washington Times",
+    "Daily Wire"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/russia-hits-kyiv-missiles-christmas-truce-ends-killing-1/",
+    "Daily Wire": "https://www.dailywire.com/news/russia-renews-strikes-on-kyiv-immediately-after-christmas-truce-ends"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Finland_Russia_Ukraine_War__1881_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
    "age": "1h",
    "s": [
-    "The Guardian",
+    "BBC",
+    "Reuters"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Drone that crashed in southeastern Poland was likely Russian, Polish minister says",
+   "age": "2h",
+   "s": [
+    "AP",
+    "Reuters"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5"
+   }
+  },
+  {
+   "t": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "age": "2h",
+   "s": [
     "Reuters",
+    "BBC"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6ece/live/4fb2e660-01cb-11f2-857b-116d6e26972c.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Coinbase says hackers exploited bug to steal corporate cash",
+   "age": "3h",
+   "s": [
+    "New York Post",
+    "Reuters"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/27/business/coinbase-says-hackers-exploited-platform-bug-to-steal-small-amount-of-corporate-cash/",
+    "Reuters": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZG5RcHp2MGN4WWRwUFVHenktWHhSUndiNVlOX3ptZzBHSnhsRENqcEJ3czY5Y0V6MnhrX0dFdEd0dldna0JneDNMdkZLb0JXM08xaWpYZVdBaEpiS1dmSWk1dnctVU5tcU9iRS1WNlB6czV5ZThSLWpPNmVHeldNS1JRVnB5WG9YbGw4Z2djeWhYQjEycUlXdUtHZDl2cHpXUE9CbkxyUUpKdVo2Q2c?oc=5"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fcrop-42883131.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+   "age": "6h",
+   "s": [
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRTB5bnEwSXBpRGFBSy1fVkFqZ2Z1QnB3N0NSNnFHVGJITlBiTlk3T0w2OFdyY2lQWEdkdVhyQ1kzb1pSNC1ZNGdZTXpJX3dLQnFMN2diZmFTVUFGZXRUX1pMQ1V0M2NfLTJLS3MwaDZRWjZhdXNaQzVnSy1XY3IySk1Rb29XX3RrRG1V?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/israel-says-targets-hezbollah-official-first-strike-near-lebanese/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/APTOPIX_Lebanon_Hezbollah_Protests_32_55_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Iraq puts security forces on highest alert nationwide after Kataib Hezbollah threats",
+   "age": "7h",
+   "s": [
+    "New York Post",
+    "Reuters"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/27/world-news/iraq-puts-forces-on-highest-alert-after-militia-warns-residents-near-us-embassy-to-leave/",
+    "Reuters": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaWg5RkZ5b0hKQnZaYUtNeE0zSHR1WTVDRElMWGltNkVscUtxaW5mYlRTTEFXcjJpOXFFTk9UNjdINUlDbENRY2ZYZFFhdEVTdUFzR3lLZVI0Zkt6UmNpWW5rd3BRdmdDSnpjYk40OE8wdzI4bk44dmZwSzhpWTlnbGZBdTVzanZJOXludU1oZTdDVFRHVHR0UXkwY3p5SEdMd2Myb0Z2Z1o4a2U3bjBzbXFjTkV6ZTV3SWs5RGE2T1BGQ1lKT2c?oc=5"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-3w9lyuvwm-1798349259530.jpg?quality%3D90%26strip%3Dall%261798331346",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "age": "8h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMjUtS3hrMmkzZVNaWWRjNUFuX3YtN0U0QUxpaTZJMzJ5Mlh3VVhXRDYwZzBEekE4RnFpN1pWZGYtN1lrNW1GQk9sVmFHTWNXbWpCS3NpV1Y3bVlrWExQaHNoTkhVRzBmSmpLVzFXY2tHUkR4a0p0RzNxRUZQQ01QeWdRNGNoT0pBSnV3UEJiajB2MjhxZnhGN2xVR01lYjMx?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3744+0+0/resize/5616x3744!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F83%2F0d%2Fe5d180e34231936c728a20a1bd2e%2Fap26360760612942.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+   "age": "9h",
+   "s": [
+    "Reuters",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+    "Wall Street Journal": "https://www.wsj.com/articles/china-industrial-profit-growth-slows-in-november-915ab46c?mod=rss_worldnews"
+   }
+  },
+  {
+   "t": "A Denver Post photo fuels new doubt over Pat Bryant fumble that sank the Broncos in loss to Bills",
+   "age": "11h",
+   "s": [
+    "The Guardian",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/sport/2026/dec/26/nfl-broncos-bills-pat-bryant-fumble-photo-controversy",
+    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSTh5TnlNMEh5R3VZeEtvT2dsOVlhSTdWbzJuTjNsVE04bE5ZWUJWUllCWjRGM1NvMXgxWWc3a1VPS2ZLeU93R1Mzdk1Tc1dHR1REOUdHSDZacDFvOEllMDZuUjlmMTZXVHBrZzdkNFFXUjFHYjRzdDhrTWQwSW0xZ3dKbjBvUjJnVGRJZ0FuTFltVkNPRWZkZXVZRElwSGstR2lSWQ?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/a204591d4dcc086a661b8dae7248754a37f9eabe/191_0_1912_1530/master/1912.jpg?width=140&quality=85&auto=format&fit=max&s=4178c9ade89df1394c645c24c09a8ed4",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Three children are among 4 killed in a stabbing at an apartment in Florida",
+   "age": "12h",
+   "s": [
+    "The Guardian",
     "AP"
    ],
    "u": {
     "The Guardian": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
-    "Reuters": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
     "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUmRySTdCamd2MEZHOGxDbmFpbXJSdHFiMUZHYXJZS2xJUXNxMnpSbUVDeVlLSkcwZ21PTmJjUmlYbFFQUjE3NEJ3WE5IWTE1ajRRajctOENSZ2ZmcWVkNW5hZXYxSjRnUXVzamppb1ZaMzRlTnBqRkkzaTZVcDh4cFVhU0pkZFBUWHlwcDNzdkMxNmRQTDdwWlVZUjF0OGZ1M3hiaWZycw?oc=5"
    },
    "img": "https://i.guim.co.uk/img/media/a47f37d2a695d1d59a6db039b38544ae09895243/421_0_2107_1686/master/2107.jpg?width=140&quality=85&auto=format&fit=max&s=bf5cef6feb3c0ad09e32bfc5986c3412",
    "imgBy": "The Guardian"
   },
   {
-   "t": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-   "age": "4h",
+   "t": "Kwanzaa marks 60 years as Detroit and other cities plan public celebrations",
+   "age": "12h",
    "s": [
-    "Reuters",
-    "NPR",
-    "AP"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5",
-    "NPR": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
-    "AP": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFZGQ1ctZkJzTk5idFBDOUlVTVBaVjdwNEFEc3RUaHM1cEgyZFg3WnhjSHZmdEFlOUxWU1kyUmJ3YkVHM3VybWYwLXdlNjYxSnpKRXJBRHh4ZVYwTVE5NWNJUl9oN1N2LTN1aWVtcUx4X0JxVTJaWWlyZjJhRkFqd0NKTDI5Nm5RRUlRaGZFMGNhOEZncjhrNTFDZVNGTXVVWGtXQ3FwdGpNVHNvODhTWHY2SQ?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe3%2F36%2F4161e39e439f88a79dd3e3b79d62%2Fap26357481161146.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "Iraq puts security forces on highest alert after militia threat",
-   "age": "5h",
-   "s": [
-    "Reuters",
-    "Washington Examiner",
-    "The Hill"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4844887/iraq-deploy-security-force-highest-alert-militia-threat-us-embassy/",
-    "The Hill": "https://thehill.com/policy/international/6302624-iraq-security-force-response-baghdad/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26352459227873-e1798296658862.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "A Boko Haram raid kills 56 Chadian soldiers",
-   "age": "9h",
-   "s": [
-    "Washington Examiner",
     "AP",
-    "NPR"
+    "Washington Times"
    ],
    "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4844839/boko-haram-kill-56-chad-soldiers-deadly-raid/",
-    "AP": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-    "NPR": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+    "AP": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHRqUkdySEZrdlNqZ2RsUkxSc3N5bDZ2ZFhmdDNrTHVscXdCTU1EeUs4R1llR3B4bG1Lbnd1RkZYb2FrVlZXeDdfM1dPazZuR2QzeU44T3FIeHktX2QzS1JHWWdURU9SNE5GWjVWLVNPcWEyR1RCWDE1MWlDaFBMay1MaDdMYWJuVUl0dVRYeFZNZUd0ODAyOGxqZS1rRDBJczRZcTh6Zw?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/60-years-kwanzaa-detroit-philadelphia-cleveland-atlanta-plan-public/"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2000x1333+0+0/resize/2000x1333!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F9b%2F5a%2F3fb4924f4ba89b80d1b3ee67aadf%2Fap26360319236327.jpg",
-   "imgBy": "NPR"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Kwanzaa_Sixty_Years_6_13__s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-   "age": "3h",
+   "t": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
+   "age": "14h",
    "s": [
-    "Reuters",
-    "BBC"
+    "AP",
+    "Washington Times"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-    "BBC": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    "AP": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR2hUdDIzbmthVFdXLTh6N3BsVU52d3F2LTJPUzE4SGYwSWlLUUJpRlhsQURrcmJhRUNRLVpRXzdkNHJUOXA2WmxhOEpGU2ZKYjYzRW15MTFGSk53cGdOdW9TOFlKTXY4ZmNhOUxjME9sdnZUOU1VREhudGRoNm5BZjZocmZRYWtpQjloNVc2RHVIcUs1VjBKMUl3?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/cold-dark-christmas-runners-honor-38-dakota-men-executed-1862/"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-   "imgBy": "BBC"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Dakota_38_Ceremonial_Run_76_4__s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
    "t": "Israeli fire kills at least 10 people in Gaza, and other Mideast news",
-   "age": "3h",
+   "age": "15h",
    "s": [
     "AP",
     "NPR"
@@ -206,82 +308,98 @@
    "imgBy": "NPR"
   },
   {
-   "t": "Brazil retirement home fire kills at least 14 on Christmas Day",
-   "age": "3h",
+   "t": "European security body breaks leadership stalemate that could hamper monitoring in Ukraine",
+   "age": "16h",
    "s": [
-    "Fox News",
-    "Reuters"
+    "AP",
+    "Washington Times"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/world/fire-rips-through-retirement-home-killing-14-christmas-day",
-    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5"
+    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaUtYbnVJVkRyWVAwRmVoMGx5ZEM3Vzltc0JjajhYdDdSSHJsalE5LTJpVGFQQ2xXbnZQMUdSTXE0eWJJWG0zd2Z5c3BEVWxnVVY5bkNjekR6YW9GSlR1NXFpM3lCem9XQS1GVFF5d09PTFlaTVJseDBydjJPQTNhMDhHaTFHd3U3UUFWVFVpYXIzQ3JBR2JxSm5OdE0zWkV5OVBTbjA2Rk9TaHFWeEp3?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/european-security-organization-breaks-leadership-stalemate-could/"
    },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/brazil-retirement-.png?ve=1&tl=1",
-   "imgBy": "Fox News"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Austria_OSCE_48168_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Texas secures $75 million settlement from Roblox in child safety lawsuit",
-   "age": "4h",
+   "t": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts",
+   "age": "16h",
    "s": [
-    "Washington Examiner",
-    "The Hill"
+    "AP",
+    "Washington Times"
    ],
    "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/justice/4844920/texas-win-75-million-settlement-roblox-child-safety-lawsuit/",
-    "The Hill": "https://thehill.com/policy/technology/6302717-texas-secures-75-million-settlement-from-roblox-in-child-safety-lawsuit/"
+    "AP": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFp1X3R5cktqd3M2SkNlbjRjd19nWjZEQlRBcndGOFRnb21xZGFDSk9Iek9zWlN6VXBjUkEtM3Y2ejFZMXhDdTZVNVFzUGRKNlNIeXVNT1A5RDQ1UnBhM3FFdUxNQnFSMktVd2tKV2VKbElWbl9UeWdsN0xPUjN4Z1pXMktSRHZr?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/weekend-pause-violent-storms-skies-reload-early-week-impact-east-west/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/04/AP25322055126134-e1776165835960.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/California_Extreme_Weather_53776_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-   "age": "5h",
+   "t": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
+   "age": "17h",
    "s": [
-    "Fox News",
-    "Reuters"
+    "AP",
+    "Washington Times"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/us/serbian-presidential-frontrunner-says-too-soon-blame-russia-deadly-blasts",
-    "Reuters": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5"
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaXJYUWxGeWhzRHVGNm5fVXVNVDdnZkdnR21kSmhjdmNCNFN3NHBQa09MZWVIaW56OEVCbUZlZDVkSW15SkVRQ184NVBDSjRNZWhjR185cnJnQWxBblQ5dmg5X0VwVU51MkQtVk5tek1BN3RRSGFrMVNRQWd5b3VQU05Md24yZUU1dV9BN0RObjBYd1RISGNhSg?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/20-women-killed-second-nigeria-stampede-christmas-food-distribution/"
    },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/1200/675/serbia-blast-2.jpg?ve=1&tl=1",
-   "imgBy": "Fox News"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Nigeria_Stampede_76335_s1440x664.jpg?74148064d18cf64fcacaeba34253dc995cc8c7dd",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village",
-   "age": "7h",
+   "t": "Mississippi Waffle House shooting on Christmas morning leaves 1 dead, 1 wounded",
+   "age": "19h",
    "s": [
-    "Breitbart",
+    "Washington Times",
+    "Breitbart"
+   ],
+   "u": {
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/mississippi-waffle-house-shooting-christmas-morning-leaves-1-dead-1/",
+    "Breitbart": "https://www.breitbart.com/2nd-amendment/2026/12/26/one-dead-one-wounded-after-christmas-day-shootout-waffle-house/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2025/07/03/Restaurants-Egg_Prices_95173_s1013x676.jpg?bf37dd43ac7612c5905e7f3ba2ac5323440c7388",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Fox hunts are a contentious post-Christmas tradition in Britain",
+   "age": "20h",
+   "s": [
+    "Washington Times",
     "AP"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/26/ukrainians-use-ground-robot-to-evacuate-civilians-from-front-line-village/",
-    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5"
-   }
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/fox-hunts-contentious-post-christmas-tradition-britain/",
+    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNM0F1VmFPU3ZLUWRZQUFvdHQ0T2dHd3R4ekp6ZEhBTVN5NGZpbjA4ZTFIemNTbW5mNHU5OW5VSGZzYVRBUVo0MjE5Mjd2cUF5bUJacTR4Q2pHZ1RTYkVNYWdzdFR5U1RLZFpncHE4NGs1blRZN2ZKaHhfWVJBbFd5Vnl3elpsUFpaWDVHa2NITE83dVk?oc=5"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/26/Britain_Fox_Hunting_689_7_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
-   "age": "8h",
+   "t": "Bangladesh\u2019s ousted leader Hasina to return home Monday as tensions rise",
+   "age": "23h",
    "s": [
-    "BBC",
-    "Reuters"
+    "Washington Times",
+    "AP"
    ],
    "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5"
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/26/bangladeshs-ousted-leader-hasina-return-home-monday-tensions-rise/",
+    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObU52clE0eDVTQnRMYzB5cmhuVW9XU0xQdGtaMnFnbC13ZWhyQUNpUm1hMnFwcmJkQVJOZmdVSnN2V0NOMVdlcGVRaWhobWxaQUF2a2hyeTFHQ05wYXhHU2xzSy12M29FZjVqcDNRZzg0dWE3WWpqTXNDVGlwZXBKZVMxZ2JyZHlyby1pN1ZUSWlrZDVWazhxc1pDOEV6MUY3ZDNtWXZB?oc=5"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-   "imgBy": "BBC"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/03/Bangladesh_Sheikh_Hasina_6_786_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "US Navy warship spotted off the coast of Cuba",
-   "age": "10h",
+   "t": "US warship spotted off Cuba as fears of military strike mount",
+   "age": "23h",
    "s": [
-    "Washington Examiner",
+    "Reuters",
     "The Hill"
    ],
    "u": {
-    "Washington Examiner": "https://www.washingtonexaminer.com/policy/defense/4844826/cuba-spot-us-navy-warship-off-coast-over-christmas/",
+    "Reuters": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
     "The Hill": "https://thehill.com/policy/defense/6302499-us-navy-warship-spotted-cuba/"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP21162694860096-e1798257635620.jpg?w=900",
