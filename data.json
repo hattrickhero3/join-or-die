@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 29, 01:12 UTC",
+ "updated": "Updated Dec 29, 12:48 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,44 +114,24 @@
  },
  "stories": [
   {
-   "t": "One dead, five wounded, after shooting at Sikh temple in California",
-   "age": "1h",
+   "t": "Several dead as powerful storm hits East Coast with rain and snow",
+   "age": "4h",
    "s": [
-    "New York Times",
-    "The Guardian",
-    "Washington Post",
-    "Reuters"
+    "New York Post",
+    "Washington Times",
+    "AP"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/28/shooting-sikh-temple-california-leaves-six-people-hospitalized/",
-    "Reuters": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5"
+    "New York Post": "https://nypost.com/2026/12/29/us-news/east-coast-storm-leaves-several-dead/",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/28/several-dead-powerful-storm-hits-east-coast-rain-snow/",
+    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5"
    },
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-temple-shooting-pfgb/28nat-temple-shooting-pfgb-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Here\u2019s what to know about the US military strikes on Cuba",
-   "age": "3h",
-   "s": [
-    "NPR",
-    "AP",
-    "Reuters",
-    "Wall Street Journal"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
-    "AP": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
-    "Reuters": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5",
-    "Wall Street Journal": "https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_worldnews"
-   },
-   "img": "https://images.wsj.net/im-97494742",
-   "imgBy": "Wall Street Journal"
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153241866.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
   },
   {
    "t": "Trump on Cuba: \u2018We may go all the way\u2019",
-   "age": "1h",
+   "age": "12h",
    "s": [
     "The Guardian",
     "The Hill",
@@ -166,68 +146,120 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+   "t": "Satellite imagery shows damage to Cuban military targets in Havana after US airstrikes",
    "age": "1h",
    "s": [
     "New York Post",
-    "BBC",
-    "Breitbart"
+    "Fox News"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/28/opinion/kudos-to-trump-for-his-limited-strike-on-cuba/",
-    "BBC": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-    "Breitbart": "https://www.breitbart.com/national-security/2026/12/28/images-havana-show-limited-damage-trump-cuba-strike/"
+    "New York Post": "https://nypost.com/2026/12/29/us-news/satellite-imagery-shows-damage-to-cuban-military-targets-in-havana-after-us-airstrikes/",
+    "Fox News": "https://www.foxnews.com/us/satellite-imagery-reveals-damage-us-airstrikes-cuban-military-targets-havana"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
-   "imgBy": "BBC"
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153248707.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
   },
   {
-   "t": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-   "age": "13h",
-   "s": [
-    "NPR",
-    "Wall Street Journal",
-    "AP"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-    "Wall Street Journal": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
-    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5"
-   },
-   "img": "https://images.wsj.net/im-06174696",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Powerful US storms bring heavy rain and snow to the East and West coasts",
+   "t": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
    "age": "1h",
    "s": [
-    "New York Times",
+    "AP",
+    "New York Post"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ1FDRmQ1X3ljeS1GOE5faTVfNHNyTmpMSkRreHB0Z1pUcURGSnBEdjdpaE9QT3BxeHJJWUJpZHVWd2JQUl9IRDRkTmJlV25RT1R0OERzN1FRaWNQS3g2aWlOZ0tRUC1xamt5R01uc3ZVOFRaSmNyd2h2RjZYd1hJVVFmNDdhdUNnSDFMRTFNSW1IWXprZnN3cw?oc=5",
+    "New York Post": "https://nypost.com/2026/12/29/world-news/russia-and-ukraine-set-to-swap-700-pows-as-kyiv-braces-for-major-missile-strike/"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153245589.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "'Harry Potter' TV series brings record audience to HBO",
+   "age": "3h",
+   "s": [
+    "New York Post",
+    "Reuters"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/29/entertainment/harry-potter-tv-series-brings-record-audience-to-hbo/",
+    "Reuters": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSGFkZ2IzRFhLOUE0YXkwZ2xCT0diQkgwSHY0enJEbEkxRlpmT3A2cks3TnBoTW1nbW9fanRMUVE1WWRqNDYtWFptckFnbEhmcmlHMjRpcjFlbTJTTVAwRlpKclpoZjZJVmNJajNBTWZjdzNUV2NQUklDelZpdjBUWFpqazNPeUNMaVhTYTMyTUlUNEJVQ3lwUnlSNVIweUxrT09ySFFsQ21fSlRO?oc=5"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-ospg60c85-1798535765249.jpg?quality%3D90%26strip%3Dall%261798517795",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Illegal immigrant accused of Texas murder had lengthy criminal history and deportation order: DHS",
+   "age": "3h",
+   "s": [
+    "New York Post",
+    "Fox News"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/29/us-news/texas-murder-suspect-is-an-illegal-immigrant-with-lengthy-criminal-history-dhs/",
+    "Fox News": "https://www.foxnews.com/us/illegal-immigrant-accused-texas-murder-lengthy-criminal-history-deportation-order-dhs"
+   },
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153243874.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza\u2019s Health Ministry says",
+   "age": "5h",
+   "s": [
+    "NPR",
     "AP"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
-    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5"
+    "NPR": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza",
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5"
    },
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7668x5112+0+0/resize/7668x5112!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Ff2%2Fe3%2F71bd224342a0819f573f200b12a9%2Fap26361614400561.jpg",
+   "imgBy": "NPR"
   },
   {
-   "t": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
-   "age": "3h",
+   "t": "Shooting at a Sikh temple in California leaves 1 victim dead, 5 injured",
+   "age": "12h",
    "s": [
-    "Reuters",
-    "Washington Examiner"
+    "The Guardian",
+    "Washington Post"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/senate/4846033/democrats-plot-war-powers-showdown-trump-cuba-strikes/"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/28/shooting-sikh-temple-california-leaves-six-people-hospitalized/"
    },
-   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/121826_WEX_SENATE_DEMOCRATS-10-e1797623273873.jpg?w=1024",
-   "imgBy": "Washington Examiner"
+   "img": "https://i.guim.co.uk/img/media/778f7afcec00ad0acbe981eba98c12ba790ea141/522_0_6096_4877/master/6096.jpg?width=140&quality=85&auto=format&fit=max&s=c658de8cd8f0245c83e53c2a2e499527",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Putin admits Russian missile crossed into Finland last week in an \u2018unintentional\u2019 incident",
+   "age": "12h",
+   "s": [
+    "Washington Times",
+    "AP"
+   ],
+   "u": {
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/28/putin-admits-russian-missile-crossed-finland-last-week-unintentional/",
+    "AP": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWWZoZ1pWZThpV09ZWmxxdTB0azBGdmd6dGJmdU16QldhVG0tcVJ4YTl3NVd2WnRwM05qTFQzdFFyTy1mYzA5ZjJXMmRmNXZsaTdWc1dKLWRnOGNYZnYzSGZvYlkyWFdRbmJkcTlpZTM5R05ORVVBcTk2QmdaQWRaaTN6VXhRZXE1cmdleTZXNXNyUQ?oc=5"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/28/Russia_Putin_66239_s1440x1035.jpg?c237ab4493022c805e3165984ccf081e4505741b",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Awoken by the sounds of explosions, Cubans fear what will come next after US attack on Havana",
+   "age": "15h",
+   "s": [
+    "AP",
+    "Washington Times"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUzNkQXY1UjhZZE1KYURKOVVpMjA1VVV6UGlvRDRuYVBGaEJBcGpPdnZLODFJUzRFczFJTWpCV1BtZ2FTQkFLd1ZiSUdsOUVUdmxjbjNBeUNGOEhmTnlkTHplcVFMbWxLSWZfaWRxMXdWY1VYaHJ3WHhtaDlmLXlKYWdsOThEc3dqczlZdDJlU3o?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/28/awoken-sounds-explosions-cubans-fearing-come-next-us-attack-havana/"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/28/APTOPIX_Cuba_US_28134_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
    "t": "Trump administration asks Supreme Court to lift block on homelessness program overhaul",
-   "age": "5h",
+   "age": "16h",
    "s": [
     "Washington Post",
     "The Hill"
@@ -240,46 +272,46 @@
    "imgBy": "The Hill"
   },
   {
-   "t": "China, Russia condemn \u2018unlawful\u2019 Cuba strike, pledge support",
-   "age": "7h",
+   "t": "What to know about how new US chip export curbs would impact China and the world",
+   "age": "18h",
    "s": [
-    "Axios",
-    "The Hill"
+    "AP",
+    "Washington Times"
    ],
    "u": {
-    "Axios": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
-    "The Hill": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/"
+    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcTQwa0FVWFBuR2tyZWNGYjlxSWNiaW8zTFJmbUprVkN3T3V0SFFZalhVNzBiMkt5c280U1BMdU1FZG1EUUNFLVNLYUR1ZWJVX21xc193MVBnTUN0UEhDZFE5WTRjT1FmUXEtVTlXekZWa3NYTU0tcjZsVzZhdWwwWTNiLWpKbVhfWUI3NmpoNHo4S0k?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/28/know-new-us-chip-export-curbs-would-affect-china-world/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Fallout_Mitchell_AP-Pool_AndresMartinezCasares.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/28/China_US_Export_Controls_21858_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-   "age": "20h",
+   "t": "Russian strikes on Ukraine kill 4 and bring new blackouts ahead of planned ceasefire",
+   "age": "18h",
    "s": [
-    "Breitbart",
-    "Axios"
+    "AP",
+    "Washington Times"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/27/vance-bessent-sent-iran-secret-letter-urging-direct-talks-avoid-escalation/",
-    "Axios": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"
+    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUmN6S19qZW5tanA2emt4RmJ0UXc3X1p5ZFBJSDloRmRQSjJhOHUzQUxxWnpUcHlFTWMzYzY1Y3hsbXM0WEVKb1pwT3lpZUx0R1RMRnROOUNEZWI4M1gteHpXM1YtdGk3aGNVX1BxbF8yY1lKZWZGZUoxUkdoYlppMUZFNlg4cldDNWQwUWtLQnhBRGVXdVo0?oc=5",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/28/russian-strikes-ukraine-kill-four-bring-new-blackouts-ahead-planned/"
    },
-   "img": "https://images.axios.com/dixW1wqjBEBJ-o0SGYi3eLXivLE=/0x0:7573x4260/1366x768/2026/12/27/1798393757938.jpeg",
-   "imgBy": "Axios"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/28/APTOPIX_Russia_Ukraine_War_73346_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Israel Kills Top Hezbollah Military Commander in Lebanon",
-   "age": "1d",
+   "t": "Early official tally confirms Students List candidate Saicic won Serbia presidency",
+   "age": "19h",
    "s": [
-    "Wall Street Journal",
-    "Axios"
+    "Washington Times",
+    "AP"
    ],
    "u": {
-    "Wall Street Journal": "https://www.wsj.com/world/middle-east/israel-kills-top-hezbollah-military-commander-in-lebanon-33124301?mod=rss_worldnews",
-    "Axios": "https://www.axios.com/2026/12/26/israel-targets-hezbollah-commander"
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/28/early-official-tally-confirms-students-list-candidate-saicic-won/",
+    "AP": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPS0pkT2E2UENpRzBnelVqUTgxYVFtLXRQMWs4WDFTVXZIekc4RTNiNWwxT1NQTVJ6WlFuX1dEbTBZam9ELVhGdWRadDlaS1dYbXZuZkZMcHdCOVNzQjJtTGVyNmFrdzdFdTJsRkJPQnF2VGloRXZWOXRBQVRuZXdMMm9Dc1o2UzdCN1lDLWhjM1AxSjFSWVJyeEllYVpzLUlKLUE?oc=5"
    },
-   "img": "https://images.wsj.net/im-53478494",
-   "imgBy": "Wall Street Journal"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/28/Serbia_Election_838_3_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   }
  ]
 }
