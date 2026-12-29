@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 28, 12:48 UTC",
+ "updated": "Updated Dec 29, 01:12 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,17 +114,83 @@
  },
  "stories": [
   {
-   "t": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "t": "One dead, five wounded, after shooting at Sikh temple in California",
+   "age": "1h",
+   "s": [
+    "New York Times",
+    "The Guardian",
+    "Washington Post",
+    "Reuters"
+   ],
+   "u": {
+    "New York Times": "https://www.nytimes.com/2026/12/28/us/sikh-temple-shooting-california.html",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/28/shooting-sikh-temple-california-leaves-six-people-hospitalized/",
+    "Reuters": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5"
+   },
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28nat-temple-shooting-pfgb/28nat-temple-shooting-pfgb-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Here\u2019s what to know about the US military strikes on Cuba",
+   "age": "3h",
+   "s": [
+    "NPR",
+    "AP",
+    "Reuters",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+    "AP": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
+    "Reuters": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5",
+    "Wall Street Journal": "https://www.wsj.com/politics/national-security/what-we-know-about-the-u-s-strike-on-cuba-53766649?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-97494742",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Trump on Cuba: \u2018We may go all the way\u2019",
+   "age": "1h",
+   "s": [
+    "The Guardian",
+    "The Hill",
+    "Daily Wire"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+    "The Hill": "https://thehill.com/homenews/administration/6304225-trump-warns-cuba-military-strikes/",
+    "Daily Wire": "https://www.dailywire.com/news/cuba-will-be-free-trump-says-military-prepared-to-go-all-the-way"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26362541946365-e1798473055212.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Trump chose a limited strike on Cuba - but what comes next is unclear",
    "age": "1h",
    "s": [
     "New York Post",
+    "BBC",
+    "Breitbart"
+   ],
+   "u": {
+    "New York Post": "https://nypost.com/2026/12/28/opinion/kudos-to-trump-for-his-limited-strike-on-cuba/",
+    "BBC": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+    "Breitbart": "https://www.breitbart.com/national-security/2026/12/28/images-havana-show-limited-damage-trump-cuba-strike/"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e00f/live/9efd5c20-0309-11f2-857b-116d6e26972c.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "age": "13h",
+   "s": [
     "NPR",
     "Wall Street Journal",
     "AP"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/28/world-news/singapore-charges-megaspeed-over-alleged-illegal-transfers-of-nvidia-ai-chips/",
-    "NPR": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+    "NPR": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
     "Wall Street Journal": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=rss_worldnews",
     "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcXFtWTB6LUh2OWpMeXFMUXJYRVdROGdUbnAyOUZLOTByc2dJQ2pPaUJXd0lEdU15YjI0SDQ1U3Y4TVpseG1CaS1kZG5mamY2bEN2d2RaX2VMYjc1dWtVal9hTkRZSGVTMDU1S2lWd2NfdGFLd2t2NWVFYXNTLUxFOWE4eTU0M1NLWDFfVkI0X2NZY3dKS3p4ZlA4UlBDMXBmTUVHaC1qa1VMMkVZa1lj?oc=5"
    },
@@ -132,130 +198,64 @@
    "imgBy": "Wall Street Journal"
   },
   {
-   "t": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-   "age": "4h",
-   "s": [
-    "BBC",
-    "New York Times",
-    "The Hill",
-    "Axios"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "New York Times": "https://www.nytimes.com/2026/12/27/us/politics/trump-says-he-will-not-sign-ai-chip-bills.html",
-    "The Hill": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/",
-    "Axios": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Here\u2019s what to know about the US military strikes on Cuba",
+   "t": "Powerful US storms bring heavy rain and snow to the East and West coasts",
    "age": "1h",
    "s": [
     "New York Times",
-    "AP",
-    "Reuters"
+    "AP"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-strikes.html",
-    "AP": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5",
-    "Reuters": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWktidWwyWUhfU0ZING5zRGpfSDN1SmM5aDRVZmVhVFpzeUxUM3dMNVVlYTJHTWFsaElSa3ZzcWh2dHBPT1Y2dk5MWWkzUU9pWDBUeUhmeVM2ZFdTZU1CVG1OX1RzbE5VMWZkQ25FVlVNZ2ZIUmRURHB1enpZOVpydExkeUtnTmdkZXhZbmxLWQ?oc=5"
+    "New York Times": "https://www.nytimes.com/2026/12/28/weather/california-atmospheric-river-rain-snow-storm-tahoe.html",
+    "AP": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOHd3YlkzT0VkUHA2VVY3ZHk2WmhPMi1RVC1SY19SWF9Dd3ZZNDBpejRpbXRtUFY2eHdtUmQ3blpyM3ItZXhRcktxWUlZV0xRRXk5TjR6RHNoNXhnTDFsa0JoOWItZG9MeWNFcHBCNDR0T21MUlNJZkRxdkRLTklFUks3d1AyeFBLLUZTLQ?oc=5"
    },
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28cuba-live-wtk-0001/28cuba-live-wtk-0001-mediumSquareAt3X.jpg",
+   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28wea-castorm-vcwq/28wea-castorm-vcwq-mediumSquareAt3X.jpg",
    "imgBy": "New York Times"
   },
   {
-   "t": "Trump launches \u2018precision strike\u2019 in Cuba and more top headlines",
-   "age": "1h",
+   "t": "Cuba strikes spur Democrats to seek limits on Trump's war powers",
+   "age": "3h",
    "s": [
-    "Fox News",
-    "Breitbart",
+    "Reuters",
     "Washington Examiner"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/us/trump-launches-precision-strike-cuba-more-top-headlines",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/28/trump-announces-precision-u-s-missile-strike-on-cuba/",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4845203/trump-announces-precision-strike-against-cuban-military-targets/"
+    "Reuters": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWVhvZzkyWkJwallFSUVBUFBfeTJsR2R1MUxOcWZweGhEZi1vNFo0c0NUeFNVVWpPeUNjMjZSQTcxSmJOckstRTZlQU1pZWhvaHNEUGhNZDNRTGVIRTlZSU55d2ljVkpkcEx4RTFBRmFMaTFKOVlVZi1pNGdNM25HTS1qbkFGRnhnRFllekpEenktaGtuNE5SenU2REtsVjBsQl8xZ29rUkE0M3hCWWNJ?oc=5",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/senate/4846033/democrats-plot-war-powers-showdown-trump-cuba-strikes/"
    },
-   "img": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/524/trump4.jpg?ve=1&tl=1",
-   "imgBy": "Fox News"
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2026/12/121826_WEX_SENATE_DEMOCRATS-10-e1797623273873.jpg?w=1024",
+   "imgBy": "Washington Examiner"
   },
   {
-   "t": "Shooting at northern California Sikh temple leaves 6 hospitalized",
-   "age": "3h",
+   "t": "Trump administration asks Supreme Court to lift block on homelessness program overhaul",
+   "age": "5h",
    "s": [
-    "AP",
-    "The Guardian",
-    "Fox News"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
-    "Fox News": "https://www.foxnews.com/us/3-injured-shooting-california-skih-temple"
-   },
-   "img": "https://i.guim.co.uk/img/media/ac8d5f2e719a3dee971a5cb44a960b8fa97ca236/209_0_2088_1671/master/2088.jpg?width=140&quality=85&auto=format&fit=max&s=ef19254570c5750ae4fb62e27bf46d17",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "World reacts to US military strikes on Cuba",
-   "age": "1h",
-   "s": [
-    "Reuters",
-    "New York Times"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5",
-    "New York Times": "https://www.nytimes.com/2026/12/28/briefing/cuba-strikes.html"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/28/multimedia/28themorning-nl-cuba-tygf/28themorning-nl-cuba-tygf-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Oil futures stabilise after spike from US strike on Cuba",
-   "age": "1h",
-   "s": [
-    "Wall Street Journal",
-    "Reuters"
-   ],
-   "u": {
-    "Wall Street Journal": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_worldnews",
-    "Reuters": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5"
-   },
-   "img": "https://images.wsj.net/im-85641015",
-   "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Disgusting NYT piece compares pro-women hero JK Rowling to Harvey Weinstein, R. Kelly and Bill Cosby \u2014 it\u2019s mind boggling",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "Daily Wire"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/28/opinion/disgusting-nyt-piece-compares-pro-women-hero-jk-rowling-to-harvey-weinstein-r-kelly-and-bill-cosby-its-mind-boggling/",
-    "Daily Wire": "https://www.dailywire.com/news/nyt-compares-jk-rowling-to-harvey-weinstein-and-bill-cosby"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fjk-rowling-harvey-weinstein-r-Kelly-comparison.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "White House warns chip export bill could trigger Chinese attack on Taiwan: Report",
-   "age": "7h",
-   "s": [
-    "Wall Street Journal",
+    "Washington Post",
     "The Hill"
    ],
    "u": {
-    "Wall Street Journal": "https://www.wsj.com/world/china/trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-4ccde0c4?mod=rss_worldnews",
-    "The Hill": "https://thehill.com/homenews/administration/6303106-white-house-chip-export-bill-taiwan/"
+    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/",
+    "The Hill": "https://thehill.com/regulation/court-battles/6304400-trump-supreme-court-homelessness-program-overhaul/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b1adfdba0cc57.95262656-e1798400852496.jpeg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/homeless_washington_capitol_12182019_AP25222659281413-2.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "China, Russia condemn \u2018unlawful\u2019 Cuba strike, pledge support",
+   "age": "7h",
+   "s": [
+    "Axios",
+    "The Hill"
+   ],
+   "u": {
+    "Axios": "https://www.axios.com/2026/12/28/china-russia-cuba-us-strikes",
+    "The Hill": "https://thehill.com/policy/international/6304148-trump-claims-havana-military-facility-destroyed/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/11/Fallout_Mitchell_AP-Pool_AndresMartinezCasares.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
    "t": "Scoop: Vance and Bessent told Iran direct talks needed \"to avoid escalation\"",
-   "age": "8h",
+   "age": "20h",
    "s": [
     "Breitbart",
     "Axios"
@@ -268,48 +268,8 @@
    "imgBy": "Axios"
   },
   {
-   "t": "New York family killed in crash while driving son home from jail after his charges were dropped",
-   "age": "13h",
-   "s": [
-    "The Guardian",
-    "AP"
-   ],
-   "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-    "AP": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa05qM0Y5UnU4VHpORlZFVDkzNVZFQWxZbmxGTkFTZUwwY0l1d1JYbkMtVk5hWkZGWk15SjR5TkxCcjNycXpiTUlaeXJUcUd3dnhVWXpHMEc1VUM4cmhlR3hhMUVocnFLUnp1T1FGZHlUR3ZEOXV1SjZsdmRZRDE3aDIzbWk1cUFZc3E1c0hwdDFDcWp6WWlN?oc=5"
-   },
-   "img": "https://i.guim.co.uk/img/media/a1225d03b7216b578338afc7e58024247d885c2f/244_0_1830_1465/master/1830.jpg?width=140&quality=85&auto=format&fit=max&s=d5233ee37b206e6ebd64f91647dae54f",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "UK telecommunications company Vodafone says digital business hit by a cyberattack",
-   "age": "20h",
-   "s": [
-    "AP",
-    "Breitbart"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWjR4RTlSQ2N5SDlwcjc3dHMtQkd6QTBudG1pQ2FRWWVDcV8zaVJDNUwwdndQRDVyQ2Z3bXVZaXBFTm1NeHk4TXNOaWlMS0VPeG5aQ3lkNW1sU0M1Vl9ZNlBjVENMcUxVajI5QnpDTXVmUXU1Z0h0d0lCSUN1bW5wcjNuU3QzM3FkcTBLYWMtUlpHdw?oc=5",
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/27/britains-biggest-cellphone-company-vodafone-hit-by-cyberattack/"
-   }
-  },
-  {
-   "t": "Russian attacks kill 12 in Ukraine as European nations report drone crashes and incursions",
-   "age": "20h",
-   "s": [
-    "AP",
-    "The Hill"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM1NFLWVSYVNZZTRvNEhLUlQwRkhHU1NvVFdZdmNSY3I2V1pPdHZMZjQ1cndaaXFablcyVHVjMUtVNVFjbjdQNUg5Umx3NGp4dDZQUDVlMjlRMW94NTBJME9xdFZzajF2LXAzOGNHVER3VUVFc25mR3cyaUVQSFRDaE9Tb2VZUTdNNk1pVU84dURFcU02am5XckU4MDJnWUU?oc=5",
-    "The Hill": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/6b145ead6bd844.35124382-e1798376570998.jpeg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
    "t": "Israel Kills Top Hezbollah Military Commander in Lebanon",
-   "age": "22h",
+   "age": "1d",
    "s": [
     "Wall Street Journal",
     "Axios"
@@ -320,20 +280,6 @@
    },
    "img": "https://images.wsj.net/im-53478494",
    "imgBy": "Wall Street Journal"
-  },
-  {
-   "t": "Feds Issue Dozens Of Subpoenas, Cast Wide Net In Ilhan Omar Probe",
-   "age": "1d",
-   "s": [
-    "Daily Wire",
-    "Breitbart"
-   ],
-   "u": {
-    "Daily Wire": "https://www.dailywire.com/news/feds-issue-dozens-of-subpoenas-cast-wide-net-in-ilhan-omar-probe",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/26/report-feds-issue-80-subpoenas-in-ilhan-omar-citizenship-fraud-probe/"
-   },
-   "img": "https://dw-wp-production.imgix.net/2026/10/GettyImages-2258194517.jpg",
-   "imgBy": "Daily Wire"
   }
  ]
 }
