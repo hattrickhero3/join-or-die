@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 30, 00:43 UTC",
+ "updated": "Updated Dec 30, 12:45 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -115,93 +115,107 @@
  "stories": [
   {
    "t": "Judge says paid access to Trump's social media posts likely unconstitutional",
-   "age": "1h",
+   "age": "7h",
    "s": [
+    "Fox News",
     "Reuters",
     "The Hill",
-    "The Guardian",
-    "AP"
+    "The Guardian"
    ],
    "u": {
+    "Fox News": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
     "Reuters": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
     "The Hill": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
-    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Column_122826_Stirewalt_AP_AlexBrandon.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Two Arizona Air National Guard fighter jets collide on Tucson runway",
+   "t": "Resurfaced report exposes Cuba\u2019s decades-long US espionage, links to terror and guerrilla warfare",
    "age": "1h",
    "s": [
-    "Breitbart",
-    "Reuters"
+    "Fox News",
+    "New York Post"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/",
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5"
-   }
-  },
-  {
-   "t": "Warriors give Steph Curry one more shot at a fifth NBA title",
-   "age": "1h",
-   "s": [
-    "New York Post",
-    "The Guardian"
-   ],
-   "u": {
-    "New York Post": "https://nypost.com/2026/12/29/sports/warriors-owe-steph-curry-the-anthony-davis-trade-despite-losing-draymond-green/",
-    "The Guardian": "https://www.theguardian.com/sport/2026/dec/29/anthony-davis-trade-golden-state-warriors-steph-curry-draymond-green-nba-analysis"
+    "Fox News": "https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines",
+    "New York Post": "https://nypost.com/2026/12/30/us-news/state-department-report-exposes-cubas-decades-long-us-espionage-links-to-terror-and-guerrilla-warfare/"
    },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2Fnewspress-collage-xegglay5a-1798585571003.jpg?quality%3D90%26strip%3Dall%261798567620",
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153312051.jpg?quality%3D90%26strip%3Dall",
    "imgBy": "New York Post"
   },
   {
-   "t": "Brush fire threatens homes and forces evacuations on Hawaii\u2019s Big Island",
+   "t": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
    "age": "1h",
    "s": [
-    "AP",
-    "The Guardian"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYzJDRDFxczNHWDljQ0lvWFo0WG5EQjFIWkNCRDRPbmp1R2g1RUxXbHQ0NmIxRDVWTldjMkRCU0tiSzdPSzl6SkwtQVhaRTlrdE1sQWtXTlNka1BvX0x3NEZtdTFsXzNkOXFDd2lJN1VTU0N0R3oyQTNqSUR6YXgycTJBdXMwTW5reVhnaDBxMFF3UQ?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation"
-   },
-   "img": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&quality=85&auto=format&fit=max&s=9edeb6c035db1695d029d411ebdfbc9b",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "FAA loosens flight restrictions over Cuba following US military strikes",
-   "age": "1h",
-   "s": [
-    "The Hill",
+    "NPR",
     "Reuters"
    ],
    "u": {
-    "The Hill": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd0wtYlZfX2FqM3NyRG96M204YmtJY2pSTzFRZmF1M2t4YXpCVVVzdEJLWlZWUk5QdlRDX0JvZ2VMVEltWDNNZTd2R0tFMXhDUVJpU0wtM3otYmx5djdSYXVRQ0ZObmVJbzNLR2cySmotY2dOQ1dLUkNTdjJxU214bTNBTDh2X1ZsM25faUVjNVNWMnJ6ZVRqOXUtT3JPS21jS1VXUkd1R2dMWFhtTlRFaVMxUWtESXl0Ymc?oc=5"
+    "NPR": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "Reuters": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2022/07/c8fe81ecffac426d8dd242340eef4ff2-e1798584087490.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
+   "imgBy": "NPR"
   },
   {
-   "t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-   "age": "3h",
+   "t": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "age": "1h",
    "s": [
-    "New York Times",
-    "Axios"
+    "New York Post",
+    "Reuters"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
-    "Axios": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
+    "New York Post": "https://nypost.com/2026/12/30/world-news/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel/",
+    "Reuters": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5"
    },
-   "img": "https://images.axios.com/tk-siV8ISZd-7W7mqJU_p9blMAY=/0x0:1920x1080/1366x768/2026/05/06/1778104817905.jpeg",
-   "imgBy": "Axios"
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153313302.jpg?quality%3D90%26strip%3Dall",
+   "imgBy": "New York Post"
+  },
+  {
+   "t": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+   "age": "4h",
+   "s": [
+    "BBC",
+    "AP"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
+    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZfRzZBSVY3WTVSRW81OFhyTmhrZGdVVHc1MURRbDRONjA0TUhHdW5XZU5tVzFCcFV1RnJ4S0ZreEtYczREdWtaSF82YkNpTS1ySHFpazhCWm5Vc1FxRUp0NUE5WnBoWU5ENFd0eFN6WVl4UlYtckxVUmt5TC1WOThRSGNUaTQ1anh0MUlwdFJOcVR6bkNwMkxxeXdQbmJr?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Massive storm lands in California as state braces for flooding and blizzard conditions",
+   "age": "5h",
+   "s": [
+    "AP",
+    "NPR"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
+    "NPR": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
+   "age": "8h",
+   "s": [
+    "Reuters",
+    "Breitbart"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/"
+   }
   },
   {
    "t": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China\u2019s criticism",
-   "age": "3h",
+   "age": "15h",
    "s": [
     "Breitbart",
     "AP"
@@ -212,34 +226,22 @@
    }
   },
   {
-   "t": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
-   "age": "7h",
-   "s": [
-    "Washington Post",
-    "AP"
-   ],
-   "u": {
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/29/woman-fatally-shot-by-oregon-police-was-unarmed-investigators-say/",
-    "AP": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1ptcnBuZTBUTThRSTRmMUZ3cjZ3WXBMdXBRbEdvSGJjLVpvOWZqRjhiaGl3RFRxbWc2V3o5U25oOEZnZFR5aUhOM0JYQUJTSzd6THZYT3pnWEdZOVJKRE9TVk11SVl0RXZWaFdyTUhySm4wN2lDVEJoSEJsV1A1QkVWZ005bE5sbGVRSHpLZzhhdkVRdjUzbVk5N3hqV1E?oc=5"
-   }
-  },
-  {
-   "t": "Trump administration asks Supreme Court to allow overhaul of homeless policy",
-   "age": "7h",
+   "t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
+   "age": "18h",
    "s": [
     "The Guardian",
-    "Washington Post"
+    "Axios"
    ],
    "u": {
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-    "Washington Post": "https://www.washingtonpost.com/politics/2026/12/28/trump-administration-asks-supreme-court-allow-overhaul-homeless-policy/"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+    "Axios": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing"
    },
-   "img": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=140&quality=85&auto=format&fit=max&s=fee59a41b1bc6d4ae22091e9b3762ecb",
-   "imgBy": "The Guardian"
+   "img": "https://images.axios.com/tk-siV8ISZd-7W7mqJU_p9blMAY=/0x0:1920x1080/1366x768/2026/05/06/1778104817905.jpeg",
+   "imgBy": "Axios"
   },
   {
    "t": "Wyoming declares state of emergency, deploys National Guard over cyberattacks",
-   "age": "10h",
+   "age": "22h",
    "s": [
     "Washington Post",
     "Daily Wire"
@@ -250,20 +252,6 @@
    },
    "img": "https://dw-wp-production.imgix.net/2024/02/GettyImages-1502320392-scaled-e1708727128688.jpg",
    "imgBy": "Daily Wire"
-  },
-  {
-   "t": "Pope welcomes Chow Chow puppy Max to Vatican",
-   "age": "13h",
-   "s": [
-    "BBC",
-    "Breitbart"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-    "Breitbart": "https://www.breitbart.com/europe/2026/12/29/vatican-chow-time-pope-leo-xiv-gets-a-puppy-named-max/"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b7/live/46137be0-036c-11f2-b462-6bbda1ac84cb.jpg",
-   "imgBy": "BBC"
   }
  ]
 }
