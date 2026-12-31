@@ -1,5 +1,5 @@
 {
- "updated": "Updated Dec 30, 12:45 UTC",
+ "updated": "Updated Dec 31, 00:42 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,120 +114,154 @@
  },
  "stories": [
   {
-   "t": "Judge says paid access to Trump's social media posts likely unconstitutional",
-   "age": "7h",
+   "t": "Trump signs bill banning prediction market wagers on death, military actions",
+   "age": "1h",
    "s": [
-    "Fox News",
-    "Reuters",
-    "The Hill",
-    "The Guardian"
+    "Washington Examiner",
+    "Washington Times",
+    "Axios",
+    "The Hill"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/politics/judge-rules-charging-100k-month-early-access-trumps-truth-social-posts-likely-unconstitutional",
-    "Reuters": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
-    "The Hill": "https://thehill.com/regulation/court-battles/6306969-judge-rules-truth-api-unconstitutional/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4848353/trump-signs-ban-death-bets-prediction-markets/",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/30/trump-signs-ban-prediction-market-bets-deadly-events/",
+    "Axios": "https://www.axios.com/2026/12/30/trump-prediction-markets-war-death-bets-ban",
+    "The Hill": "https://thehill.com/policy/technology/6308462-death-bets-act-prediction-market-wagers/"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/Column_122826_Stirewalt_AP_AlexBrandon.jpg?w=900",
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26364062565780-e1798639207578.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Resurfaced report exposes Cuba\u2019s decades-long US espionage, links to terror and guerrilla warfare",
-   "age": "1h",
-   "s": [
-    "Fox News",
-    "New York Post"
-   ],
-   "u": {
-    "Fox News": "https://www.foxnews.com/us/resurfaced-report-exposes-cubas-decades-long-us-espionage-links-terror-more-top-headlines",
-    "New York Post": "https://nypost.com/2026/12/30/us-news/state-department-report-exposes-cubas-decades-long-us-espionage-links-to-terror-and-guerrilla-warfare/"
-   },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153312051.jpg?quality%3D90%26strip%3Dall",
-   "imgBy": "New York Post"
-  },
-  {
-   "t": "Trump vows 'free Cuba' as he defends attack at summit of Latin American allies",
-   "age": "1h",
-   "s": [
-    "NPR",
-    "Reuters"
-   ],
-   "u": {
-    "NPR": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-    "Reuters": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8294x5530+0+0/resize/8294x5530!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe6%2F68%2Ff89b5be04587af588a9a910c5cbd%2Fap26364010451038.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+   "t": "Kering CEO apologizes for saying Gucci\u2019s biggest spenders were milked \u2018like cows\u2019",
    "age": "1h",
    "s": [
     "New York Post",
-    "Reuters"
+    "Washington Times",
+    "AP"
    ],
    "u": {
-    "New York Post": "https://nypost.com/2026/12/30/world-news/uae-orders-trial-of-flydubai-co-pilot-over-suicide-crash-plan-in-israel/",
-    "Reuters": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5"
+    "New York Post": "https://nypost.com/2026/12/30/business/kering-ceo-luca-de-meo-apologizes-for-guccis-biggest-spenders-comments/",
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/30/luca-de-meo-apologizes-saying-guccis-biggest-spenders-milked-like/",
+    "AP": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjdodTducVZhckNUcXhnT3BBVGtjM2poUWU4c09QSVkzWVRuS05kRHg5MGhXX1c4TG1uN1lOSE1LRHd4NnVDalFKdmhwRk1fbXVxSllXb3FzY3daLXpid2dpS21MMUhWS1IyVUxLLTBaWWFiRWkyWWgxYnRUMGdWMHVjamItaVo0VS1jdkRwVnNVRVk?oc=5"
    },
-   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153313302.jpg?quality%3D90%26strip%3Dall",
+   "img": "https://nypost.com/wp-content%2Fuploads%2Fsites%2F2%2F2026%2F12%2F153285119-1_852acd.jpg?quality%3D90%26strip%3Dall",
    "imgBy": "New York Post"
   },
   {
-   "t": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-   "age": "4h",
+   "t": "Rose Parade Postponed for First Time Ever as Storms Hit Southern California",
+   "age": "1h",
    "s": [
-    "BBC",
-    "AP"
+    "The Guardian",
+    "New York Times"
    ],
    "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&at_campaign=rss",
-    "AP": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZfRzZBSVY3WTVSRW81OFhyTmhrZGdVVHc1MURRbDRONjA0TUhHdW5XZU5tVzFCcFV1RnJ4S0ZreEtYczREdWtaSF82YkNpTS1ySHFpazhCWm5Vc1FxRUp0NUE5WnBoWU5ENFd0eFN6WVl4UlYtckxVUmt5TC1WOThRSGNUaTQ1anh0MUlwdFJOcVR6bkNwMkxxeXdQbmJr?oc=5"
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/30/rose-parade-california-storm",
+    "New York Times": "https://www.nytimes.com/2026/12/30/us/rose-bowl-parade.html"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
-   "imgBy": "BBC"
+   "img": "https://static01.nyt.com/images/2026/12/30/multimedia/00nat-rose-parade-HFO-jwzq/00nat-rose-parade-HFO-jwzq-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
   },
   {
-   "t": "Massive storm lands in California as state braces for flooding and blizzard conditions",
-   "age": "5h",
+   "t": "Blizzard conditions and flooding hit Northern California while rain moves into southern areas",
+   "age": "1h",
    "s": [
     "AP",
-    "NPR"
+    "Washington Times"
    ],
    "u": {
     "AP": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTk96S1FSWEFpSUdIOG9OZUNTaUpaNUQwUl9MX0U0UC1FQnhJeWxKQkdfOTJfOHpSRjdaLTFpaXlia2dpMzQ4eUJrdjBUcGxtZHhQNWVCbEZVdW5BVEV6X1VxTHo4WEdiZFhLNmY4bjN0N09XNjFHZ19DSnFBUjUtVXdlSHJsX2NwVV83d2F2bFJRclNhMzEycmZkWkNVVDZRVWxfUlVwal80SFZoV25F?oc=5",
-    "NPR": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/30/blizzard-conditions-flooding-hit-california-southern-areas-prepare/"
    },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6464x4309+0+0/resize/6464x4309!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F27%2F723d85a04b28bfe51b31e3d498de%2Fap26364072921496.jpg",
-   "imgBy": "NPR"
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/30/APTOPIX_California_Extreme_Weather_74_7_s1440x960.jpg?f72536d07237fdd262042ae8f5e6e6de3b865f3c",
+   "imgBy": "Washington Times"
   },
   {
-   "t": "Two Arizona Air National Guard fighter jets collide on Tucson tarmac",
-   "age": "8h",
+   "t": "Trump has formally notified Congress of Cuba strikes, calls attack 'limited, measured, planned'",
+   "age": "2h",
    "s": [
-    "Reuters",
+    "AP",
+    "The Hill"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelNmUGZnNV9DQjlPWDZjTEJaWF9uRlNIcHVMckV4bWdBWnBfNDE1a2Jxa21WYVg5bTItYkZoZUhjLWNHODRPTnhfUkVMLUNoOUk3LWozaFVuTnU5ZEZtb0Vvd20xTUJXV1dOalBWdVJBM2xkMjlkOGxpMHk5M0ZqbktiYlAyWXBYX01adlVnUQ?oc=5",
+    "The Hill": "https://thehill.com/homenews/administration/6308505-donald-trump-war-power-formal-notification-cuba-strikes-congress/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26364032041392-e1798658463161.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "age": "3h",
+   "s": [
+    "The Guardian",
+    "Reuters"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/business/2026/dec/30/federal-reserve-us-interest-rates-inflation",
+    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/c176fd503e10330da191fa35eccb5f10c10a8351/330_0_3298_2639/master/3298.jpg?width=140&quality=85&auto=format&fit=max&s=30ff10adf49a21c8831703fb778c637c",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+   "age": "3h",
+   "s": [
+    "New York Times",
     "Breitbart"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUVFFQndlUXdrenNRcEtrSWtrS1RTTzR6T0dJeWNTX0NiWWFZNWQyVlUwZEVXM1BRX1NPUENDNkkyNHJOWnpIN01xcUVJYUtLTEo4NnlkbGl5ZUdROU9nMHNCeFBxTUxLdjB0V2dXdm9sT2hNNnNySTBIWlJKSVc4X2JRQlVQUUFaZHNCZnZ1SGxsMmQwREpYZ0tVR2p1QkhPWGJ0YVJPT05zcExSVzdvV0xZbFM?oc=5",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/29/two-f-16-fighter-jets-collide-on-tarmac-at-air-national-guard-base/"
-   }
+    "New York Times": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/30/chinese-intelligence-used-honeypot-lawyer-to-target-us-diplomats/"
+   },
+   "img": "https://static01.nyt.com/images/2026/11/25/multimedia/25dc-spying-gwpm/25dc-spying-gwpm-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
   },
   {
-   "t": "Mongolia enthrones an 11-year-old boy as its new spiritual leader, drawing China\u2019s criticism",
-   "age": "15h",
+   "t": "Massachusetts voters said they want more government transparency. Lawmakers say not for them.",
+   "age": "5h",
    "s": [
-    "Breitbart",
+    "Washington Times",
     "AP"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/national-security/2026/12/29/china-furious-after-mongolia-anoints-11-year-old-american-boy-buddhist-leader/",
-    "AP": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQm5FNm41SzdMZHNaOTJ4TldUMzU2d1JLd1hSNWlNdG10Wkh6XzJhVGxid3ZjTmhwbHdndTF6UTg4TGN5RkM4OUFBNUNDX291RVViOURxMVM2RjY2UFdNc3FsTzllMC0tS280OXpxeHRhbHBwcXdwU3RHMWNHMDhzWTlXbmIwWFZVYjFZcTluMVE?oc=5"
-   }
+    "Washington Times": "https://www.washingtontimes.com/news/2026/dec/30/massachusetts-voters-said-want-government-transparency-lawmakers-say/",
+    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMXlvdWxLSUZHQ284enUwZmxKWlpWZnZpTjJ6WS1ZZktzcGRHM05kN3doNzFqUzNjUkIwRklTdGdaeks3TFFhdVFnUWU4b19MWlVMZFB6ZEVuZXhEaTRHZkhGMm9EV0pJeERuRHlMUXlQdlZSUmFWaGNxa1o0NkhseGIyQXZXVlVscWhfaGVYU2VlN01iYlNTdloxRW1SR1Z5WHJzbzZR?oc=5"
+   },
+   "img": "https://twt-thumbs.washtimes.com/media/image/2026/12/30/Public_Records_Massachusetts_21542_s1440x953.jpg?05190af341e11364a23baf2a45a6f762c8f231b1",
+   "imgBy": "Washington Times"
+  },
+  {
+   "t": "Pope calls for US-Cuba peace talks, respect for Cuba sovereignty",
+   "age": "5h",
+   "s": [
+    "The Hill",
+    "AP"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/international/6308473-pope-leo-peace-trump-cuba-strikes/",
+    "AP": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU1l3ZXl5UHdQNWlVLS1nZEFSUjFnUkMtcklDOVhIdzRrMFppTVA4YTRZbVNwazBBRTZmLU5TdVd3ZkZNaHpIanR2WUI1YmVXM045Wk9jakhRZ1JKbElMTnJNYnVWS1c5NFpHUU5aSm5VTDNBWG56M1Z4Z0d6Mk4yNHY2SXNYak0?oc=5"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26364383155801-e1798658390371.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Trump signs a bill designating the 1921 Tulsa Race Massacre site in Oklahoma as a national monument",
+   "age": "6h",
+   "s": [
+    "The Guardian",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/30/trump-tulsa-race-massacre-site-national-monument",
+    "AP": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXFJRC0yN2ZDVVUxamZLTGxsN2hjaXpzWXpobG5NelUxSDNUQzUtTWZwZWp3aHJtTjBWQ0lIcUljYUV6TVlRdVpDTVJHV3BBOWl6djJhMzY4MG9XNmtBR3VraEEyMzBzVW5uSEs5SzJTWWFiN1FUeFhVRFRDR2N4ZzBCZU5fcV9HYU1ZcXI5MGd3YnJ3LUNfaGdLSnFMNklCVmMxR3NB?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/bcd4192d86becc655312f6b2729574f1ae0591fe/0_0_4360_3489/master/4360.jpg?width=140&quality=85&auto=format&fit=max&s=304159bd0a689d5233c424d350c0936b",
+   "imgBy": "The Guardian"
   },
   {
    "t": "Amodei, Altman, Musk and Zuckerberg to testify to Congress at a Feb. 9 hearing on AI",
-   "age": "18h",
+   "age": "1d",
    "s": [
     "The Guardian",
     "Axios"
@@ -241,7 +275,7 @@
   },
   {
    "t": "Wyoming declares state of emergency, deploys National Guard over cyberattacks",
-   "age": "22h",
+   "age": "1d",
    "s": [
     "Washington Post",
     "Daily Wire"
