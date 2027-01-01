@@ -1,5 +1,5 @@
 {
- "updated": "Updated Jan 1, 00:46 UTC",
+ "updated": "Updated Jan 1, 12:44 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,46 +114,74 @@
  },
  "stories": [
   {
-   "t": "Trump names Zeldin acting UN ambassador in addition to EPA role",
-   "age": "1h",
+   "t": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+   "age": "11h",
    "s": [
-    "New York Times",
+    "Breitbart",
     "The Guardian",
     "Axios",
-    "Washington Examiner",
-    "The Hill",
-    "AP"
+    "AP",
+    "The Hill"
    ],
    "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/31/us/politics/epa-lee-zeldin-acting-un-ambassador.html",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
     "The Guardian": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
     "Axios": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
-    "Washington Examiner": "https://www.washingtonexaminer.com/news/white-house/4849349/trump-taps-lee-zeldin-acting-un-ambassador/",
-    "The Hill": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/",
-    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5"
+    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+    "The Hill": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/"
    },
    "img": "https://thehill.com/wp-content/uploads/sites/2/2026/05/zeldinlee_042826gn06_w.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-   "age": "4h",
+   "t": "California high court rejects governor's request to commute hundreds of death row sentences",
+   "age": "7h",
    "s": [
+    "NPR",
     "AP",
-    "Breitbart",
-    "The Guardian"
+    "New York Times"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/31/trump-signs-bill-banning-chinese-car-sales-from-u-s-until-at-least-2042/",
-    "The Guardian": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    "NPR": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5",
+    "New York Times": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
    },
-   "img": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
-   "imgBy": "The Guardian"
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/4877x3251!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
+   "imgBy": "NPR"
+  },
+  {
+   "t": "Georgia gets its first national park Ocmulgee Mounds",
+   "age": "16h",
+   "s": [
+    "The Hill",
+    "AP",
+    "Washington Post"
+   ],
+   "u": {
+    "The Hill": "https://thehill.com/policy/energy-environment/6310581-georgia-ocmulgee-national-park/",
+    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3lzS0c3SDBhSmdiQ3owd2hJLTI2ejBvZ051UURrRUZJT1lDeU1ZaHliR1JXODNlRXozS3Q4SXFNTll0OERxdDlxV1NOaE9tZDY0TUVZQm1sQTJfdFJsb1ZSMGJXWGZMSC0tczkwdERSdTN3MmM4bFdqYkNjR0xjLXZWZHg3dlg2V0s4eWtvU28wQ2FtQ3FGR1VIY0xIZw?oc=5",
+    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2021/02/ca_nps_020221istock-e1798746770145.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
+   "age": "1h",
+   "s": [
+    "BBC",
+    "Reuters"
+   ],
+   "u": {
+    "BBC": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+    "Reuters": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "imgBy": "BBC"
   },
   {
    "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "age": "1h",
+   "age": "8h",
    "s": [
     "BBC",
     "NPR"
@@ -166,36 +194,22 @@
    "imgBy": "BBC"
   },
   {
-   "t": "Trump-backed golf course wins approval as allies rush to reshape Washington",
-   "age": "1h",
+   "t": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
+   "age": "10h",
    "s": [
-    "New York Times",
-    "Reuters"
-   ],
-   "u": {
-    "New York Times": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-    "Reuters": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcFFqM0RSVkJtN1lzaE96UE91QVBwd1BScWUyRE9XR09NNkhsUlpnZElzWmFBa3NwcHpUUzMzd0hUZDRiSmx6RHVidEkzMXpqSmk0NVVTQkdHUHp6empVeTVFeHZnTi1UX3BST1FtTnpxaV9aR05uSEZ2VGFFWVpjSmNEU3dXRldqUHk3R2dJNlJuUkE1MzRIUkI4R0lWNUV4LXc?oc=5"
-   },
-   "img": "https://static01.nyt.com/images/2026/12/31/multimedia/31dc-planning-NEW-whlv/31dc-planning-NEW-whlv-mediumSquareAt3X.jpg",
-   "imgBy": "New York Times"
-  },
-  {
-   "t": "Falcons cut former first-round pick James Pearce Jr after reported fight left teammate injured",
-   "age": "2h",
-   "s": [
-    "Fox News",
+    "AP",
     "The Guardian"
    ],
    "u": {
-    "Fox News": "https://www.foxnews.com/outkick-sports/falcons-release-former-first-round-pick-james-pearce-jr-practice-fight-veteran-zadarius-smith",
-    "The Guardian": "https://www.theguardian.com/sport/2026/dec/31/falcons-release-james-pearce-jr-zadarius-smith"
+    "AP": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5",
+    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
    },
-   "img": "https://i.guim.co.uk/img/media/234321f4bbafbbd1f0101749df325b9394a28260/418_0_4164_3333/master/4164.jpg?width=140&quality=85&auto=format&fit=max&s=68f27c52fa51e32c716d3be0fda67c49",
+   "img": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
    "imgBy": "The Guardian"
   },
   {
    "t": "Cuba releases dissident detained shortly after US attack, activist group says",
-   "age": "2h",
+   "age": "14h",
    "s": [
     "Reuters",
     "The Guardian"
@@ -208,60 +222,22 @@
    "imgBy": "The Guardian"
   },
   {
-   "t": "Trump says US working to get stranded Americans out of Cuba",
-   "age": "3h",
+   "t": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+   "age": "16h",
    "s": [
-    "BBC",
+    "AP",
     "The Guardian"
    ],
    "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
+    "The Guardian": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad9a/live/dbf4e3e0-0562-11f2-a92c-210c80b6c0cc.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Georgia gets its first national park Ocmulgee Mounds",
-   "age": "4h",
-   "s": [
-    "The Hill",
-    "Washington Post"
-   ],
-   "u": {
-    "The Hill": "https://thehill.com/policy/energy-environment/6310581-georgia-ocmulgee-national-park/",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
-   },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2021/02/ca_nps_020221istock-e1798746770145.jpg?w=900",
-   "imgBy": "The Hill"
-  },
-  {
-   "t": "Man kills 9-year-old Roma girl in Hungary shooting, shocking nation",
-   "age": "4h",
-   "s": [
-    "Reuters",
-    "AP"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVVwTXRMNGxTV0U5dGVxbHpaN1lRNEcxTkUxWF9yeEdQdUI5MkR3WG9ub1g0S0lwOUZXYjlrUmhLQXJVdkw1d2pwM3VBSWdRa2NWM1ZTMG1lMUdZbGhzVnlRcmk3cE40eElvMDRkemtacTE1UnFZS2FORnVEZmtIN3RKZk5nUXpWNkxtUTNmY0ZEMDBPNXBIWDhvaDI?oc=5",
-    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY0kwTGpOdXFlVElLOHZtUHdrd0RWREFER2hEWXkzZG93TTYtRy0tOGdWenlkV1FwS0dNcnZkRkVnNkJpZkVIblc3RHVwY3gwSnUzUzdKWXNwTS1iTEE3ZWNQUEQwYUIxc0psUU9EQWlEQThaakhMUFlqai1yUUNmTHJibnRqRGY5T3c3aDZIbXdkb0I1M3BXSUo0T3F4R24zNHZ2UQ?oc=5"
-   }
-  },
-  {
-   "t": "Trump signs US aviation safety bill after fatal air collision",
-   "age": "5h",
-   "s": [
-    "Reuters",
-    "Washington Post"
-   ],
-   "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRHI1TzZ5YzdBdXh3ZnVEdnZQZ1NnMjJCY0VRdWloNWZNaWx5Z20wSUlqLWNVQWlUOVQ0Mmo5X0tKV2QxQnhFbVlnVEthRjhFRTZIa2VkYmI5Y1dsaE1sYm1jMzd0dlg1dUNZQUdELU1uLXlVd3p1SjRxVkQ2d2xaRUV6ZmZrWFBWNFRQODA4TEw0c3dKMU9Rdm5pOGdnb0IyVGdWZHBNV21vaGNsWUFyOUdaQ1g?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/31/trump-signs-landmark-aviation-safety-bill-into-law/"
-   }
+   "img": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
+   "imgBy": "The Guardian"
   },
   {
    "t": "Navy Vet Beaten On Public Bus Dies, Attacker Now Charged With Murder",
-   "age": "5h",
+   "age": "17h",
    "s": [
     "Breitbart",
     "Daily Wire"
@@ -274,50 +250,8 @@
    "imgBy": "Daily Wire"
   },
   {
-   "t": "Russia and Ukraine enter 2-day New Year\u2019s ceasefire and swap hundreds more prisoners",
-   "age": "7h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
-    "NPR": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F64%2Fa3%2Fd1b0ac0444bfb15eaf1545a9661a%2Fap26364361865681.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "At least 65 people killed by avalanche in Himalayan village in Kashmir",
-   "age": "9h",
-   "s": [
-    "AP",
-    "NPR"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbl9IRWtudU9LQk9zeWVlT2d6VkU3YllqNkdYMWFwYWdJQ19wZFhrOVprb3ozZWFZMVB1bU9odU9uTEJlWlFtNXBXMHBMN3VSb3VIMnBzc3ZiQVpJWVl4ak92Tk1tN3NRTXI1VnBUZ3BrLWdMdmJkb3dUaXJjR1g2SUdYbzNwMWl1d1R5a05jcW5RdEVyYm9RTXY2V0Zndw?oc=5",
-    "NPR": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-   },
-   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5724x3816+0+0/resize/5724x3816!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe2%2F88%2F712d5bae43a99d3e139def879a52%2Fap26365355706067.jpg",
-   "imgBy": "NPR"
-  },
-  {
-   "t": "England batter Asa Tribe could have lost some sight in his right eye without Christmas Eve surgery",
-   "age": "12h",
-   "s": [
-    "AP",
-    "BBC"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUzI3MEU1VjlBcURmRmhuYS15WHI5N2xaTmJVQ3NwVUt0Z0FvLXd3UVRhOEhiZjFzWXA4N21PZHNQUVJ6OGRVREVxX0VMU292alpiYmJxR2NNMTNtN2Zqa1hhWll3d1RFMGRHSXdUT01qLW1BUTByaGttX2J6WWtqbld6THdnTm5qUjlGVnFHQXN6a2haaHhfTQ?oc=5",
-    "BBC": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac6c/live/4f066f90-0485-11f2-8bbd-1fb17f04c9ed.jpg",
-   "imgBy": "BBC"
-  },
-  {
    "t": "Americans Oppose Trump\u2019s Cuba Strikes 2 to 1",
-   "age": "15h",
+   "age": "1d",
    "s": [
     "Daily Wire",
     "Mother Jones"
