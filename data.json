@@ -1,5 +1,5 @@
 {
- "updated": "Updated Jan 1, 12:44 UTC",
+ "updated": "Updated Jan 2, 00:43 UTC",
  "outlets": {
   "HuffPost": [
    -2,
@@ -114,130 +114,240 @@
  },
  "stories": [
   {
-   "t": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
-   "age": "11h",
+   "t": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+   "age": "1h",
    "s": [
-    "Breitbart",
-    "The Guardian",
     "Axios",
-    "AP",
-    "The Hill"
+    "NPR",
+    "Breitbart",
+    "Wall Street Journal",
+    "Reuters",
+    "Daily Wire"
    ],
    "u": {
-    "Breitbart": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-    "Axios": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador",
-    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
-    "The Hill": "https://thehill.com/homenews/administration/6310829-lee-zeldin-acting-un-ambassador-epa/"
+    "Axios": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat",
+    "NPR": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+    "Breitbart": "https://www.breitbart.com/politics/2027/01/01/u-s-israel-launch-major-strikes-against-iran-supreme-leader-reportedly-targeted/",
+    "Wall Street Journal": "https://www.wsj.com/world/middle-east/trump-meets-national-security-team-on-iran-as-potential-strikes-loom-a00bf3de?mod=rss_worldnews",
+    "Reuters": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
+    "Daily Wire": "https://www.dailywire.com/news/breaking-u-s-israel-launch-major-new-strikes-against-iran"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/05/zeldinlee_042826gn06_w.jpg?w=900",
-   "imgBy": "The Hill"
+   "img": "https://images.axios.com/2TxUrYP-JIsMPZnXCLlZboxhib8=/0x0:6000x3375/1366x768/2027/01/01/1798836121488.jpeg",
+   "imgBy": "Axios"
   },
   {
    "t": "California high court rejects governor's request to commute hundreds of death row sentences",
-   "age": "7h",
+   "age": "3h",
    "s": [
+    "The Guardian",
+    "Breitbart",
+    "Washington Post",
     "NPR",
-    "AP",
-    "New York Times"
+    "AP"
    ],
    "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row",
+    "Breitbart": "https://www.breitbart.com/law-and-order/2027/01/01/california-supreme-court-blocks-newsoms-plan-commute-hundreds-death-row-sentences/",
+    "Washington Post": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
     "NPR": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences",
-    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5",
-    "New York Times": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html"
+    "AP": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY1ZYcUhzZk40dkpIUFktcEdXQkZza1RISE1UTnJKVjRXNGExYnE0ZlVMWmJEcVZtUHExOTE2eVJqZnhUS0lLMF9zRWdoQjVlbmNTZkVVY0dRLWYxNkZsTW5pSnFOMVR1bFlMSzRXN1NPRUQ5Nlg2eGZHTlpTU0VMcnlFRGdlVjBaSWwyUTBOVHl0WHdRdGhJbUpUblZ2MGh5NnlF?oc=5"
    },
    "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4877x3251+0+0/resize/4877x3251!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F13%2Fb9%2F72e507334200a778c6b8ed0ef4b8%2Fap26348633649472.jpg",
    "imgBy": "NPR"
   },
   {
-   "t": "Georgia gets its first national park Ocmulgee Mounds",
-   "age": "16h",
+   "t": "JetBlue Plane Evacuated in Florida After Landing With Its Nose Gear Up",
+   "age": "1h",
    "s": [
-    "The Hill",
-    "AP",
-    "Washington Post"
+    "New York Times",
+    "The Guardian",
+    "Fox News"
    ],
    "u": {
-    "The Hill": "https://thehill.com/policy/energy-environment/6310581-georgia-ocmulgee-national-park/",
-    "AP": "https://news.google.com/rss/articles/CBMingFBVV95cUxOV3lzS0c3SDBhSmdiQ3owd2hJLTI2ejBvZ051UURrRUZJT1lDeU1ZaHliR1JXODNlRXozS3Q4SXFNTll0OERxdDlxV1NOaE9tZDY0TUVZQm1sQTJfdFJsb1ZSMGJXWGZMSC0tczkwdERSdTN3MmM4bFdqYkNjR0xjLXZWZHg3dlg2V0s4eWtvU28wQ2FtQ3FGR1VIY0xIZw?oc=5",
-    "Washington Post": "https://www.washingtonpost.com/nation/2026/12/30/georgia-gets-its-first-national-park/"
+    "New York Times": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html",
+    "The Guardian": "https://www.theguardian.com/us-news/2027/jan/01/jetblue-plane-florida-nose-gear-failure",
+    "Fox News": "https://www.foxnews.com/us/jetblue-flight-evacuated-runway-florida-airport-after-landing-gear-collapse-landing"
    },
-   "img": "https://thehill.com/wp-content/uploads/sites/2/2021/02/ca_nps_020221istock-e1798746770145.jpg?w=900",
+   "img": "https://static01.nyt.com/images/2027/01/01/multimedia/01xp-jet-blue/01xp-jet-blue-mediumSquareAt3X.jpg",
+   "imgBy": "New York Times"
+  },
+  {
+   "t": "Trump Is Considering New Strikes on Iran",
+   "age": "1h",
+   "s": [
+    "Fox News",
+    "Washington Examiner",
+    "Wall Street Journal"
+   ],
+   "u": {
+    "Fox News": "https://www.foxnews.com/politics/democrats-furious-promise-swift-response-trump-renews-iran-strikes",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/4849872/iranian-state-media-reports-renewed-u-s-strikes-on-tehran/",
+    "Wall Street Journal": "https://www.wsj.com/politics/policy/trump-considers-new-strikes-on-iran-b885f46a?mod=rss_worldnews"
+   },
+   "img": "https://images.wsj.net/im-92690326",
+   "imgBy": "Wall Street Journal"
+  },
+  {
+   "t": "Los Lobos co-founder Louie P\u00e9rez dies at 73 after a stroke",
+   "age": "4h",
+   "s": [
+    "Breitbart",
+    "AP",
+    "BBC"
+   ],
+   "u": {
+    "Breitbart": "https://www.breitbart.com/entertainment/2027/01/01/louie-perez-co-founder-of-los-lobos-la-bamba-hitmaker-dies-at-73/",
+    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdHM2SEdzdi1KM0xZdkltTzVkV2ZDVW5fb3NSUnk5dzRBVzdONzB4MlNDVHFESmhPM1NJZ01zS1A3cXpwUTRoRUZNaVZnYjdYbS1YVGNWcjVzSUctZ1VWbHJHOWdIZDQyLXZHc28zSUNZNF9VdDZMUzJDMGVSTVFydE9penh2c2FnQjhxUDQxWQ?oc=5",
+    "BBC": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a784/live/b840a050-05d6-11f2-8284-810c579fb08b.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Trump says EPA's Lee Zeldin will serve as acting US ambassador to the UN, replacing Mike Waltz",
+   "age": "20h",
+   "s": [
+    "AP",
+    "Breitbart",
+    "Axios"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZjh0UlZkeFJ5TmhPOGd2ZEJGM25uNWpObmZ1OWo3OWVqdHBGNm1YRlpscWNNeXJja0tpNVpxelJJMW1ULTBPclJmeWNQRjItc0ZqZEpWdlR5SVptRmYwZURJMnl1T0VwMHFqal93alNlelhCTzRlSTRDMjlpa1ZYbDdNQlVmM2pibTNqOXlEMFF1V2NjZ2JMMkhmdDcwSkpoTGxTamVHRXdPdw?oc=5",
+    "Breitbart": "https://www.breitbart.com/politics/2026/12/31/president-trump-taps-epa-lee-zeldin-acting-un-ambassador/",
+    "Axios": "https://www.axios.com/2026/12/31/trump-zeldin-un-ambassador"
+   },
+   "img": "https://images.axios.com/HDapBXwyXlwfYHJJl3RJtOq8ZmM=/0x0:4000x2250/1366x768/2026/12/31/1798751580119.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
+   "age": "1h",
+   "s": [
+    "Reuters",
+    "Axios"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
+    "Axios": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+   },
+   "img": "https://images.axios.com/_K6h5ow4al3ZCzVEEL3tty6eCu8=/0x0:6980x3926/1366x768/2027/01/01/1798844619697.jpeg",
+   "imgBy": "Axios"
+  },
+  {
+   "t": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+   "age": "2h",
+   "s": [
+    "Reuters",
+    "Washington Examiner"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+    "Washington Examiner": "https://www.washingtonexaminer.com/news/world/4849769/ukraine-russia-accuse-violating-fragile-new-years-truce/"
+   },
+   "img": "https://www.washingtonexaminer.com/wp-content/uploads/2027/01/AP26364568111029-e1798828975979.jpg?w=1024",
+   "imgBy": "Washington Examiner"
+  },
+  {
+   "t": "Sundowns\u2019 Brazilian forward Sales dies after training-ground injury",
+   "age": "2h",
+   "s": [
+    "Reuters",
+    "BBC"
+   ],
+   "u": {
+    "Reuters": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+    "BBC": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
+   },
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938f/live/3449ed90-0605-11f2-9482-1fe8b740ebf2.jpg",
+   "imgBy": "BBC"
+  },
+  {
+   "t": "Exiting governor commutes life prison sentence of \u2018Making a Murderer\u2019 subject Brendan Dassey",
+   "age": "2h",
+   "s": [
+    "The Guardian",
+    "AP"
+   ],
+   "u": {
+    "The Guardian": "https://www.theguardian.com/us-news/2027/jan/01/brendan-dassey-commutation-making-a-murderer-wisconsin",
+    "AP": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQODA3T0NMeURZYjFjcGxTUk51YVBzMmZ5NXhQZXl4dWFQdUpaNU5jUHdJZmZZb21YZ3ZiT2g3dFotNldZcHpEUXVyVW9GUllMNlY0SXN5dHdCR3dCQ1JfdmVZT21oN1BMN2Z4UGhuTTdZU2taNmhEWEhEczAyLUs0cm54NlhxTTRHa2ducldSRVkybl9VVXFhenNIeFE?oc=5"
+   },
+   "img": "https://i.guim.co.uk/img/media/a2ef006f60a710a5d6c402b5662c437e29e95dea/226_0_2645_2117/master/2645.jpg?width=140&quality=85&auto=format&fit=max&s=9656e41641be25ac2f5fa4cf3c8e6bf4",
+   "imgBy": "The Guardian"
+  },
+  {
+   "t": "Rose Bowl is postponed until Saturday due to major rainstorm in Southern California",
+   "age": "2h",
+   "s": [
+    "AP",
+    "The Hill"
+   ],
+   "u": {
+    "AP": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQV29xUHFTSFI4ZTQ5UjZQeXl0V3cweXZ3aDY0NDdMTzhXOG84YUlGWlUzUFBiTmJzNm01bWozMExfUmtvbVg4VjZHQzM5VEo5M3BPUlMwMWp2YmpEVl9nUVhLX3lBbFozZ21QX1o5RGhCMUZxXzBZMmJIYUNmOVRid1hpQ2FtUQ?oc=5",
+    "The Hill": "https://thehill.com/policy/sports-gaming/6311921-rose-bowl-game-postponed-due-to-southern-california-storm/"
+   },
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2027/01/AP25174642200762-e1798830428435.jpg?w=900",
    "imgBy": "The Hill"
   },
   {
-   "t": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-   "age": "1h",
+   "t": "Truck explosion in New York City injures eight people",
+   "age": "4h",
    "s": [
     "BBC",
-    "Reuters"
+    "Washington Post"
    ],
    "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-    "Reuters": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5"
+    "BBC": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss",
+    "Washington Post": "https://www.washingtonpost.com/nation/2027/01/01/box-truck-explosion-new-york-city-injures-several-people/"
    },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6bc9/live/7a0720b0-0604-11f2-9482-1fe8b740ebf2.jpg",
    "imgBy": "BBC"
   },
   {
-   "t": "Trump raises US auto tariffs on Canada in trade war escalation",
-   "age": "8h",
-   "s": [
-    "BBC",
-    "NPR"
-   ],
-   "u": {
-    "BBC": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "NPR": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
-   },
-   "img": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-   "imgBy": "BBC"
-  },
-  {
-   "t": "Trump administration probes supporters of Cuban government, citing controversial anti-communist law",
-   "age": "10h",
-   "s": [
-    "AP",
-    "The Guardian"
-   ],
-   "u": {
-    "AP": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWI2XzBmYWI3LThpNF8xenhjRVRqWWcxRlBESkpDamQ3TWJzajNGa3lZNWI3eTNBNzIyUWZ2Z21DN0tBb1V3eUhMRnFhdG5XbG9FN1hRUmNsNWZJai1OQWRRUlNlbjhOOEI0TGw4WDJ4LXpDMTVyWDAydFA0dU9nSC1TeUxDb2JVMkp3TE9RaHdlME91Q2lVYWJiMDdvNGFINERGenN5R3g0TlZ0VThSZVNOVG5yOWtwb3hXeHIyRQ?oc=5",
-    "The Guardian": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law"
-   },
-   "img": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&quality=85&auto=format&fit=max&s=7d6876caab5e2706d9f702af9f2296f7",
-   "imgBy": "The Guardian"
-  },
-  {
-   "t": "Cuba releases dissident detained shortly after US attack, activist group says",
-   "age": "14h",
+   "t": "California Governor Newsom says he will commute the sentences of 167 death row prisoners",
+   "age": "6h",
    "s": [
     "Reuters",
-    "The Guardian"
+    "The Hill"
    ],
    "u": {
-    "Reuters": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWdwVmNnLWRPMlF6Z1g4bGJUY3B1V2hISHpfWk5Xdk5lWlhEdHZWX2hmQW41QmswVHA0U2NYcUQwckllMko5aWpPNkF2VVRhTUlfQjh5b3hGZVQ0TzdsTlhKS2tXbUdHd0Flc3o0LVRpZVk0N0ZtbUpBMEQ4bmxTWUcySHRydmRrWDlScGtjc1N6eTAwM2RlcWhEMnVRcDBPUDNiNDFldFBsS1BrWE1qREdPeHJROTBOWk1vbTF4UDBMVXJsSkE?oc=5",
-    "The Guardian": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+    "Reuters": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE1DQ2lmTkxjTnFlemdEWDNWU25yRmNTZjMtNDJrb0JtOTlBb25YRVBZQlFKMGw5QmN5Xzhrc2Y0SDE4ZWh6c2Q5aWM5X3R0WVdRRi1DcE4yLS1xWjdHekNNTm9haGNib3lmUzJYRzRZSElSbEstWnlBZXphdjhhRXN1b1BTYk1HOGxuNlZ0Q3dOTmYxWkpDVW1tWDlGMzZtVEFFbWROa216Q3lkX2VBekR6NzN2VXJtTUdzaE9nSkRHZw?oc=5",
+    "The Hill": "https://thehill.com/homenews/state-watch/6311735-newsom-commutes-death-sentences/"
    },
-   "img": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&quality=85&auto=format&fit=max&s=15f96fd38aac38fb2cd73a5dbb8c484e",
-   "imgBy": "The Guardian"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2026/12/AP26306089627312-e1797370585989.jpg?w=900",
+   "imgBy": "The Hill"
   },
   {
-   "t": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
-   "age": "16h",
+   "t": "China calls for strict controls on AI to curb \u2018extreme risks\u2019 in new draft law",
+   "age": "11h",
    "s": [
-    "AP",
-    "The Guardian"
+    "The Hill",
+    "AP"
    ],
    "u": {
-    "AP": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZkpPdnl5NHUwTXJlQWpLNHdRSmV3bmxQR0h5M0JQVjhJcE5sdEtrRmFQbnN6MXFEYWZya3l3aHk2eElhOFF6Yzc0QnYzam5GRDhZTlBVNDhmNElWdGdPNDJOZ2hhTWVjZzZScTJIV0QwWXNwb0M0ZU5sOV95THhMZThveElGOU9yVXpteXMxMA?oc=5",
-    "The Guardian": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    "The Hill": "https://thehill.com/policy/international/6311419-china-ai-strict-controls-draft-law/",
+    "AP": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5"
    },
-   "img": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=140&quality=85&auto=format&fit=max&s=5848ae8438abccb118bd9069299fb847",
-   "imgBy": "The Guardian"
+   "img": "https://thehill.com/wp-content/uploads/sites/2/2027/01/ai-draft-law-china-AP26360327264781.jpg?w=900",
+   "imgBy": "The Hill"
+  },
+  {
+   "t": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+   "age": "12h",
+   "s": [
+    "NPR",
+    "AP"
+   ],
+   "u": {
+    "NPR": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+    "AP": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbkhuTloxdjh2RzQxMXNzRVE2eHNEc1BzSURoSFg2MDdFOFVzNGFlVVZOQzhQVmtMXzRpRVBHOXZFb29xQk1Zc0RHeGhLeVNyU2RBemh0X0JuN05namdPaTc0QTJWVzFSNm9IMGNtUDIyUTFIVDA2alMxZDBxdmFVazRmSXlrVEtMU1lWcS1wTmlLaGlLOHM5bkE5eDQ5a0piWFo1TjZRVUtkclVVVDZyYg?oc=5"
+   },
+   "img": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5107x3405+0+0/resize/5107x3405!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F78%2Fc5%2Fce4c363e4d3c83afc1f3c9c653f0%2Fap27001356556472.jpg",
+   "imgBy": "NPR"
   },
   {
    "t": "Navy Vet Beaten On Public Bus Dies, Attacker Now Charged With Murder",
-   "age": "17h",
+   "age": "1d",
    "s": [
     "Breitbart",
     "Daily Wire"
@@ -247,20 +357,6 @@
     "Daily Wire": "https://www.dailywire.com/news/navy-vet-beaten-on-public-bus-dies-attacker-now-charged-with-murder"
    },
    "img": "https://dw-wp-production.imgix.net/2026/12/Untitled-1200-x-675-px-2-1.png",
-   "imgBy": "Daily Wire"
-  },
-  {
-   "t": "Americans Oppose Trump\u2019s Cuba Strikes 2 to 1",
-   "age": "1d",
-   "s": [
-    "Daily Wire",
-    "Mother Jones"
-   ],
-   "u": {
-    "Daily Wire": "https://www.dailywire.com/news/my-responsibility-to-protect-americans-trump-formally-notifies-congress-after-cuba-strikes",
-    "Mother Jones": "https://www.motherjones.com/politics/2026/12/americans-oppose-trumps-cuba-strikes-2-to-1/"
-   },
-   "img": "https://dw-wp-production.imgix.net/2026/12/GettyImages-2312014003-843x576.jpg",
    "imgBy": "Daily Wire"
   }
  ]
